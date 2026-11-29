@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T12:37:51+08:00",
+  "updatedAt": "2026-11-29T11:35:15+08:00",
   "papers": [
     {
       "title": "Joint Beamforming and Dual-UAV Trajectory Optimization for Friendly-Jamming-Assisted Covert Communications in UAV-Enabled ISAC Systems",
@@ -21,7 +21,8 @@
       "url": "https://doi.org/10.3390/electronics15235561",
       "pdfUrl": "",
       "sources": [
-        "crossref"
+        "crossref",
+        "openalex"
       ],
       "tags": [
         "通感一体化",
@@ -210,7 +211,7 @@
         "深度强化学习",
         "资源分配"
       ],
-      "score": 28,
+      "score": 26,
       "firstSeen": "2026-11-13",
       "id": "doi:10.1109/vtc2026-fall68024.2026.11758399",
       "citationCount": 0,
@@ -2672,7 +2673,8 @@
       "score": 29.5,
       "firstSeen": "2026-11-28",
       "summaryZh": "研究问题：如何优化双无人机网络中的联合轨迹和功率以实现隐蔽通信。 方法：采用基于块坐标下降和连续凸近似迭代算法进行优化。 主要结论：所提出的联合设计在隐蔽性要求严格的情况下优于轨迹限制方案，且在采用的能量检测器模型下，没有随机干扰的隐蔽传输不可行。",
-      "id": "doi:10.1109/icccworkshops70794.2026.11796862"
+      "id": "doi:10.1109/icccworkshops70794.2026.11796862",
+      "citationCount": 0
     },
     {
       "title": "Two-Timescale Covert Communication and Sensing in UAV-Enabled ISAC Networks",
@@ -2704,7 +2706,8 @@
       "score": 29,
       "firstSeen": "2026-11-28",
       "summaryZh": "研究问题：在无人机（UAV）辅助的集成感知与通信（ISAC）网络中，如何实现低空应用中的隐私保护下的隐蔽通信。 方法：提出一个双时间尺度优化框架，联合设计UAV轨迹和波束成形，并在隐蔽通信和感知两个不同尺度上分别进行优化。 主要结论：所提出的双时间尺度优化框架显著提高了隐蔽通信速率，同时确保了可靠的多元目标感知，并优于基线方法。",
-      "id": "doi:10.1109/icccworkshops70794.2026.11796973"
+      "id": "doi:10.1109/icccworkshops70794.2026.11796973",
+      "citationCount": 0
     },
     {
       "title": "Joint UAV Placement and Active IRS Gain Optimization for Covert Communications",
