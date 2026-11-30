@@ -5,7 +5,7 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:35:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:00:59 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
     <item>
       <title>Joint Beamforming and Dual-UAV Trajectory Optimization for Friendly-Jamming-Assisted Covert Communications in UAV-Enabled ISAC Systems</title>
@@ -27,6 +27,15 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
       <description>This paper investigates a movable-antenna (MA)-based sensing resilient unmanned aerial vehicle (UAV) communication system. In the considered model, an MA-empowered UAV serves multiple users in the presence of multiple eavesdroppers. The UAV can either change its position, beamforming, and MA positions to remain resilient to sensing attacks and data interception. We formulate this problem as an optimization problem whose goal is to impede data interception and UAV localization estimation by eavesdroppers while guaranteeing the secure rate for all users. To solve this problem, we transform it into its tractable surrogates via the generalized Lagrangian dual transform and quadratic transform. We then solve it using an iterative method that optimizes the beamforming and MA positions with a given UAV position and optimizes the UAV position with given beamforming and MA positions. Different from current works that optimize beamforming and MA positions iteratively, we use compressed sensing to simultaneously optimize the beamforming and MA positions with the given UAV position. This removes the overhead of inner-iterations between the beamforming and MA positions, accelerates convergence, and reduces the risk of over-relaxation and uncontrolled approximation errors. In particular, given the UAV position, the problem can be rewritten as a Frobenius norm regularized least squares (FN-RLS) problem. The FN-RLS problem can be further recast as a sparse optimization problem that can be solved by the orthogonal matching pursuit (OMP) algorithm. Given the beamforming and MA positions, the UAV position is updated using a gradient ascent method. Numerical results show that the proposed method can improve the sensing resilient objective, i.e., defined as the sum of secure rate and Cramér–Rao bound (CRB) by up to 20.71% compared to the successive convex approximation (SCA)-based method, and the convergence time is only 32.98% of its.</description>
       <category>安全速率</category>
+      <category>波束成形</category>
+    </item>
+    <item>
+      <title>Fluid Antenna-Enabled Secure UAV Communication Systems Under Uncertain Eavesdropper Locations</title>
+      <link>https://arxiv.org/abs/2611.35898v1</link>
+      <guid isPermaLink="false">arxiv:2611.35898</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Conventional uncrewed aerial vehicle (UAV)-enabled secure communication systems generally rely on fixed-position antennas (FPAs), which limit antenna-level spatial reconfigurability and the available degrees of freedom (DoFs) for physical-layer security (PLS) enhancement. To address this limitation, we investigate a fluid antenna (FA)-enabled UAV secure communication system in the presence of an eavesdropper whose exact location is unknown but confined to a prescribed uncertainty region. We adopt a Rician fading model to characterize the line-of-sight (LoS) and non-line-of-sight (NLoS) components of the air-to-ground (A2G) channels. Accounting for the transmission time consumed by FA reconfiguration, we formulate an expected accumulated secrecy throughput maximization problem by jointly optimizing the UAV trajectory, transmit beamforming, and FA positions over a finite mission period. To handle the eavesdropper location uncertainty, we adopt a sampling-based robust design that considers the worst-case accumulated eavesdropping throughput over a finite set of candidate locations. To address the resulting non-convex optimization problem, we develop an alternating optimization (AO)-based algorithm to obtain a high-quality suboptimal solution. We further discuss the algorithm initialization and analyze its convergence behavior and computational complexity. Simulation results demonstrate that the proposed joint design achieves higher accumulated secrecy throughput than the considered benchmark schemes, highlighting the benefits of coordinating UAV mobility with FA position reconfiguration for secure aerial communications.</description>
+      <category>轨迹优化</category>
       <category>波束成形</category>
     </item>
     <item>

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T11:35:15+08:00",
+  "updatedAt": "2026-11-30T12:00:50+08:00",
   "papers": [
     {
       "title": "Joint Beamforming and Dual-UAV Trajectory Optimization for Friendly-Jamming-Assisted Covert Communications in UAV-Enabled ISAC Systems",
@@ -65,6 +65,36 @@
       "id": "doi:10.1109/jsac.2026.3757812"
     },
     {
+      "title": "Fluid Antenna-Enabled Secure UAV Communication Systems Under Uncertain Eavesdropper Locations",
+      "authors": [
+        "Wenchao Liu",
+        "Weijie Yuan",
+        "Jun Wu",
+        "Xuhui Zhang",
+        "Jinke Ren",
+        "Changsheng You"
+      ],
+      "abstract": "Conventional uncrewed aerial vehicle (UAV)-enabled secure communication systems generally rely on fixed-position antennas (FPAs), which limit antenna-level spatial reconfigurability and the available degrees of freedom (DoFs) for physical-layer security (PLS) enhancement. To address this limitation, we investigate a fluid antenna (FA)-enabled UAV secure communication system in the presence of an eavesdropper whose exact location is unknown but confined to a prescribed uncertainty region. We adopt a Rician fading model to characterize the line-of-sight (LoS) and non-line-of-sight (NLoS) components of the air-to-ground (A2G) channels. Accounting for the transmission time consumed by FA reconfiguration, we formulate an expected accumulated secrecy throughput maximization problem by jointly optimizing the UAV trajectory, transmit beamforming, and FA positions over a finite mission period. To handle the eavesdropper location uncertainty, we adopt a sampling-based robust design that considers the worst-case accumulated eavesdropping throughput over a finite set of candidate locations. To address the resulting non-convex optimization problem, we develop an alternating optimization (AO)-based algorithm to obtain a high-quality suboptimal solution. We further discuss the algorithm initialization and analyze its convergence behavior and computational complexity. Simulation results demonstrate that the proposed joint design achieves higher accumulated secrecy throughput than the considered benchmark schemes, highlighting the benefits of coordinating UAV mobility with FA position reconfiguration for secure aerial communications.",
+      "arxivId": "2611.35898",
+      "venue": "arXiv",
+      "publisher": "arXiv",
+      "type": "preprint",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35898v1",
+      "pdfUrl": "https://arxiv.org/pdf/2611.35898v1",
+      "sources": [
+        "arxiv"
+      ],
+      "tags": [
+        "轨迹优化",
+        "波束成形"
+      ],
+      "score": 32,
+      "firstSeen": "2026-11-30",
+      "summaryZh": "研究问题：如何在不确定窃听者位置的情况下，通过流体天线增强无人机安全通信系统的物理层安全性。 方法：采用基于采样的鲁棒设计，结合交替优化算法，优化无人机轨迹、传输波束形成和流体天线位置。 主要结论：所提出的联合设计实现了比传统方法更高的累积保密吞吐量。",
+      "id": "arxiv:2611.35898"
+    },
+    {
       "title": "Secure Wireless Agent Network Empowered by Probabilistic Semantic Communications",
       "authors": [
         "Jianxin Dai",
@@ -93,7 +123,8 @@
       "score": 11,
       "firstSeen": "2026-11-26",
       "summaryZh": "研究问题：无人机辅助的低空语义无线网络中的安全传输和能量效率最大化问题。 方法：提出一个三层窃听模型，并基于此开发一个联合优化框架，通过辅助变量替换和凸近似技术将非凸问题转化为可处理的凸子问题。 主要结论：仿真结果表明，所提出的方案在显著提高安全语义能量效率方面是有效的。",
-      "id": "doi:10.1109/tcomm.2026.3757354"
+      "id": "doi:10.1109/tcomm.2026.3757354",
+      "citationCount": 0
     },
     {
       "title": "Waveform Randomization for Secure ISAC Against Informed Eavesdroppers",
@@ -176,7 +207,7 @@
       "tags": [
         "主动窃听"
       ],
-      "score": 23,
+      "score": 21,
       "firstSeen": "2026-11-23",
       "summaryZh": "研究问题：在无人机辅助无线系统中，如何进行窃听检测？ 方法：通过比较无监督和监督方法，分析并纠正了信道模拟中的功率缩放不一致性，并评估了不同接收信号特征在理想化放大转发（AF）中是否具有判别力。 主要结论：在理想化的AF功率归一化模型下，基于接收幅度/功率的被动统计检测不可行，并指出了特定的模拟陷阱。",
       "id": "doi:10.1117/12.3139788",
