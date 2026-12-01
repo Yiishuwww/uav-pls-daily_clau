@@ -5,8 +5,159 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:36:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:38:07 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
+    <item>
+      <title>Joint AoI, Power Allocation and Trajectory Design for UAV-Enabled Covert Communication</title>
+      <link>https://doi.org/10.1109/jiot.2026.3737968</link>
+      <guid isPermaLink="false">doi:10.1109/jiot.2026.3737968</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>We aim to minimize the total age of information (AoI) by jointly optimizing the uncrewed aerial vehicle (UAV) trajectory, transmit power, and the information freshness, subject to covertness and mobility constraints. To tackle this problem, we first derive the maximum allowable transmit power as a closed-form function of the UAV’s position from the covertness constraint. For trajectory design, we structure the UAV’s path around a finite set of hovering points, between which it travels at maximum speed via designated turning points. The resulting nonconvex optimization problem over three coupled variables is solved via a two-step approach: a feasible initial point is first obtained using CVX, which is then refined with the fmincon solver. Simulations illustrate the impact of key parameters on the system’s AoI and the optimized UAV’s trajectory.</description>
+      <category>隐蔽通信</category>
+      <category>轨迹优化</category>
+      <category>资源分配</category>
+    </item>
+    <item>
+      <title>Semantic-Aware Secure Dual-UAV-Assisted Communications With Imperfect Eavesdropper Locations: A Multiagent DRL Approach</title>
+      <link>https://doi.org/10.1109/jmass.2026.3728889</link>
+      <guid isPermaLink="false">doi:10.1109/jmass.2026.3728889</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Uncrewed aerial vehicle (UAV)-assisted communication has emerged as a flexible solution for providing on-demand connectivity in scenarios where terrestrial infrastructure is unavailable. However, the strong line-of-sight (LoS) characteristics of air-to-ground (A2G) links render such systems highly vulnerable to eavesdropping attacks. In this article, we investigate secure and efficient semantic communication in a multi-UAV-assisted uplink network operating in dynamic, adversarial environments. Unlike conventional bit-level communication paradigms, semantic communication focuses on transmitting task-relevant information, thereby significantly improving spectral and energy efficiency. We consider a cooperative dual-UAV architecture comprising a relay UAV that assists mobile ground users in delivering semantic information to a remote base station (BS) and a dedicated jammer UAV that mitigates information leakage to multiple passive eavesdroppers whose locations are only coarsely estimated and subject to bounded uncertainty. A joint optimization problem is formulated to maximize a generalized semantic utility (GSU), which integrates secrecy-semantic throughput, semantic similarity, and quality of experience, subject to constraints on UAV mobility, transmit power, energy budget, and semantic fidelity. The resulting problem is highly nonconvex and temporally coupled due to intricate interactions among the optimization variables. To address these challenges, we reformulate the problem as a multiagent Markov decision process (MA-MDP) and propose a semantic-aware cooperative MA twin-delayed deep deterministic policy gradient (DDPG) framework. Finally, simulation results demonstrate that the proposed framework achieves significantly faster convergence, higher steady-state GSU, and improved robustness against imperfect eavesdropper-location information, outperforming benchmark schemes across varying user mobility, channel conditions, and network densities.</description>
+      <category>干扰/人工噪声</category>
+      <category>无人机集群</category>
+      <category>深度强化学习</category>
+      <category>语义通信</category>
+    </item>
+    <item>
+      <title>A Multicast Strategy for Efficiency Enhancement in UAV-Enabled Covert Wireless Communication Systems</title>
+      <link>https://doi.org/10.1109/jiot.2026.3735047</link>
+      <guid isPermaLink="false">doi:10.1109/jiot.2026.3735047</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Unmanned aerial vehicle (UAV)-enabled covert communication has emerged as a promising paradigm in Internet of Things (IoT) systems for secure transmission. This article investigates time-efficient covert multicast in a UAV-enabled wireless communication system, where a UAV disseminates common information to multiple ground users (GUs) under the surveillance of a warden. We first propose two effective multicast group (MG) construction algorithms to partition all GUs into multiple MGs, which fundamentally depart from existing unicast-oriented designs by enabling efficient one-to-many covert transmission. We then develop a theoretical framework to characterize the detection error probability (DEP) and transmission time of each MG, revealing that the transmission time is intrinsically dominated by the bottleneck receiver within each MG. Motivated by this insight, we further optimize the covert transmit power for each MG to minimize its transmission time. By integrating the above components, a complete and time-efficient covert multicast transmission protocol is developed. Extensive numerical results are presented to demonstrate the effectiveness of the proposed protocol, showing a significant improvement in transmission efficiency compared with conventional point-to-point covert communication schemes.</description>
+      <category>隐蔽通信</category>
+    </item>
+    <item>
+      <title>UAV-Enabled Covert ISAC Under No-Fly-Zone Constraints: Joint Continuous-Time Trajectory and Resource Allocation Design</title>
+      <link>https://doi.org/10.1109/jiot.2026.3735870</link>
+      <guid isPermaLink="false">doi:10.1109/jiot.2026.3735870</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Unmanned aerial vehicles (UAVs) are emerging as versatile platforms for integrated sensing and communication (ISAC), offering flexible deployment and reliable line-of-sight (LoS) links. However, the shared spectrum and broadcast nature of air-to-ground (A2G) channels render UAV transmissions vulnerable to eavesdropping, while regulatory no-fly zones (NFZs) impose strict flight constraints. Motivated by these challenges, this article investigates UAV-enabled covert ISAC under NFZ constraints, where the UAV simultaneously performs radar sensing and secure downlink communication over a continuous-time flight operation. We formulate a joint max–min rate optimization problem, aiming to maximize the minimum achievable user rate while satisfying sensing reliability, communication covertness, and NFZ safety constraints. The problem inherently couples the UAV’s continuous-time trajectory, power allocation, and communication scheduling, resulting in a nonconvex mixed-integer program with infinite-dimensional variables. To tackle this challenge, we first leverage the successive-hover-and-fly (SHF) trajectory paradigm to discretize the problem into a tractable form with finite variables. Subsequently, we employ the successive convex approximation (SCA) technique to handle the remaining nonconvexities, thereby developing an iterative algorithm that guarantees convergence to a high-quality solution. Simulations demonstrate the significant improvements in communication throughput and covertness probability, revealing fundamental tradeoffs among rate, covertness, and sensing performance.</description>
+      <category>通感一体化</category>
+      <category>隐蔽通信</category>
+      <category>轨迹优化</category>
+      <category>资源分配</category>
+    </item>
+    <item>
+      <title>UAV-Enabled ISAC Secure Communications: Joint Beamforming and Trajectory Design</title>
+      <link>https://doi.org/10.1109/jiot.2026.3739275</link>
+      <guid isPermaLink="false">doi:10.1109/jiot.2026.3739275</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>With the rapid development of the Internet of Things (IoT), uncrewed aerial vehicles (UAVs) have emerged as key aerial platforms for enabling flexible and dynamic IoT services. However, the open nature of wireless channels and the dominance of line-of-sight (LoS) links in UAV communications pose severe security threats, especially in integrated sensing and communication (ISAC) systems. In this article, we propose a joint beamforming and trajectory design method for ISAC-UAV secure communications, where a UAV is equipped with an ISAC system that communicates with ground users (GUs) while using the sensing signal as artificial noise (AN) against both active and passive eavesdroppers. Firstly, we aim to maximize the secure rate while meeting the sensing requirement by jointly optimizing the communication and sensing beamforming vector, UAV trajectory, and receive filter. Then, we formulate the joint beamforming and trajectory design problem as a Markov decision process (MDP) and solve it using deep reinforcement learning (DRL) approaches. Specifically, training stability and convergence performance can be enhanced by the prioritized experience replay deep deterministic policy gradient (PERDDPG) algorithm, which employs temporal difference (TD) error-based priority sampling. Subsequently, the receive filter design is formulated as maximizing the signal-to-noise ratio (SNR) of the sensing echo, where the optimal solution can be derived by solving the typical Rayleigh quotient problem. The simulation results show that the proposed method achieves a higher secure rate while maintaining sensing performance compared to baseline approaches.</description>
+      <category>通感一体化</category>
+      <category>干扰/人工噪声</category>
+      <category>安全速率</category>
+      <category>轨迹优化</category>
+      <category>波束成形</category>
+      <category>深度强化学习</category>
+    </item>
+    <item>
+      <title>UAV mounted MF-IRSs for covert communications: A convex and multi-agent DRL combined approach</title>
+      <link>https://doi.org/10.1016/j.jfranklin.2026.109305</link>
+      <guid isPermaLink="false">doi:10.1016/j.jfranklin.2026.109305</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Journal of the Franklin Institute · 2026-12-01 · 隐蔽通信, 深度强化学习</description>
+      <category>隐蔽通信</category>
+      <category>深度强化学习</category>
+    </item>
+    <item>
+      <title>When Semantic Communication and Sensing Meet Covert Communication: Analysis, Case Study, and Future Directions</title>
+      <link>https://doi.org/10.1109/mwc.2026.3674868</link>
+      <guid isPermaLink="false">doi:10.1109/mwc.2026.3674868</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Covert communication plays a crucial role in secure and reliable information transmission by preventing unauthorized detection and jamming attacks. However, its dependence on traditional strategies such as random transmit power, timing shifts, and location changes degrades received signal quality. Moreover, since covert transmission embeds secret data within legitimate signals, the overall data capacity is limited. Integrating covert communication with semantic communication and sensing can overcome these limitations. Semantic communication conserves spectrum under low received signal quality, while sensing technologies enhance wireless environmental awareness. This paper explores how semantic communication and sensing strengthen covert communication. We first review the popular covert strategies and the fundamentals of semantic and sensing techniques, analyzing their potential benefits for covert systems. Then, we propose an unmanned aerial vehicle (UAV)–reconfigurable intelligence surface (RIS)-assisted covert communication model that integrates semantic communication and sensing. Simulation results demonstrate improved energy efficiency and maintained covertness. Finally, potential applications and future research directions for semantic and sensing-enhanced UAV-assisted covert communication are discussed.</description>
+      <category>RIS/IRS</category>
+      <category>隐蔽通信</category>
+      <category>干扰/人工噪声</category>
+      <category>语义通信</category>
+    </item>
+    <item>
+      <title>Active RIS-Assisted Secure UAV-Enabled IoT Uplink: Key Characterizations and Joint Optimization</title>
+      <link>https://doi.org/10.1109/jiot.2026.3739303</link>
+      <guid isPermaLink="false">doi:10.1109/jiot.2026.3739303</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The uplink data of Internet of Things (IoT) devices collected by uncrewed aerial vehicles (UAVs) is exposed to passive eavesdropping over open wireless channels, and reconfigurable intelligent surfaces (RISs) offer a promising physical-layer-security enabler that reconfigures the propagation environment. This article studies an active-RIS-assisted secure UAV-enabled IoT uplink, where $K$ battery-powered devices upload data to a UAV via power-domain nonorthogonal multiple access (NOMA) in the presence of $L$ eavesdroppers, and makes two key characterizations. First, we establish a passive-RIS double-fading limit: owing to the product-distance path loss, a passive RIS delivers only $\mathcal {O}(M^{2}\beta _{0}^{2}(d_{1}d_{2})^{-\alpha })$ power, on the order of pW at practical UAV altitudes, which is insufficient for energy delivery and element-inefficient for secrecy at practical sizes; this motivates an active RIS, whose per-element amplification gain $g$ overcomes the double-fading loss. Second, we reveal that the NOMA multiuser interference itself provides implicit jamming of the eavesdroppers, which renders the full-duplex artificial noise (AN) counterproductive, as its residual self-interference (SI) degrades the interference-free weakest device (decoded last). We further derive closed-form secrecy-rate bounds and an RIS dimensioning threshold $M_{\text {th}}(g)$ , quantify the secrecy loss under finite-resolution phase quantization, and characterize the secrecy outage probability (SOP) under statistical eavesdropper channel state information (CSI). Finally, a block-coordinate-descent (BCD) algorithm jointly optimizes the RIS phase shifts, the UAV trajectory, and the receive beamforming and AN power, with convergence and complexity analysis. Simulations confirm the two characterizations; the active RIS yields a secrecy improvement of up to 50.4% over the no-RIS baseline, whereas a passive RIS remains negligible at practical sizes (below 2% for $M\le 64$ ).</description>
+      <category>RIS/IRS</category>
+      <category>NOMA</category>
+      <category>干扰/人工噪声</category>
+      <category>安全速率</category>
+      <category>保密中断</category>
+      <category>轨迹优化</category>
+      <category>波束成形</category>
+      <category>全双工</category>
+    </item>
+    <item>
+      <title>Secrecy Performance of Low Altitude RIS Platform Networks in Two-Way Short Packet Transmission</title>
+      <link>https://doi.org/10.1007/s40998-026-01314-w</link>
+      <guid isPermaLink="false">doi:10.1007/s40998-026-01314-w</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>With the rapid advancement of the Internet of Things (IoT), studying secure wireless transmission for IoT-based short-packet communication systems has become increasingly important. Communication strategies that utilize jamming and reconfigurable intelligent surfaces (RIS) have been extensively studied for the purpose of enhancing physical-layer security. However, there have been limited studies on secure two-way full-duplex short-packet channels for aerial platform-mounted RIS networks. In environments with Rician fading, we explore a transmit-based jamming strategy for both sides of the two-way channel to defend against passive eavesdroppers. Then, the cumulative distribution and probability density functions of the received signal-to-interference-plus-noise ratio are derived for the legitimate and eavesdropping channels, respectively. To better understand how the proposed scheme improves secrecy performance, we derive closed-form expressions for the secrecy block-error rate (SBLER) and total throughput. Numerical results confirm that our proposed scheme effectively thwarts eavesdropping attempts, and the influence of packet design parameters and RIS configurations on the SBLER aligns with our theoretical analytical findings.</description>
+      <category>RIS/IRS</category>
+      <category>干扰/人工噪声</category>
+      <category>全双工</category>
+    </item>
+    <item>
+      <title>Secure Split-Plane Handover for UAV Swarms in Fully Decoupled Satellite–Terrestrial RAN</title>
+      <link>https://doi.org/10.1109/jiot.2026.3732857</link>
+      <guid isPermaLink="false">doi:10.1109/jiot.2026.3732857</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Fully decoupled radio access network (FD-RAN) in satellite–terrestrial integrated networks (STINs) enables ubiquitous connectivity for Internet of Things (IoT) services and more flexible control/data coordination across heterogeneous terrestrial and satellite segments, but introduces significant mobility security challenges. In FD-RAN, a single user’s handover may involve multiple base stations (BSs) because the control plane and uplink/downlink data planes can be served by different BSs. For uncrewed aerial vehicle (UAV) swarms, this triggers bursts of concurrent reauthentication requests, causing signaling storms and excessive latency over satellite backhauls. To address this, we propose a secure split-plane handover framework for UAV swarms in satellite–terrestrial FD-RANs. For clustered control-plane mobility, our resilient aggregated authentication mechanism compresses group authentication requests while supporting contributor-aware handling under grouped inconsistency. For data-plane mobility, we propose a hierarchical handover ticket (HAT) mechanism to enable localized authentication, session-key continuity, and on-demand root-context refresh across heterogeneous access-point groups. Security analysis confirms resistance against impersonation, replay, eavesdropping, malicious injection, and key-compromise attacks while preserving anonymity, traceability, and forward/backward secrecy. Extensive evaluations demonstrate that our framework maintains competitive computational and communication overheads across in-domain and cross-domain settings, while providing FD-RAN-oriented split-plane mobility support. At the 100-UAV/20-data-BS cross-domain stress point, the proposed framework reduces signaling overhead by 4.2% relative to PECHA, the closest competing scheme, and 13.3% against the baseline Capability-Based Privacy-Protection Handover (CPPHA) Authentication.</description>
+      <category>空天地网络</category>
+      <category>无人机集群</category>
+    </item>
+    <item>
+      <title>Predictive Beamforming and UAV Trajectory Design for Covert ISAC with a Mobile Warden</title>
+      <link>https://doi.org/10.1109/jiot.2026.3758831</link>
+      <guid isPermaLink="false">doi:10.1109/jiot.2026.3758831</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>In this paper, we investigate covert communication in an unmanned aerial vehicle (UAV)-assisted integrated sensing and communication (ISAC) system in the presence of a mobile aerial warden. The warden’s mobility induces time-varying channel conditions and detection uncertainty, making conventional instantaneous designs insufficient to guarantee covertness. To address this issue, we develop a predictive ISAC framework in which a multi-antenna UAV base station (UAV-BS) simultaneously serves ground users (G-UEs) and performs sensing and jamming toward the warden via dual-functional artificial noise (DFAN). Specifically, an attention-enhanced bidirectional long short-term memory (Attn-BiLSTM) network is employed to predict the warden’s future states along with associated uncertainty, which is further incorporated into channel reconstruction and robust design. To characterize sensing performance, the Cramér–Rao bound (CRB) is adopted, while a covertness constraint is rigorously derived based on an energy detection model under stochastic interference. The resulting joint predictive beamforming and trajectory optimization problem is highly non-convex due to the coupling among sensing, communication, and covertness requirements. To solve this problem efficiently, an alternating optimization (AO) framework is proposed by combining semidefinite relaxation (SDR) and successive convex approximation (SCA). Numerical results demonstrate that the proposed scheme achieves an effective trade-off among sensing accuracy, covertness, and communication performance in dynamic UAV environments.</description>
+      <category>通感一体化</category>
+      <category>隐蔽通信</category>
+      <category>干扰/人工噪声</category>
+      <category>轨迹优化</category>
+      <category>波束成形</category>
+    </item>
+    <item>
+      <title>Dual-UAVCooperative Jamming with Role Switching for Physical-Layer Secure Communication</title>
+      <link>https://doi.org/10.1109/tvt.2026.3758677</link>
+      <guid isPermaLink="false">doi:10.1109/tvt.2026.3758677</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>This letter investigates a dual-UAV cooperative jamming system serving multiple ground users in the presence of multiple potential eavesdroppers with uncertain locations. At each time instant, one UAV transmits confidential information while the other emits artificial noise, where the two UAVs are allowed to switch roles over time. We aim to maximize the minimum accumulated secrecy throughput among users by jointly optimizing the UAV trajectories, user scheduling, and role decision, which is challenging to solve due to the coupling of continuous-time variables and binary role decisions. To solve the problem, we first characterize the optimal role assignment where, for any given trajectories and scheduling, the optimal role assignment at each time instant is obtained by selecting the configuration that yields the larger instantaneous secrecy rate, which enables an exact reformulation to eliminate the binary role-switching variable. Leveraging this reformulation, we adopt the optimal collaborative successive hover-and-fly (co-SHF) structure to obtain a finite-dimensional formulation, which is efficiently solved via successive convex approximation. Numerical results demonstrate that dynamic role switching provides notable secrecy-throughput gains over fixed-role baselines and that the proposed design achieves nearly identical secrecy performance to Retained-$z$ co-SHF with a lower computational burden.</description>
+      <category>干扰/人工噪声</category>
+      <category>协作干扰</category>
+      <category>安全速率</category>
+    </item>
+    <item>
+      <title>Resource Allocation for multi-UAV-assisted ISACC Networks with EKF Tracking</title>
+      <link>https://doi.org/10.1109/tvt.2026.3758608</link>
+      <guid isPermaLink="false">doi:10.1109/tvt.2026.3758608</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Covert communication in unmanned aerial vehicle (UAV) networks is emerging as a promising paradigm for secure and agile wireless connectivity. A key challenge is the presence of a warden that can be adversarial and mobile, which makes its channel state information (CSI) difficult to acquire and invalidates static-warden assumptions commonly used in covert beamforming design. To address this issue, this paper studies a multi-UAV-assisted integrated sensing and covert communication (ISACC) network, where a ground base station (GBS) and multiple UAV base stations (UAV-BSs) jointly serve downlink users while sensing and tracking a mobile warden. Each ISACC-enabled site transmits dual-functional waveforms that support extended Kalman filter (EKF)-based warden tracking and simultaneously act as artificial noise (AN) to enhance covertness. We formulate a robust joint beamforming and bandwidth partition problem to maximize the minimum covert achievable rate while satisfying both the covertness and tracking-MSE constraints. To solve the resulting nonconvex problem, we develop an iterative algorithm based on successive convex approximation (SCA) and semidefinite relaxation (SDR). Numerical results show that the proposed scheme outperforms the EBA, ECSP, and single-site DBS-EKF benchmarks by 5.2%, 15.5%, and 44.1%, respectively, at 32 dBm, demonstrating the benefit of cooperative multi-site sensing and EKF fusion.</description>
+      <category>通感一体化</category>
+      <category>隐蔽通信</category>
+      <category>干扰/人工噪声</category>
+      <category>波束成形</category>
+      <category>无人机集群</category>
+      <category>资源分配</category>
+    </item>
+    <item>
+      <title>Fluid Antenna-Enabled Secure UAV Communication Systems under Uncertain Eavesdropper Locations</title>
+      <link>https://doi.org/10.48550/arxiv.2611.35898</link>
+      <guid isPermaLink="false">doi:10.48550/arxiv.2611.35898</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Conventional uncrewed aerial vehicle (UAV)-enabled secure communication systems generally rely on fixed-position antennas (FPAs), which limit antenna-level spatial reconfigurability and the available degrees of freedom (DoFs) for physical-layer security (PLS) enhancement. To address this limitation, we investigate a fluid antenna (FA)-enabled UAV secure communication system in the presence of an eavesdropper whose exact location is unknown but confined to a prescribed uncertainty region. We adopt a Rician fading model to characterize the line-of-sight (LoS) and non-line-of-sight (NLoS) components of the air-to-ground (A2G) channels. Accounting for the transmission time consumed by FA reconfiguration, we formulate an expected accumulated secrecy throughput maximization problem by jointly optimizing the UAV trajectory, transmit beamforming, and FA positions over a finite mission period. To handle the eavesdropper location uncertainty, we adopt a sampling-based robust design that considers the worst-case accumulated eavesdropping throughput over a finite set of candidate locations. To address the resulting non-convex optimization problem, we develop an alternating optimization (AO)-based algorithm to obtain a high-quality suboptimal solution. We further discuss the algorithm initialization and analyze its convergence behavior and computational complexity. Simulation results demonstrate that the proposed joint design achieves higher accumulated secrecy throughput than the considered benchmark schemes, highlighting the benefits of coordinating UAV mobility with FA position reconfiguration for secure aerial communications.</description>
+      <category>轨迹优化</category>
+      <category>波束成形</category>
+    </item>
     <item>
       <title>Joint Beamforming and Dual-UAV Trajectory Optimization for Friendly-Jamming-Assisted Covert Communications in UAV-Enabled ISAC Systems</title>
       <link>https://doi.org/10.3390/electronics15235561</link>
@@ -27,15 +178,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
       <description>This paper investigates a movable-antenna (MA)-based sensing resilient unmanned aerial vehicle (UAV) communication system. In the considered model, an MA-empowered UAV serves multiple users in the presence of multiple eavesdroppers. The UAV can either change its position, beamforming, and MA positions to remain resilient to sensing attacks and data interception. We formulate this problem as an optimization problem whose goal is to impede data interception and UAV localization estimation by eavesdroppers while guaranteeing the secure rate for all users. To solve this problem, we transform it into its tractable surrogates via the generalized Lagrangian dual transform and quadratic transform. We then solve it using an iterative method that optimizes the beamforming and MA positions with a given UAV position and optimizes the UAV position with given beamforming and MA positions. Different from current works that optimize beamforming and MA positions iteratively, we use compressed sensing to simultaneously optimize the beamforming and MA positions with the given UAV position. This removes the overhead of inner-iterations between the beamforming and MA positions, accelerates convergence, and reduces the risk of over-relaxation and uncontrolled approximation errors. In particular, given the UAV position, the problem can be rewritten as a Frobenius norm regularized least squares (FN-RLS) problem. The FN-RLS problem can be further recast as a sparse optimization problem that can be solved by the orthogonal matching pursuit (OMP) algorithm. Given the beamforming and MA positions, the UAV position is updated using a gradient ascent method. Numerical results show that the proposed method can improve the sensing resilient objective, i.e., defined as the sum of secure rate and Cramér–Rao bound (CRB) by up to 20.71% compared to the successive convex approximation (SCA)-based method, and the convergence time is only 32.98% of its.</description>
       <category>安全速率</category>
-      <category>波束成形</category>
-    </item>
-    <item>
-      <title>Fluid Antenna-Enabled Secure UAV Communication Systems Under Uncertain Eavesdropper Locations</title>
-      <link>https://arxiv.org/abs/2611.35898v1</link>
-      <guid isPermaLink="false">arxiv:2611.35898</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Conventional uncrewed aerial vehicle (UAV)-enabled secure communication systems generally rely on fixed-position antennas (FPAs), which limit antenna-level spatial reconfigurability and the available degrees of freedom (DoFs) for physical-layer security (PLS) enhancement. To address this limitation, we investigate a fluid antenna (FA)-enabled UAV secure communication system in the presence of an eavesdropper whose exact location is unknown but confined to a prescribed uncertainty region. We adopt a Rician fading model to characterize the line-of-sight (LoS) and non-line-of-sight (NLoS) components of the air-to-ground (A2G) channels. Accounting for the transmission time consumed by FA reconfiguration, we formulate an expected accumulated secrecy throughput maximization problem by jointly optimizing the UAV trajectory, transmit beamforming, and FA positions over a finite mission period. To handle the eavesdropper location uncertainty, we adopt a sampling-based robust design that considers the worst-case accumulated eavesdropping throughput over a finite set of candidate locations. To address the resulting non-convex optimization problem, we develop an alternating optimization (AO)-based algorithm to obtain a high-quality suboptimal solution. We further discuss the algorithm initialization and analyze its convergence behavior and computational complexity. Simulation results demonstrate that the proposed joint design achieves higher accumulated secrecy throughput than the considered benchmark schemes, highlighting the benefits of coordinating UAV mobility with FA position reconfiguration for secure aerial communications.</description>
-      <category>轨迹优化</category>
       <category>波束成形</category>
     </item>
     <item>
@@ -909,93 +1051,6 @@
       <category>轨迹优化</category>
       <category>无人机中继</category>
       <category>全双工</category>
-    </item>
-    <item>
-      <title>Covert communication method for UAV based on telemetry- type messages of the MAVLink protocol</title>
-      <link>https://doaj.org/article/032234e7a5a540059983cec13e93cd40</link>
-      <guid isPermaLink="false">title:sohq7h</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>To address the demand for covert communication of unmanned aerial vehicles (UAV) in regulated environments, a steganographic scheme based on telemetry messages of the micro air vehicle link (MAVLink) protocol was proposed. Without modifying the protocol standard, information was embedded into the least two significant bits of the mantissa of floating-point numbers, by which reliable transmission of ciphertext within conventional telemetry data streams was enabled. The HIGHERS inertial measurement unit (HIGHRES_IMU), and ATTITUDE, ATTITUDE_QUATERNION messages were selected as the core carriers, owing to their continuous high‑frequency updates, low perturbation, and inherent error tolerance of floating‑point fields. A prediction‑correction embedding algorithm with physical constraint preservation was designed for these carriers. Guided by a UAV dynamics model, the optimal embedding positions were solved in real time through the algorithm. Simulation results demonstrated that an average capacity of 1.38 kbit/s was achieved in a static hovering scenario, corresponding to 96.5% of the theoretical capacity; in a dynamic maneuvering scenario, the capacity remained around 0.95 kbit/s. These results indicate that the proposed scheme can meet the real‑time requirements of most covert communication tasks.</description>
-      <category>隐蔽通信</category>
-    </item>
-    <item>
-      <title>Resource Allocation for Covert Transmission in a UAV-Assisted Integrated Sensing, Computing and Communication System</title>
-      <link>https://doi.org/10.23919/nanacps00070.2026.00082</link>
-      <guid isPermaLink="false">doi:10.23919/nanacps00070.2026.00082</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>2026 International Conference on Networking and Network Applications (NaNA) · 2026-08-01 · 隐蔽通信, 资源分配</description>
-      <category>隐蔽通信</category>
-      <category>资源分配</category>
-    </item>
-    <item>
-      <title>Performance Analysis and Optimization of Covert Communications Under UAV Surveillance</title>
-      <link>https://doi.org/10.23919/nanacps00070.2026.00050</link>
-      <guid isPermaLink="false">doi:10.23919/nanacps00070.2026.00050</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>2026 International Conference on Networking and Network Applications (NaNA) · 2026-08-01 · 隐蔽通信</description>
-      <category>隐蔽通信</category>
-    </item>
-    <item>
-      <title>Security Communication Strategy for UAV-Assisted Reconfigurable Intelligence Surface System</title>
-      <link>https://doi.org/10.19678/j.issn.1000-3428.0070720</link>
-      <guid isPermaLink="false">doi:10.19678/j.issn.1000-3428.0070720</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Reconfigurable Intelligence Surface (RIS) is a promising technology for future wireless communication. Unmanned Aerial Vehicles (UAVs) are gaining increasing attention in the field of wireless communications because of their unique advantages. However, with the increasing complexity of communication environments, information transmission faces increasingly severe eavesdropping risks, and the integration of RIS with UAV opens new solutions and possibilities for the future of wireless communications. Motivated by this opportunity, this paper proposes a secure wireless communication system based on RIS-UAV. The system leverages the flexibility of UAVs and the dynamic adjustment capabilities of RIS to effectively counter potential eavesdropping behavior. From the perspective of physical layer security, the system considers the phase shift of RIS and flight trajectory of UAVs, aiming to maximize the average security rate of the system. Because the problem is inherently nonconvex, the solution decomposes it into two sub-problems. First, a closed-form solution of the phase shift is derived from the unique structure of the system. Subsequently, the UAV flight trajectory is converted into a convex optimization problem via first-order Taylor expansion, and the iterative convex approximation method is used for the iterative solution. In simulations, the average secrecy rate of the proposed system increases by approximately 12.5% compared with the benchmark scheme. This performance is a significant improvement compared with those of the fixed RIS and no-RIS schemes. Additionally, this system demonstrates unique advantages in terms of security and computational complexity, with a computational complexity of O(MN+KN3.5).</description>
-      <category>RIS/IRS</category>
-      <category>安全速率</category>
-      <category>轨迹优化</category>
-    </item>
-    <item>
-      <title>Deep Reinforcement Learning for Intelligent UAV-assisted Secured Semantic Communications</title>
-      <link>https://doi.org/10.1109/vtc2026-spring68026.2026.11757415</link>
-      <guid isPermaLink="false">doi:10.1109/vtc2026-spring68026.2026.11757415</guid>
-      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
-      <description>Uncrewed aerial vehicle (UAV) communication is a promising solution for providing flexible and on-demand connectivity when terrestrial infrastructure is unavailable or unreliable. However, the strong line-of-sight nature of air-to-ground links makes such systems highly vulnerable to eavesdropping, while conventional bit-level transmission remains inefficient under stringent energy and bandwidth constraints. In this paper, we propose a secure and energy-efficient semantic communication framework for UAV-assisted uplink networks. A dual-UAV architecture is considered, where a UAV relay supports multiple terrestrial users in communicating with a remote base station, and a cooperative UAV jammer is deployed to degrade the eavesdropper’s wiretapping capability. To improve transmission efficiency, semantic communication conveys task-relevant information rather than raw bit streams. We formulate an average secrecy semantic throughput maximization problem that jointly optimizes UAV trajectories, transmit power, bandwidth allocation, and cooperative jamming under secrecy requirements and practical constraints, including peak and average power limits, UAV propulsion energy budgets, maximum operational radius, and collision avoidance. Owing to the system’s dynamic behavior and non-convex nature of the optimization problem, it is reformulated as a Markov decision process and solved using a proximal policy optimization-based deep reinforcement learning framework. Finally, the simulation results show that the proposed framework achieves a higher secure semantic throughput than several baseline schemes.</description>
-      <category>干扰/人工噪声</category>
-      <category>协作干扰</category>
-      <category>无人机中继</category>
-      <category>深度强化学习</category>
-      <category>语义通信</category>
-      <category>资源分配</category>
-    </item>
-    <item>
-      <title>Enhancing Security for UAV Communications in LAWNs via Flexible-Duplex Cell-Free Design</title>
-      <link>https://doi.org/10.1109/vtc2026-spring68026.2026.11757217</link>
-      <guid isPermaLink="false">doi:10.1109/vtc2026-spring68026.2026.11757217</guid>
-      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
-      <description>This paper investigates the physical layer security of uplink UAV communications in low-altitude wireless networks (LAWNs) enabled by a flexible-duplex cell-free (CF) architecture. In the proposed system, each distributed access point (AP) can dynamically operate as a receive AP for uplink UAV collection or as a transmit AP emitting cooperative artificial noise (AN) to suppress eavesdroppers. A comprehensive uplink-Eve signal model is established, capturing inter-user interference, AN coupling, and cross-AP interference. Based on this model, a max-min secrecy-rate (MMSR) problem is formulated to jointly optimize AP mode selection, receive combiners, and AN covariance under duplexing and power constraints. The highly coupled nonconvex problem is addressed by deriving closed-form optimal combiners and developing a penalty dual decomposition (PDD) algorithm with guaranteed convergence. Numerical results demonstrate that the proposed flexible-duplex CF architecture achieves substantial secrecy-rate gains over fixed-mode CF systems and provides more balanced secrecy performance across UAV users.</description>
-      <category>干扰/人工噪声</category>
-      <category>安全速率</category>
-    </item>
-    <item>
-      <title>Leveraging Cyclostationary Features and Continual Learning for Robust RF Fingerprinting in IoT and UAV Networks</title>
-      <link>https://doi.org/10.1109/vtc2026-spring68026.2026.11757281</link>
-      <guid isPermaLink="false">doi:10.1109/vtc2026-spring68026.2026.11757281</guid>
-      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
-      <description>Securing IoT and UAV networks requires lightweight yet resilient methods that go beyond traditional cryptography. This paper introduces a deep learning-based RF fingerprinting framework that leverages cyclostationary features and continual learning to enhance device authentication in dynamic wireless environments. By exploiting invariant signal patterns and adapting to transmission variations, the proposed approach achieves robust identification while remaining efficient for resource-constrained platforms. Experimental results demonstrate strong validation accuracy and improved generalization across heterogeneous devices, highlighting its suitability for smart consumer electronics, IoT systems, and UAV communications. This work advances physical-layer security by embedding adaptive fingerprinting into wireless architectures, enabling scalable and secure connectivity in real-world deployments.</description>
-      <category>无人机集群</category>
-      <category>机器学习</category>
-    </item>
-    <item>
-      <title>Joint UAV trajectory and offloading optimization with robust secrecy for intelligent mining</title>
-      <link>https://doi.org/10.1038/s41598-026-54506-z</link>
-      <guid isPermaLink="false">doi:10.1038/s41598-026-54506-z</guid>
-      <pubDate>Fri, 01 May 2026 00:00:00 GMT</pubDate>
-      <description>Abstract Intelligent mining demands real-time processing of UAV sensor streams under latency, safety, and energy constraints. We study a dual-edge architecture in which a ground base station (BS) and an aerial edge server (AES) collaboratively serve aerial users (FDMA), while a protective jammer UAV adapts its trajectory subject to speed/acceleration limits and rotary-wing propulsion. The system models 3GPP A2G channels (probabilistic LoS/NLoS and state-conditioned fading) and passive ground-eavesdroppers with bounded location uncertainty. We formulate a robust energy-efficiency maximization that epigraphs worst-case eavesdropper rates, introduces secrecy-QoS slack variables for feasibility, and enforces slot-level task causality. The fractional objective is handled via Dinkelbach, and three-block BCD solves the problem with conservative SCA surrogates; a micro-AO resolves the bi-convex throughput epigraph in the radio block, and the trajectory block uses affine secrecy bounds plus an SOC treatment of induced power in the rotary-wing model. Under 3GPP Urban Macro calibration, the proposed scheme attains 60.5 kbits/J at $$U=10$$ , exceeding STRO by 22.2% and SHJ by 116.1%. With eavesdropper uncertainty $$\rho _\ell =15$$ m, energy efficiency degrades only 13.1%, whereas non-robust CENR collapses to 12.0 kbits/J (76.9% drop). The optimized jammer path is 1250 m (vs. 1131 m straight line; +10.5%) to secure stronger jamming geometry; propulsion dominates the energy budget at 4800 J (86.8% of total), while SLT despite saving 6.3% propulsion energy, incurs a 730.9% increase in RF jamming to 2742 J. The algorithm runs in 1.95 s/iteration on average (trajectory-frozen: 0.98 s/iteration), converges within 5–7 iterations, and captures 85% of its total gain in the first 3 iterations–validating near-real-time feasibility for secure, energy-efficient offloading in mining operations.</description>
-      <category>干扰/人工噪声</category>
-      <category>轨迹优化</category>
-    </item>
-    <item>
-      <title>Intelligent Reflecting Surface for Secrecy Rate Enhancement in UAV-Assisted Wireless Powered Communication</title>
-      <link>http://ijict.itrc.ac.ir/article-1-781-en.pdf</link>
-      <guid isPermaLink="false">title:3m74b8</guid>
-      <pubDate>Wed, 01 Apr 2026 00:00:00 GMT</pubDate>
-      <description>3D beamforming is an advanced beamforming method designed to enhance the performance of wireless communication systems. This paper investigates a wireless-powered communication network incorporating an intelligent reflecting surface (IRS) that employs the 3D beamforming method. The IRS consists of numerous passive reflective elements, each capable of adjusting the phase of the reflected signals. Additionally, a UAV serves as a wireless transmitter to communicate with a ground user via the IRS. An optimization problem is formulated to maximize the secrecy rate by jointly optimizing the UAV’s trajectory and the IRS’s phase shift configuration. The energy harvesting (EH) of the user, achieved through the simultaneous wireless information and power transfer (SWIPT) method, is incorporated as a constraint. To solve the optimization problem, convexification techniques, such as Taylor expansion, are employed to alternately optimize the solution. Numerical results demonstrate that the use of IRS technology and 3D beamforming enhances EH and significantly improves the secrecy rate.</description>
-      <category>RIS/IRS</category>
-      <category>安全速率</category>
-      <category>轨迹优化</category>
-      <category>波束成形</category>
-      <category>携能/能量收集</category>
     </item>
   </channel>
 </rss>
