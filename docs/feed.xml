@@ -5,8 +5,18 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:38:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:03:35 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
+    <item>
+      <title>Secure Offloading in UAV Relay-Aided IoT Networks with Backscatter Communication and NOMA</title>
+      <link>https://arxiv.org/abs/2612.01861v1</link>
+      <guid isPermaLink="false">arxiv:2612.01861</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>This study analyzes secure task offloading in an unmanned aerial vehicle (UAV)-aided backscatter communication network in the presence of a passive eavesdropper. The UAV serves both as an airborne decode-and-forward relay and as a radio frequency carrier source that enables backscatter edge devices to transmit tasks using uplink non-orthogonal multiple access (NOMA). We formulate secrecy successful computation probability (SSCP) using dimensionally consistent latency and securely delivered-bit constraints. For symmetric Nakagami-m fading channels, we derive a tractable finite-sum approximation of SSCP using Gaussian-Chebyshev quadrature. Monte Carlo simulations validate the analysis. A refined grid search over the NOMA power-allocation and task-partition coefficients identifies interior operating points that jointly balance both devices&apos; latency and secrecy requirements, with rho ranging from 0.775 to 0.90 for the tested power settings and alpha ranging from 0.70 to 0.90 for the tested workloads. These operating points lie well away from degenerate boundaries where one device&apos;s resource share collapses.</description>
+      <category>NOMA</category>
+      <category>无人机中继</category>
+      <category>资源分配</category>
+    </item>
     <item>
       <title>Joint AoI, Power Allocation and Trajectory Design for UAV-Enabled Covert Communication</title>
       <link>https://doi.org/10.1109/jiot.2026.3737968</link>
@@ -58,15 +68,6 @@
       <category>安全速率</category>
       <category>轨迹优化</category>
       <category>波束成形</category>
-      <category>深度强化学习</category>
-    </item>
-    <item>
-      <title>UAV mounted MF-IRSs for covert communications: A convex and multi-agent DRL combined approach</title>
-      <link>https://doi.org/10.1016/j.jfranklin.2026.109305</link>
-      <guid isPermaLink="false">doi:10.1016/j.jfranklin.2026.109305</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Journal of the Franklin Institute · 2026-12-01 · 隐蔽通信, 深度强化学习</description>
-      <category>隐蔽通信</category>
       <category>深度强化学习</category>
     </item>
     <item>
@@ -125,6 +126,15 @@
       <category>干扰/人工噪声</category>
       <category>轨迹优化</category>
       <category>波束成形</category>
+    </item>
+    <item>
+      <title>UAV mounted MF-IRSs for covert communications: A convex and multi-agent DRL combined approach</title>
+      <link>https://doi.org/10.1016/j.jfranklin.2026.109305</link>
+      <guid isPermaLink="false">doi:10.1016/j.jfranklin.2026.109305</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Journal of the Franklin Institute · 2026-11-30 · 隐蔽通信, 深度强化学习</description>
+      <category>隐蔽通信</category>
+      <category>深度强化学习</category>
     </item>
     <item>
       <title>Dual-UAVCooperative Jamming with Role Switching for Physical-Layer Secure Communication</title>
@@ -569,6 +579,18 @@
       <category>安全速率</category>
       <category>轨迹优化</category>
       <category>波束成形</category>
+    </item>
+    <item>
+      <title>Blockage-Assisted Proactive Eavesdropping in Urban UAV Networks</title>
+      <link>https://doi.org/10.1109/ictc71249.2026.11797503</link>
+      <guid isPermaLink="false">doi:10.1109/ictc71249.2026.11797503</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <description>This paper investigates proactive eavesdropping in an urban unmanned aerial vehicle (UAV) network, where a full-duplex legitimate UAV (L-UAV) monitors ground-node uplinks served by an adversary UAV (A-UAV). Urban buildings are exploited as propagation blockers and physical cover that conceals the L-UAV from the A-UAV. We jointly optimize the three-dimensional L-UAV trajectory and jamming power to maximize the average effective eavesdropping spectral efficiency (SE) under mobility, power, collision-avoidance, and concealment constraints. The resulting nonconvex problem is addressed using a perspective reformulation, the penalty convex-concave procedure (PCCP), successive convex approximation (SCA), and block coordinate descent (BCD). Simulation results show that the optimized L-UAV adapts its trajectory and jamming power to the slot-dependent blockage conditions, and that the proposed scheme achieves a higher average effective eavesdropping SE than the benchmark schemes, which confirms the effectiveness of adaptive jamming under building-induced concealment.</description>
+      <category>主动窃听</category>
+      <category>干扰/人工噪声</category>
+      <category>轨迹优化</category>
+      <category>无人机集群</category>
+      <category>全双工</category>
     </item>
     <item>
       <title>Dynamic Source–Jammer Role Assignment for Secure UAV Communications: Joint Trajectory and Power Optimization</title>
@@ -1031,26 +1053,6 @@
       <category>RIS/IRS</category>
       <category>隐蔽通信</category>
       <category>干扰/人工噪声</category>
-    </item>
-    <item>
-      <title>Covert Communication in UAV Assisted Symbiotic Radio Systems</title>
-      <link>https://doi.org/10.1109/iccc70295.2026.11680510</link>
-      <guid isPermaLink="false">doi:10.1109/iccc70295.2026.11680510</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Symbiotic radio owing to its open characteristics, poses a substantial threat to system security. With the integration of unmanned aerial vehicle (UAV) technology, the challenges to enhancing the security performance of such systems become even more severe. This article first propose a covert communication enhancement framework for symbiotic radio systems, which is realized through the joint optimization of UAV trajectory planning and ground device scheduling. It analyzes the outage probability of the symbiotic radio system and the minimum detection error probability of the eavesdropper, and then constructs the problem of optimizing the maximum communication rate of UAV flight trajectory and ground equipment scheduling under concealment constraints, energy constraints, and flight constraints. Due to the approximate expression of outage probability and the non convexity of the optimization problem, online learning is used to solve the approximate optimal solution. Finally, the effectiveness and robustness of the proposed method are demonstrated through simulation analysis.</description>
-      <category>隐蔽通信</category>
-      <category>轨迹优化</category>
-    </item>
-    <item>
-      <title>Air-to-Ground Two-Phase Covert Transmission Aided by a Full-Duplex UAV Relay</title>
-      <link>https://doi.org/10.1109/iccc70295.2026.11680065</link>
-      <guid isPermaLink="false">doi:10.1109/iccc70295.2026.11680065</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>This paper investigates an air-to-ground two phase covert transmission (AtG-TPCT) system, which is associated with an unmanned aerial vehicle transmitter Alice (UAV-A), a fullduplex UAV relay (UAV-R) and multiple uncertainly located wardens. Accordingly, given the bounded location uncertainty of wardens, we formulate a robust average covert rate (ACR) maximization problem by jointly optimizing the 3D trajectory of UAV-R, and the transmit powers of UAV-A and UAV-R, with the worst-case covertness constraint. The problem is explicitly non-convex due to factors that, the covert end-to-end achievable rate is coupled with the two adjacent legitimate transmission phases, while the coupled dependence is observed among the relay self-interference, transmit powers, and the UAV-R trajectory. To tackle this issue, an iterative optimization algorithm is developed based on block coordinate descent and successive convex approximation. Numerical results demonstrate that, regarding the performance metric of ACR, the proposed AtG-TPCT is capable of achieving rapid convergence to its optimal covertness, while can distinctively outperform in performance with its benchmark counterpart.</description>
-      <category>隐蔽通信</category>
-      <category>轨迹优化</category>
-      <category>无人机中继</category>
-      <category>全双工</category>
     </item>
   </channel>
 </rss>
