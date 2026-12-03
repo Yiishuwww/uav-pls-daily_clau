@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:02:57+08:00",
+  "updatedAt": "2026-12-04T06:00:46+08:00",
   "total": 111,
   "papers": [
     {
@@ -15,10 +15,11 @@
       "publisher": "arXiv",
       "type": "preprint",
       "published": "2026-12-01",
-      "url": "https://arxiv.org/abs/2612.01861v1",
+      "url": "https://doi.org/10.48550/arxiv.2612.01861",
       "pdfUrl": "https://arxiv.org/pdf/2612.01861v1",
       "sources": [
-        "arxiv"
+        "arxiv",
+        "openalex"
       ],
       "tags": [
         "NOMA",
@@ -28,7 +29,8 @@
       "score": 14,
       "firstSeen": "2026-12-03",
       "summaryZh": "研究问题：在存在被动窃听者的情况下，分析无人机辅助的回波通信网络中的安全任务卸载。 方法：使用维度一致的延迟和安全交付比特约束，对秘密成功计算概率（SSCP）进行建模，并推导出对称Nakagami-m衰落信道下的有限和近似。 主要结论：通过蒙特卡洛模拟验证了分析，并通过优化NOMA功率分配和任务划分系数，找到了平衡设备延迟和保密要求的操作点。",
-      "id": "arxiv:2612.01861"
+      "id": "doi:10.48550/arxiv.2612.01861",
+      "doi": "10.48550/arxiv.2612.01861"
     },
     {
       "title": "Joint AoI, Power Allocation and Trajectory Design for UAV-Enabled Covert Communication",
@@ -285,7 +287,8 @@
       "score": 17.5,
       "firstSeen": "2026-12-01",
       "summaryZh": "研究问题：低空RIS平台网络在双向短包传输中的保密性能 方法：基于发送端的干扰策略，推导接收信号的信噪比累积分布函数和概率密度函数，并分析保密块错误率和总吞吐量 主要结论：所提方案有效阻止了窃听尝试，且SBLER的影响与理论分析一致",
-      "id": "doi:10.1007/s40998-026-01314-w"
+      "id": "doi:10.1007/s40998-026-01314-w",
+      "citationCount": 0
     },
     {
       "title": "Secure Split-Plane Handover for UAV Swarms in Fully Decoupled Satellite–Terrestrial RAN",
@@ -346,7 +349,8 @@
       "score": 28,
       "firstSeen": "2026-12-01",
       "summaryZh": "研究问题：在存在移动空中警卫的情况下，如何实现无人机辅助综合感知与通信（ISAC）系统的隐蔽通信。 方法：提出了一种预测ISAC框架，使用注意力增强的双向长短期记忆（Attn-BiLSTM）网络预测警卫的未来状态及其不确定性，并将其纳入信道重建和鲁棒设计。 主要结论：所提出的联合预测波束成形和轨迹优化方案通过交替优化框架（结合半定松弛（SDR）和连续凸近似（SCA））有效地解决了非凸问题，并实现了有效的性能平衡。",
-      "id": "doi:10.1109/jiot.2026.3758831"
+      "id": "doi:10.1109/jiot.2026.3758831",
+      "citationCount": 0
     },
     {
       "title": "UAV mounted MF-IRSs for covert communications: A convex and multi-agent DRL combined approach",
@@ -375,7 +379,8 @@
       ],
       "score": 25,
       "firstSeen": "2026-12-01",
-      "id": "doi:10.1016/j.jfranklin.2026.109305"
+      "id": "doi:10.1016/j.jfranklin.2026.109305",
+      "citationCount": 0
     },
     {
       "title": "Dual-UAVCooperative Jamming with Role Switching for Physical-Layer Secure Communication",
@@ -405,7 +410,8 @@
       "score": 23.5,
       "firstSeen": "2026-12-01",
       "summaryZh": "研究问题：在存在多个潜在窃听者且位置不确定的情况下，如何实现双无人机协同干扰以服务于多个地面用户，并最大化用户间的最小累积安全吞吐量。 方法：通过联合优化无人机轨迹、用户调度和角色决策，采用最优协同连续悬停和飞行（co-SHF）结构，并通过连续凸近似进行有效求解。 主要结论：动态角色切换相较于固定角色基线提供了显著的保密吞吐量增益，且所提出的设计在保持与Retained-$z$ co-SHF相似保密性能的同时，具有更低的计算负担。",
-      "id": "doi:10.1109/tvt.2026.3758677"
+      "id": "doi:10.1109/tvt.2026.3758677",
+      "citationCount": 0
     },
     {
       "title": "Resource Allocation for multi-UAV-assisted ISACC Networks with EKF Tracking",
@@ -439,7 +445,8 @@
       "score": 18,
       "firstSeen": "2026-12-01",
       "summaryZh": "研究问题：在多无人机辅助的ISACC网络中，如何进行资源分配以实现隐蔽通信并跟踪移动的守卫者。 方法：提出了一种基于扩展卡尔曼滤波（EKF）的守卫者跟踪和人工噪声（AN）增强隐蔽性的双功能波形，并设计了一种基于迭代算法的鲁棒联合波束成形和带宽分配方案。 主要结论：所提方案在32 dBm功率下，相较于EBA、ECSP和单站DBS-EKF基准，分别提高了5.2%、15.5%和44.1%，验证了多站点合作感知和EKF融合的优势。",
-      "id": "doi:10.1109/tvt.2026.3758608"
+      "id": "doi:10.1109/tvt.2026.3758608",
+      "citationCount": 0
     },
     {
       "title": "Fluid Antenna-Enabled Secure UAV Communication Systems under Uncertain Eavesdropper Locations",
@@ -1059,7 +1066,7 @@
       "id": "doi:10.1109/tccn.2026.3754558",
       "summaryZh": "研究问题：在低空经济网络（LAENets）中，如何通过语义通信（SemCom）在无人机（UAVs）与基站（BS）之间实现隐蔽通信，同时解决信息不对称问题。 方法：提出一个激励感知的语义抽象框架，通过调整UAV侧的语义抽象级别，在固定维度的传输负载下提供差异化的隐蔽语义服务，并采用合同理论模型解决信息不对称问题。 主要结论：该框架能够可靠地在严格的隐蔽通信约束下传输任务信息，同时通过合同理论模型有效解决信息不对称问题。",
       "citationCount": 0,
-      "tldr": "This work proposes an incentive-aware semantic abstraction framework for covert communications in LAENets and adjusts UAV-side semantic abstraction levels to provide differentiated covert semantic services under fixed-dimensional transmission payloads, and designs a Regularized Diffusion-based Soft Actor-Critic algorithm for optimal contract design under PT.",
+      "tldr": "This work proposes an incentive-aware semantic abstraction framework for covert communications in LAENets and adjusts the semantic abstraction level at the UAV side to provide differentiated covert semantic services under fixed-dimensional transmission payloads, thereby enabling reliable task information delivery under stringent covert constraints.",
       "oaPdfUrl": "https://arxiv.org/pdf/2603.01478"
     },
     {
@@ -1769,7 +1776,8 @@
       "score": 23,
       "firstSeen": "2026-12-03",
       "summaryZh": "研究问题：城市无人机网络中，如何通过利用建筑物作为遮挡物进行主动窃听？ 方法：联合优化三维无人机轨迹和干扰功率，使用视角重写、惩罚凸凹过程、连续凸近似和块坐标下降等方法解决非凸问题。 主要结论：优化后的无人机能够根据时隙依赖的遮挡条件调整其轨迹和干扰功率，所提出的方案在建筑物遮挡下实现了比基准方案更高的平均有效窃听频谱效率。",
-      "id": "doi:10.1109/ictc71249.2026.11797503"
+      "id": "doi:10.1109/ictc71249.2026.11797503",
+      "citationCount": 0
     },
     {
       "title": "Dynamic Source–Jammer Role Assignment for Secure UAV Communications: Joint Trajectory and Power Optimization",

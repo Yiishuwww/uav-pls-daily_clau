@@ -5,12 +5,12 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:03:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:01:14 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
     <item>
       <title>Secure Offloading in UAV Relay-Aided IoT Networks with Backscatter Communication and NOMA</title>
-      <link>https://arxiv.org/abs/2612.01861v1</link>
-      <guid isPermaLink="false">arxiv:2612.01861</guid>
+      <link>https://doi.org/10.48550/arxiv.2612.01861</link>
+      <guid isPermaLink="false">doi:10.48550/arxiv.2612.01861</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <description>This study analyzes secure task offloading in an unmanned aerial vehicle (UAV)-aided backscatter communication network in the presence of a passive eavesdropper. The UAV serves both as an airborne decode-and-forward relay and as a radio frequency carrier source that enables backscatter edge devices to transmit tasks using uplink non-orthogonal multiple access (NOMA). We formulate secrecy successful computation probability (SSCP) using dimensionally consistent latency and securely delivered-bit constraints. For symmetric Nakagami-m fading channels, we derive a tractable finite-sum approximation of SSCP using Gaussian-Chebyshev quadrature. Monte Carlo simulations validate the analysis. A refined grid search over the NOMA power-allocation and task-partition coefficients identifies interior operating points that jointly balance both devices&apos; latency and secrecy requirements, with rho ranging from 0.775 to 0.90 for the tested power settings and alpha ranging from 0.70 to 0.90 for the tested workloads. These operating points lie well away from degenerate boundaries where one device&apos;s resource share collapses.</description>
       <category>NOMA</category>

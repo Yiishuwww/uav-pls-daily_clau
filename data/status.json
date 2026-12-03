@@ -1,47 +1,47 @@
 {
-  "updatedAt": "2026-12-03T02:02:57+08:00",
-  "updatedCN": "2026-12-03 02:02",
+  "updatedAt": "2026-12-04T06:00:46+08:00",
+  "updatedCN": "2026-12-04 06:00",
   "sources": [
     {
       "name": "arxiv",
-      "ok": true,
-      "count": 1,
-      "ms": 2131,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "ms": 11280,
+      "error": "HTTP 429 export.arxiv.org/api/query: Rate exceeded."
     },
     {
       "name": "openalex",
       "ok": true,
-      "count": 11,
-      "ms": 881,
+      "count": 13,
+      "ms": 956,
       "error": null
     },
     {
       "name": "crossref",
       "ok": true,
-      "count": 153,
-      "ms": 18503,
+      "count": 161,
+      "ms": 23267,
       "error": null
     },
     {
       "name": "ieee",
-      "ok": true,
-      "count": 36,
-      "ms": 21810,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "ms": 1939,
+      "error": "IEEE Xplore 所有查询均失败"
     },
     {
       "name": "doaj",
       "ok": true,
-      "count": 6,
-      "ms": 13023,
+      "count": 8,
+      "ms": 12755,
       "error": null
     },
     {
       "name": "zenodo",
       "ok": true,
       "count": 1,
-      "ms": 5724,
+      "ms": 5639,
       "error": null
     }
   ]
