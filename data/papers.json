@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T12:22:23+08:00",
+  "updatedAt": "2026-12-04T19:29:03+08:00",
   "papers": [
+    {
+      "title": "Secure Federated Learning in Multi-UAV Networks via Dynamic Role Partitioning and Cooperative Beamforming",
+      "authors": [
+        "Xin Fan",
+        "Zhenyu Zheng",
+        "Xiujuan Zhang",
+        "Hongyan Xu",
+        "Dan Luo",
+        "Longteng Kong",
+        "Chuanwen Luo"
+      ],
+      "abstract": "Integrating Federated Learning (FL) with Unmanned Aerial Vehicle (UAV) networks enables privacy-preserving edge intelligence, yet the broadcast nature of wireless channels exposes model parameters to interception by aerial eavesdroppers. Given the fact that individual UAVs lack the power budget to counter such a threat alone, this paper proposes a cooperative secure FL framework grounded in dynamic role partitioning, whereby the UAV swarm is reconfigured each communication round into a learning group for local model training and a jamming group that projects precisely steered artificial noise toward a mobile eavesdropper via cooperative beamforming (CB). A principled UAV selection mechanism jointly accounts for data informativeness, resource efficiency, and spatial geometry to balance learning progress and system overhead. We formulate a multi-objective optimization problem that jointly determines transmit powers, aggregation frequency, jammer trajectories, and beamforming weights to balance secrecy spectral efficiency, system cost, and learning performance. Critically, we present a theoretical convergence analysis that yields a closed-form Accuracy Cost, which is functionally dependent on the optimization variables and links the reward design of deep reinforcement learning (DRL) to the FL convergence analysis, providing a theoretically grounded surrogate for reward design. To solve the resulting non-convex problem over a high-dimensional hybrid action space, we design GAMA-SAC, a DRL algorithm that employs graph attention networks to encode the swarm’s dynamic topology and a structured multi-head actor to natively handle heterogeneous discrete-continuous action types. Extensive simulations show that GAMA-SAC achieves a favorable overall trade-off among secrecy spectral efficiency, system cost, and FL performance compared with the considered benchmarks.",
+      "doi": "10.1145/3862634",
+      "venue": "ACM Transactions on Internet of Things",
+      "publisher": "Association for Computing Machinery",
+      "type": "journal-article",
+      "published": "2026-12-03",
+      "url": "https://doi.org/10.1145/3862634",
+      "pdfUrl": "",
+      "sources": [
+        "openalex"
+      ],
+      "tags": [
+        "干扰/人工噪声",
+        "波束成形",
+        "无人机集群",
+        "深度强化学习",
+        "联邦学习"
+      ],
+      "score": 18,
+      "firstSeen": "2026-12-04",
+      "citationCount": 0,
+      "tldr": "GAMA-SAC is designed, a DRL algorithm that employs graph attention networks to encode the swarm’s dynamic topology and a structured multi-head actor to natively handle heterogeneous discrete-continuous action types to solve the resulting non-convex problem over a high-dimensional hybrid action space.",
+      "summaryZh": "研究问题：如何在多无人机网络中通过动态角色分区和合作波束成形实现安全的联邦学习。 方法：提出了一种基于动态角色分区和合作波束成形的安全联邦学习框架，并设计了联合考虑数据信息性、资源效率和空间几何的无人机选择机制，以及多目标优化问题。 主要结论：该框架能够平衡保密谱效率、系统成本和学习性能，并通过理论收敛分析提供了基于深度强化学习的奖励设计的理论依据。",
+      "id": "doi:10.1145/3862634"
+    },
     {
       "title": "Covert Performance of Cooperative Jamming Aided UAV-NOMA Communication with Channel Inversion Power Control",
       "authors": [
@@ -1552,6 +1588,44 @@
       "summaryZh": "研究问题：如何通过强化学习框架在无人机辅助的无线网络中实现安全的通信，同时确保窃听者的信噪比低于预设阈值。方法：将问题建模为约束马尔可夫决策过程，并开发了一种鲁棒的软融合SAC-Lagrangian算法。主要结论：该算法通过拉格朗日机制将长期折扣的窃听者信噪比成本纳入学习过程，在满足显式安全要求的情况下优化保密率。"
     },
     {
+      "title": "Resource allocation for secure dual-UAV-assisted ISAC system",
+      "authors": [
+        "Hongjiang Lei",
+        "Jianshuo Geng",
+        "Ki-Hong Park",
+        "Jia Ye",
+        "Liang Yang",
+        "Xiaqing Miao",
+        "Gaofeng Pan"
+      ],
+      "abstract": "Integrated Sensing and Communication (ISAC) is an emerging technology in next-generation wireless communication networks, enabling the simultaneous execution of communication and sensing tasks by fully utilizing limited spectrum resources. In this work, we investigate the secrecy performance of a dual-Uncrewed Aerial Vehicle (UAV)-assisted secure ISAC system. Specifically, a base station UAV communicates with users and transmits radar signals to locate potential eavesdroppers, while simultaneously providing information to a jammer UAV to perform jamming tasks. Considering constraints such as maximum UAV velocity, transmit power, propulsion energy, and sensing thresholds, we maximize the average secrecy rate by optimizing user scheduling strategies, time allocation, transmit power, and UAV trajectories. The resulting non-convex problem, originating from tightly coupled variables, is tackled by an efficient iterative algorithm. In particular, the original optimization problem is decomposed into six subproblems, and non-convex subproblems are transformed into approximately convex forms via successive convex approximation. Then, block coordinate descent techniques are employed to solve all subproblems sequentially. Numerical results demonstrate the convergence and effectiveness of the proposed algorithm.",
+      "doi": "10.48550/arxiv.2608.24398",
+      "arxivId": "2608.24398",
+      "venue": "Digital Communications and Networks",
+      "publisher": "Cornell University",
+      "type": "journal-article",
+      "published": "2026-11-01",
+      "url": "https://doi.org/10.48550/arxiv.2608.24398",
+      "pdfUrl": "https://arxiv.org/pdf/2608.24398v1",
+      "sources": [
+        "arxiv",
+        "openalex",
+        "doaj"
+      ],
+      "tags": [
+        "通感一体化",
+        "干扰/人工噪声",
+        "安全速率",
+        "资源分配"
+      ],
+      "score": 16,
+      "firstSeen": "2026-08-25",
+      "id": "doi:10.48550/arxiv.2608.24398",
+      "citationCount": 1,
+      "tldr": "This work investigates the secrecy performance of a dual-uncrewed aerial vehicle (UAV)-assisted secure ISAC system, and maximizes the average secrecy rate by optimizing user scheduling strategies, time allocation, transmit power, and UAV trajectories.",
+      "summaryZh": "研究问题：如何优化资源分配以提升双无人机辅助安全集成感知与通信（ISAC）系统的保密性能。方法：通过优化用户调度策略、时间分配、传输功率和无人机轨迹，并采用迭代算法解决非凸优化问题。主要结论：所提算法能够有效提高平均保密率，并通过数值结果验证了算法的收敛性和有效性。"
+    },
+    {
       "title": "Efficient Joint Trajectory Optimization and Resource Allocation for Secure UAV Networks: A Deep Reinforcement Learning Approach",
       "authors": [
         "Abdulmalik Alwarafy",
@@ -2978,43 +3052,6 @@
       "tldr": "This work proposes a secure multipleinput multiple-output (MIMO)-enabled SAGIN-ISCC framework that jointly optimizes beamforming and computation offloading, and designs dualfunctional beamformers at ground users and UAVs to spatially separate legitimate signals from interference and eavesdroppers, enabling secure transmission without sacrificing spectrum efficiency.",
       "oaPdfUrl": "https://doi.org/10.1109/tmc.2026.3727602",
       "summaryZh": "研究问题：在SAGIN-ISCC系统中，如何实现安全高效的联合波束成形和计算卸载。 方法：设计双功能（感知/通信）波束成形器，联合优化波束成形和计算卸载，并使用迭代算法求解非凸优化问题。 主要结论：提出的框架能够在不牺牲频谱效率的情况下，实现安全传输，同时降低系统总能耗。"
-    },
-    {
-      "title": "Resource Allocation for Secure Dual-UAV-Assisted ISAC System",
-      "authors": [
-        "Hongjiang Lei",
-        "Jianshuo Geng",
-        "Ki-Hong Park",
-        "Jia Ye",
-        "Liang Yang",
-        "Xiaqing Miao",
-        "Gaofeng Pan"
-      ],
-      "abstract": "Integrated sensing and communication (ISAC) is a rising technology in the next wireless communication networks, enabling the simultaneous execution of communication and sensing tasks by fully utilizing limited spectrum resources. In this work, we investigate the secrecy performance of a dual-uncrewed aerial vehicle (UAV)-assisted secure ISAC system. Specifically, a base station UAV communicates with users and transmits radar signals to locate potential eavesdroppers, while simultaneously providing information to a jammer UAV to perform jamming tasks. Considering constraints such as maximum UAV velocity, transmit power, propulsion energy, and sensing thresholds, we maximize the average secrecy rate by optimizing user scheduling strategies, time allocation, transmit power, and UAV trajectories. The presence of a non-convex problem, originating from tightly coupled variables, is tackled by an efficient iterative algorithm. In particular, the original optimization problem is decomposed into six subproblems, and non-convex subproblems are transformed into approximately convex forms via successive convex approximation. Then, block coordinate descent techniques are employed to solve all subproblems sequentially. Numerical results demonstrate the convergence and effectiveness of the proposed algorithm.",
-      "doi": "10.48550/arxiv.2608.24398",
-      "arxivId": "2608.24398",
-      "venue": "arXiv",
-      "publisher": "Cornell University",
-      "type": "preprint",
-      "published": "2026-08-25",
-      "url": "https://doi.org/10.48550/arxiv.2608.24398",
-      "pdfUrl": "https://arxiv.org/pdf/2608.24398v1",
-      "sources": [
-        "arxiv",
-        "openalex"
-      ],
-      "tags": [
-        "通感一体化",
-        "干扰/人工噪声",
-        "安全速率",
-        "资源分配"
-      ],
-      "score": 14,
-      "firstSeen": "2026-08-25",
-      "id": "doi:10.48550/arxiv.2608.24398",
-      "citationCount": 1,
-      "tldr": "This work investigates the secrecy performance of a dual-uncrewed aerial vehicle (UAV)-assisted secure ISAC system, and maximizes the average secrecy rate by optimizing user scheduling strategies, time allocation, transmit power, and UAV trajectories.",
-      "summaryZh": "研究问题：如何优化资源分配以提升双无人机辅助安全集成感知与通信（ISAC）系统的保密性能。方法：通过优化用户调度策略、时间分配、传输功率和无人机轨迹，并采用迭代算法解决非凸优化问题。主要结论：所提算法能够有效提高平均保密率，并通过数值结果验证了算法的收敛性和有效性。"
     },
     {
       "title": "Low-Rank Modeling of Continuous Threat Regions for Cooperative Secure Beamforming in UAV Networks",

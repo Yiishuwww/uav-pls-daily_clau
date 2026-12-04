@@ -5,8 +5,20 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 04:22:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:29:03 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
+    <item>
+      <title>Secure Federated Learning in Multi-UAV Networks via Dynamic Role Partitioning and Cooperative Beamforming</title>
+      <link>https://doi.org/10.1145/3862634</link>
+      <guid isPermaLink="false">doi:10.1145/3862634</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Integrating Federated Learning (FL) with Unmanned Aerial Vehicle (UAV) networks enables privacy-preserving edge intelligence, yet the broadcast nature of wireless channels exposes model parameters to interception by aerial eavesdroppers. Given the fact that individual UAVs lack the power budget to counter such a threat alone, this paper proposes a cooperative secure FL framework grounded in dynamic role partitioning, whereby the UAV swarm is reconfigured each communication round into a learning group for local model training and a jamming group that projects precisely steered artificial noise toward a mobile eavesdropper via cooperative beamforming (CB). A principled UAV selection mechanism jointly accounts for data informativeness, resource efficiency, and spatial geometry to balance learning progress and system overhead. We formulate a multi-objective optimization problem that jointly determines transmit powers, aggregation frequency, jammer trajectories, and beamforming weights to balance secrecy spectral efficiency, system cost, and learning performance. Critically, we present a theoretical convergence analysis that yields a closed-form Accuracy Cost, which is functionally dependent on the optimization variables and links the reward design of deep reinforcement learning (DRL) to the FL convergence analysis, providing a theoretically grounded surrogate for reward design. To solve the resulting non-convex problem over a high-dimensional hybrid action space, we design GAMA-SAC, a DRL algorithm that employs graph attention networks to encode the swarm’s dynamic topology and a structured multi-head actor to natively handle heterogeneous discrete-continuous action types. Extensive simulations show that GAMA-SAC achieves a favorable overall trade-off among secrecy spectral efficiency, system cost, and FL performance compared with the considered benchmarks.</description>
+      <category>干扰/人工噪声</category>
+      <category>波束成形</category>
+      <category>无人机集群</category>
+      <category>深度强化学习</category>
+      <category>联邦学习</category>
+    </item>
     <item>
       <title>Covert Performance of Cooperative Jamming Aided UAV-NOMA Communication with Channel Inversion Power Control</title>
       <link>https://doi.org/10.1109/tce.2026.3759441</link>
@@ -514,6 +526,17 @@
       <category>深度强化学习</category>
     </item>
     <item>
+      <title>Resource allocation for secure dual-UAV-assisted ISAC system</title>
+      <link>https://doi.org/10.48550/arxiv.2608.24398</link>
+      <guid isPermaLink="false">doi:10.48550/arxiv.2608.24398</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Integrated Sensing and Communication (ISAC) is an emerging technology in next-generation wireless communication networks, enabling the simultaneous execution of communication and sensing tasks by fully utilizing limited spectrum resources. In this work, we investigate the secrecy performance of a dual-Uncrewed Aerial Vehicle (UAV)-assisted secure ISAC system. Specifically, a base station UAV communicates with users and transmits radar signals to locate potential eavesdroppers, while simultaneously providing information to a jammer UAV to perform jamming tasks. Considering constraints such as maximum UAV velocity, transmit power, propulsion energy, and sensing thresholds, we maximize the average secrecy rate by optimizing user scheduling strategies, time allocation, transmit power, and UAV trajectories. The resulting non-convex problem, originating from tightly coupled variables, is tackled by an efficient iterative algorithm. In particular, the original optimization problem is decomposed into six subproblems, and non-convex subproblems are transformed into approximately convex forms via successive convex approximation. Then, block coordinate descent techniques are employed to solve all subproblems sequentially. Numerical results demonstrate the convergence and effectiveness of the proposed algorithm.</description>
+      <category>通感一体化</category>
+      <category>干扰/人工噪声</category>
+      <category>安全速率</category>
+      <category>资源分配</category>
+    </item>
+    <item>
       <title>Efficient Joint Trajectory Optimization and Resource Allocation for Secure UAV Networks: A Deep Reinforcement Learning Approach</title>
       <link>https://doi.org/10.48550/arxiv.2610.37897</link>
       <guid isPermaLink="false">doi:10.48550/arxiv.2610.37897</guid>
@@ -968,17 +991,6 @@
       <category>MIMO</category>
     </item>
     <item>
-      <title>Resource Allocation for Secure Dual-UAV-Assisted ISAC System</title>
-      <link>https://doi.org/10.48550/arxiv.2608.24398</link>
-      <guid isPermaLink="false">doi:10.48550/arxiv.2608.24398</guid>
-      <pubDate>Tue, 25 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Integrated sensing and communication (ISAC) is a rising technology in the next wireless communication networks, enabling the simultaneous execution of communication and sensing tasks by fully utilizing limited spectrum resources. In this work, we investigate the secrecy performance of a dual-uncrewed aerial vehicle (UAV)-assisted secure ISAC system. Specifically, a base station UAV communicates with users and transmits radar signals to locate potential eavesdroppers, while simultaneously providing information to a jammer UAV to perform jamming tasks. Considering constraints such as maximum UAV velocity, transmit power, propulsion energy, and sensing thresholds, we maximize the average secrecy rate by optimizing user scheduling strategies, time allocation, transmit power, and UAV trajectories. The presence of a non-convex problem, originating from tightly coupled variables, is tackled by an efficient iterative algorithm. In particular, the original optimization problem is decomposed into six subproblems, and non-convex subproblems are transformed into approximately convex forms via successive convex approximation. Then, block coordinate descent techniques are employed to solve all subproblems sequentially. Numerical results demonstrate the convergence and effectiveness of the proposed algorithm.</description>
-      <category>通感一体化</category>
-      <category>干扰/人工噪声</category>
-      <category>安全速率</category>
-      <category>资源分配</category>
-    </item>
-    <item>
       <title>Low-Rank Modeling of Continuous Threat Regions for Cooperative Secure Beamforming in UAV Networks</title>
       <link>https://doi.org/10.3390/electronics15163608</link>
       <guid isPermaLink="false">doi:10.3390/electronics15163608</guid>
@@ -1041,17 +1053,6 @@
       <category>安全速率</category>
       <category>波束成形</category>
       <category>深度强化学习</category>
-    </item>
-    <item>
-      <title>Robust Beamforming for Physical-Layer Security in RIS-Assisted UAV Networks</title>
-      <link>http://irjas.com/index.php/sciencejournal/article/view/106</link>
-      <guid isPermaLink="false">title:1snc1de</guid>
-      <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
-      <description>The integration of unmanned aerial vehicles and reconfigurable intelligent surfaces constitutes a paradigm-shifting architecture for future wireless networks, particularly in scenarios requiring rapid deployment, extended coverage, and enhanced communication security. However, the inherent broadcast nature of wireless channels coupled with the exceptional line-of-sight propagation characteristics of unmanned aerial vehicles significantly exacerbates the vulnerability of transmitted data to malicious eavesdropping. To address these critical vulnerabilities, this paper proposes a comprehensive robust beamforming optimization framework designed specifically to maximize physical-layer security in reconfigurable intelligent surface-assisted unmanned aerial vehicle networks. A primary challenge in such dynamic environments is the acquisition of perfect channel state information. Therefore, we explicitly incorporate a bounded channel uncertainty model to account for imperfect channel state information at the transmitter regarding the eavesdropper channels. The overarching design objective is to maximize the worst-case secrecy rate of the legitimate communication link by jointly optimizing the active transmit beamforming vector at the unmanned aerial vehicle and the passive reflect beamforming matrix at the reconfigurable intelligent surface, subject to stringent transmit power constraints and unit-modulus phase shift constraints. Given the highly non-convex nature of the formulated max-min optimization problem, we develop an efficient alternating optimization algorithm leveraging semidefinite relaxation, successive convex approximation, and the S-procedure to ensure mathematical tractability and convergence. Extensive numerical simulations demonstrate that the proposed robust design substantially outperforms conventional non-robust schemes and effectively mitigates the adverse impacts of channel state information uncertainties, thereby guaranteeing resilient and secure wireless communications in highly dynamic adversarial environments.</description>
-      <category>RIS/IRS</category>
-      <category>安全速率</category>
-      <category>波束成形</category>
-      <category>无人机集群</category>
     </item>
   </channel>
 </rss>
