@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T06:01:14+08:00",
+  "updatedAt": "2026-12-04T12:22:23+08:00",
   "papers": [
+    {
+      "title": "Covert Performance of Cooperative Jamming Aided UAV-NOMA Communication with Channel Inversion Power Control",
+      "authors": [
+        "Shangwei Zhang",
+        "Shiqiang Li",
+        "Bomin Mao",
+        "Liang Hong",
+        "Wu Chen"
+      ],
+      "abstract": "Unmanned aerial vehicles (UAVs) are a promising component of consumer electronics, yet the broadcast nature of air-to-ground (A2G) channels inevitably exposes UAV transmissions to significant eavesdropping risks. To mitigate this issue, covert communication leveraging non-orthogonal multiple access (NOMA) superposition transmission has recently attracted attention. Nevertheless, its joint design with cooperative jamming and channel inversion power control (CIPC) strategies in aerial networks remains largely unexplored. In this paper, we propose a superposition-based A2G covert communication framework that integrates NOMA, cooperative jamming, and CIPC to dynamically adjust transmit power according to channel variations, thereby confusing the warden and enhancing communication covertness. Analytical expressions are derived for the warden’s total detection error probability as well as the outage probabilities of both public and covert users. Furthermore, we formulate an optimization problem to maximize the achievable covert rate subject to practical constraints, which is solved via a PSO-based power and 3D position optimization algorithm (P3DPOA). Simulation results validate the theoretical analysis and demonstrate the effectiveness of the proposed optimization algorithm.",
+      "doi": "10.1109/tce.2026.3759441",
+      "venue": "IEEE Transactions on Consumer Electronics",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-02",
+      "url": "https://doi.org/10.1109/tce.2026.3759441",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11822137",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "NOMA",
+        "隐蔽通信",
+        "干扰/人工噪声",
+        "协作干扰",
+        "资源分配"
+      ],
+      "score": 34,
+      "firstSeen": "2026-12-04",
+      "summaryZh": "研究问题：如何提高无人机-NOMA通信在空中网络中的隐蔽性。 方法：提出一种基于叠加的空中到地面（A2G）隐蔽通信框架，结合NOMA、合作干扰和信道反转功率控制（CIPC）策略。 主要结论：通过动态调整传输功率以适应信道变化，提高通信隐蔽性，并通过PSO算法优化功率和3D位置，验证了理论分析的有效性。",
+      "id": "doi:10.1109/tce.2026.3759441"
+    },
+    {
+      "title": "Joint Trajectory Planning and Blocklength Design for Covert VLC-Aided UAV Communications",
+      "authors": [
+        "Naiqing Kang",
+        "Pu Miao",
+        "Kang Song",
+        "Weijie Liu",
+        "Chong Huang"
+      ],
+      "abstract": "Visible light communication (VLC)-enabled unmanned aerial vehicles (UAVs) can provide simultaneous illumination and wireless connectivity in outdoor nighttime environments. However, the VLC links may expose transmission activity to nearby wardens. In this letter, a cooperative jamming-aided covert VLC-UAV scheme is proposed, where a source UAV serves legitimate user and a jamming UAV masks its transmissions from multiple wardens. In addition, the transmission block-length is also coupled with the signaling overhead, warden detectability, information freshness and communication energy. The design is formulated as an energy-aware utility maximization problem by jointly optimizing both UAV trajectories and the integer blocklength subject to illuminance, covertness, covert age of information and energy constraints. To address the resulting mixed-integer nonconvex problem, we develop an alternating optimization algorithm that uses successive convex approximation for the trajectories and a concavity-based integer update for the blocklength. Numerical results show that the proposed scheme can achieve rapid convergence and higher utility than conventional benchmark methods.",
+      "doi": "10.1109/lpt.2026.3759316",
+      "venue": "IEEE Photonics Technology Letters",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-02",
+      "url": "https://doi.org/10.1109/lpt.2026.3759316",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11820811",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "隐蔽通信",
+        "干扰/人工噪声",
+        "协作干扰",
+        "轨迹优化"
+      ],
+      "score": 28,
+      "firstSeen": "2026-12-04",
+      "summaryZh": "研究问题：如何实现VLC-UAV通信中的隐蔽通信，同时优化UAV轨迹和块长度设计。 方法：提出了一种合作干扰辅助的隐蔽VLC-UAV方案，并使用交替优化算法联合优化UAV轨迹和整数块长度。 主要结论：所提出的方案能够实现快速收敛并比传统基准方法获得更高的效用。",
+      "id": "doi:10.1109/lpt.2026.3759316"
+    },
     {
       "title": "Secure Offloading in UAV Relay-Aided IoT Networks with Backscatter Communication and NOMA",
       "authors": [
@@ -1748,6 +1811,36 @@
       "firstSeen": "2026-10-04",
       "id": "doi:10.48550/arxiv.2610.04885",
       "summaryZh": "研究问题：针对无人机辅助的可重构智能表面（RIS）辅助的集成感知与通信（ISAC）系统，如何通过模型预测控制（MPC）进行波束成形和轨迹优化，以实现通信安全和感知可靠性。 方法：构建了基于MPC的在线联合优化框架，通过交替优化将问题分解为三个子问题，并利用连续凸近似和差异凸规划进行高效求解。 主要结论：所提出的MPC算法在保密率方面显著优于静态基线，展现出优异的在线校正能力和对环境扰动的鲁棒性。"
+    },
+    {
+      "title": "RIS Association with Switching Costs for Fresh UAV Data Collection",
+      "authors": [
+        "Saiyi Liu",
+        "Yu Wang",
+        "Yulong Shang",
+        "Chaoyue Zhang",
+        "Junchao Ma",
+        "Lei Zhang"
+      ],
+      "abstract": "Changing the serving reconfigurable intelligent surface (RIS) leaves less time for a UAV to collect a status packet. A higher transmission rate can therefore be accompanied by a failed update. We study this effect in a fixed-slot system with a secrecy requirement and a UAV propulsion-energy budget. The proposed association rule compares the packet size with the secure payload that each RIS can deliver after configuration and switching delays. It keeps the current RIS if the packet can be completed; otherwise, it chooses the panel with the largest remaining payload capacity. Soft actor-critic (SAC) controls UAV speed and heading. Simulations compare SAC with twin delayed deep deterministic policy gradient and a no-RIS baseline, followed by a comparison of three association schemes. At a 30 ms switching delay, the proposed controller reduces average age of information by 8.03% relative to the strongest-rate controller and by 5.33% relative to the hysteresis controller. The corresponding reductions in switching count are 70.22% and 27.05%. Cross-evaluation isolates switching savings from flight-policy age performance.",
+      "doi": "10.1109/icecai72248.2026.11808723",
+      "venue": "2026 7th International Conference on Electronic Communication and Artificial Intelligence (ICECAI)",
+      "publisher": "IEEE",
+      "type": "conference",
+      "published": "2026-10-01",
+      "url": "https://doi.org/10.1109/icecai72248.2026.11808723",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11808723",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "RIS/IRS",
+        "深度强化学习"
+      ],
+      "score": 9.5,
+      "firstSeen": "2026-12-04",
+      "summaryZh": "研究问题：可重构智能表面（RIS）配置切换对无人机数据收集的影响。 方法：采用软演员-评论家（SAC）控制器调整无人机速度和航向，并与延迟深度确定性策略梯度（DDPG）和没有RIS的基线进行比较。 主要结论：SAC控制器在30毫秒切换延迟下，相较于最强速率控制器和滞后控制器，平均信息年龄分别降低了8.03%和5.33%，切换次数分别减少了70.22%和27.05%。",
+      "id": "doi:10.1109/icecai72248.2026.11808723"
     },
     {
       "title": "Blockage-Assisted Proactive Eavesdropping in Urban UAV Networks",

@@ -5,8 +5,31 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:01:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:22:23 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
+    <item>
+      <title>Covert Performance of Cooperative Jamming Aided UAV-NOMA Communication with Channel Inversion Power Control</title>
+      <link>https://doi.org/10.1109/tce.2026.3759441</link>
+      <guid isPermaLink="false">doi:10.1109/tce.2026.3759441</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Unmanned aerial vehicles (UAVs) are a promising component of consumer electronics, yet the broadcast nature of air-to-ground (A2G) channels inevitably exposes UAV transmissions to significant eavesdropping risks. To mitigate this issue, covert communication leveraging non-orthogonal multiple access (NOMA) superposition transmission has recently attracted attention. Nevertheless, its joint design with cooperative jamming and channel inversion power control (CIPC) strategies in aerial networks remains largely unexplored. In this paper, we propose a superposition-based A2G covert communication framework that integrates NOMA, cooperative jamming, and CIPC to dynamically adjust transmit power according to channel variations, thereby confusing the warden and enhancing communication covertness. Analytical expressions are derived for the warden’s total detection error probability as well as the outage probabilities of both public and covert users. Furthermore, we formulate an optimization problem to maximize the achievable covert rate subject to practical constraints, which is solved via a PSO-based power and 3D position optimization algorithm (P3DPOA). Simulation results validate the theoretical analysis and demonstrate the effectiveness of the proposed optimization algorithm.</description>
+      <category>NOMA</category>
+      <category>隐蔽通信</category>
+      <category>干扰/人工噪声</category>
+      <category>协作干扰</category>
+      <category>资源分配</category>
+    </item>
+    <item>
+      <title>Joint Trajectory Planning and Blocklength Design for Covert VLC-Aided UAV Communications</title>
+      <link>https://doi.org/10.1109/lpt.2026.3759316</link>
+      <guid isPermaLink="false">doi:10.1109/lpt.2026.3759316</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Visible light communication (VLC)-enabled unmanned aerial vehicles (UAVs) can provide simultaneous illumination and wireless connectivity in outdoor nighttime environments. However, the VLC links may expose transmission activity to nearby wardens. In this letter, a cooperative jamming-aided covert VLC-UAV scheme is proposed, where a source UAV serves legitimate user and a jamming UAV masks its transmissions from multiple wardens. In addition, the transmission block-length is also coupled with the signaling overhead, warden detectability, information freshness and communication energy. The design is formulated as an energy-aware utility maximization problem by jointly optimizing both UAV trajectories and the integer blocklength subject to illuminance, covertness, covert age of information and energy constraints. To address the resulting mixed-integer nonconvex problem, we develop an alternating optimization algorithm that uses successive convex approximation for the trajectories and a concavity-based integer update for the blocklength. Numerical results show that the proposed scheme can achieve rapid convergence and higher utility than conventional benchmark methods.</description>
+      <category>隐蔽通信</category>
+      <category>干扰/人工噪声</category>
+      <category>协作干扰</category>
+      <category>轨迹优化</category>
+    </item>
     <item>
       <title>Secure Offloading in UAV Relay-Aided IoT Networks with Backscatter Communication and NOMA</title>
       <link>https://doi.org/10.48550/arxiv.2612.01861</link>
@@ -581,6 +604,15 @@
       <category>波束成形</category>
     </item>
     <item>
+      <title>RIS Association with Switching Costs for Fresh UAV Data Collection</title>
+      <link>https://doi.org/10.1109/icecai72248.2026.11808723</link>
+      <guid isPermaLink="false">doi:10.1109/icecai72248.2026.11808723</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Changing the serving reconfigurable intelligent surface (RIS) leaves less time for a UAV to collect a status packet. A higher transmission rate can therefore be accompanied by a failed update. We study this effect in a fixed-slot system with a secrecy requirement and a UAV propulsion-energy budget. The proposed association rule compares the packet size with the secure payload that each RIS can deliver after configuration and switching delays. It keeps the current RIS if the packet can be completed; otherwise, it chooses the panel with the largest remaining payload capacity. Soft actor-critic (SAC) controls UAV speed and heading. Simulations compare SAC with twin delayed deep deterministic policy gradient and a no-RIS baseline, followed by a comparison of three association schemes. At a 30 ms switching delay, the proposed controller reduces average age of information by 8.03% relative to the strongest-rate controller and by 5.33% relative to the hysteresis controller. The corresponding reductions in switching count are 70.22% and 27.05%. Cross-evaluation isolates switching savings from flight-policy age performance.</description>
+      <category>RIS/IRS</category>
+      <category>深度强化学习</category>
+    </item>
+    <item>
       <title>Blockage-Assisted Proactive Eavesdropping in Urban UAV Networks</title>
       <link>https://doi.org/10.1109/ictc71249.2026.11797503</link>
       <guid isPermaLink="false">doi:10.1109/ictc71249.2026.11797503</guid>
@@ -1020,39 +1052,6 @@
       <category>安全速率</category>
       <category>波束成形</category>
       <category>无人机集群</category>
-    </item>
-    <item>
-      <title>Joint Trajectory and Power Optimization for Dual-UAV Covert Communication</title>
-      <link>https://doi.org/10.1109/icccworkshops70794.2026.11796862</link>
-      <guid isPermaLink="false">doi:10.1109/icccworkshops70794.2026.11796862</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>This paper studies covert communication in a dual-UAV network consisting of a transmitter Alice UAV, a cooperative jammer UAV, a ground receiver (Bob), and a ground warden (Willie). Alice transmits to Bob while the Jammer emits randomized artificial noise (AN) to degrade Willie&apos;s detection capability. Willie employs an energy detector, and a line-of-sight (LoS) channel model yields a closed-form minimum detection error probability (DEP) that couples the transmit powers and trajectories of both UAVs. We formulate a nonconvex optimization problem that maximizes the average covert rate over a finite mission period, subject to covertness, UAV mobility, collision avoidance, and peak/average power constraints. An iterative algorithm based on block coordinate descent (BCD) and successive convex approximation (SCA) is developed, which alternates between a convex power subproblem with a closed-form jammer power solution and a trajectory subproblem with guaranteed feasibility at each iteration. Numerical results show that the proposed joint design consistently outperforms the trajectory-restricted schemes, particularly under stringent covertness requirements, while positiverate covert transmission is infeasible without randomized jamming under the adopted detector model.</description>
-      <category>隐蔽通信</category>
-      <category>干扰/人工噪声</category>
-      <category>协作干扰</category>
-      <category>轨迹优化</category>
-      <category>无人机集群</category>
-    </item>
-    <item>
-      <title>Two-Timescale Covert Communication and Sensing in UAV-Enabled ISAC Networks</title>
-      <link>https://doi.org/10.1109/icccworkshops70794.2026.11796973</link>
-      <guid isPermaLink="false">doi:10.1109/icccworkshops70794.2026.11796973</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>This paper investigates covert communications in an unmanned aerial vehicle (UAV)-enabled integrated sensing and communication (ISAC) network for low-altitude applications requiring privacy protection. To guarantee muti-target sensing performance while maximizing covert communication rate, we propose a two-timescale optimization framework to jointly design the UAV trajectory and beamforming. Specifically, on the large-scale of covert communication only (CCO), an average covert rate maximization problem is formulated, in which the UAV trajectory and beamforming need to be jointly optimized. To tackle the non-convex objective function and deal with the complicated coupling between the UAV trajectory and beamforming, the UAV trajectory and beamforming optimizations are decoupled and optimized in an alternate way. While on the small-scale of covert communication and sensing (CCS), we propose a greedy strategy to select the UAV&apos;s locations out of the UAV trajectory optimized on the CCO-scale, which are suitable for the CCS operations, therefore reducing the computational complexity significantly. Simulation results show that the proposed two-timescale optimization framework significantly enhances the covert rate performance while ensuring reliable multi-target sensing and outperforming the baseline methods.</description>
-      <category>通感一体化</category>
-      <category>隐蔽通信</category>
-      <category>轨迹优化</category>
-      <category>波束成形</category>
-    </item>
-    <item>
-      <title>Joint UAV Placement and Active IRS Gain Optimization for Covert Communications</title>
-      <link>https://doi.org/10.3390/s26165244</link>
-      <guid isPermaLink="false">doi:10.3390/s26165244</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Wireless sensing networks increasingly extend into obstacle-prone deployments, where physical blockage degrades reliability and open propagation exposes transmission activity. Intelligent reflecting surfaces (IRSs) establish programmable paths around obstacles while passive elements remain constrained by severe cascaded attenuation. To address the tradeoff between reliability and covertness, we propose an unmanned aerial vehicle (UAV) -assisted active-IRS architecture under probabilistic line-of-sight and non-line-of-sight propagation conditions that accounts for direct leakage from the transmitter to the warden together with residual jammer cancellation and always-on IRS circuit noise under a finite output power budget. Furthermore, bidirectional Kullback-Leibler analysis identifies the reverse divergence as the tighter restriction and converts the covertness requirement into conservative gain bounds under warden location uncertainty and relative phase uncertainty conditions between the direct and aggregate reflected fields. Subsequently, closed-form phase control for calibrated equal-gain elements and gain monotonicity reduce the joint design to an exhaustive search over the prescribed placement grid. The numerical results demonstrate a SINR advantage over passive reflection and single-element relaying across the evaluated settings. The finite-array and hardware analyses show that gain back-off enforces a prescribed covert-outage limit while direct leakage and residual self-interference remain explicitly controlled. Overall, the framework provides a transparent basis for reliable covert sensing through UAV-assisted active reflection.</description>
-      <category>RIS/IRS</category>
-      <category>隐蔽通信</category>
-      <category>干扰/人工噪声</category>
     </item>
   </channel>
 </rss>
