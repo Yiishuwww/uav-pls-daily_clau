@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T19:28:32+08:00",
-  "total": 115,
+  "updatedAt": "2026-12-05T12:08:46+08:00",
+  "total": 116,
   "papers": [
     {
       "title": "Secure Federated Learning in Multi-UAV Networks via Dynamic Role Partitioning and Cooperative Beamforming",
@@ -36,7 +36,8 @@
       "citationCount": 0,
       "tldr": "GAMA-SAC is designed, a DRL algorithm that employs graph attention networks to encode the swarm’s dynamic topology and a structured multi-head actor to natively handle heterogeneous discrete-continuous action types to solve the resulting non-convex problem over a high-dimensional hybrid action space.",
       "summaryZh": "研究问题：如何在多无人机网络中通过动态角色分区和合作波束成形实现安全的联邦学习。 方法：提出了一种基于动态角色分区和合作波束成形的安全联邦学习框架，并设计了联合考虑数据信息性、资源效率和空间几何的无人机选择机制，以及多目标优化问题。 主要结论：该框架能够平衡保密谱效率、系统成本和学习性能，并通过理论收敛分析提供了基于深度强化学习的奖励设计的理论依据。",
-      "id": "doi:10.1145/3862634"
+      "id": "doi:10.1145/3862634",
+      "oaPdfUrl": "https://doi.org/10.1145/3862634"
     },
     {
       "title": "Covert Performance of Cooperative Jamming Aided UAV-NOMA Communication with Channel Inversion Power Control",
@@ -68,7 +69,8 @@
       "score": 34,
       "firstSeen": "2026-12-04",
       "summaryZh": "研究问题：如何提高无人机-NOMA通信在空中网络中的隐蔽性。 方法：提出一种基于叠加的空中到地面（A2G）隐蔽通信框架，结合NOMA、合作干扰和信道反转功率控制（CIPC）策略。 主要结论：通过动态调整传输功率以适应信道变化，提高通信隐蔽性，并通过PSO算法优化功率和3D位置，验证了理论分析的有效性。",
-      "id": "doi:10.1109/tce.2026.3759441"
+      "id": "doi:10.1109/tce.2026.3759441",
+      "citationCount": 0
     },
     {
       "title": "Joint Trajectory Planning and Blocklength Design for Covert VLC-Aided UAV Communications",
@@ -99,7 +101,8 @@
       "score": 28,
       "firstSeen": "2026-12-04",
       "summaryZh": "研究问题：如何实现VLC-UAV通信中的隐蔽通信，同时优化UAV轨迹和块长度设计。 方法：提出了一种合作干扰辅助的隐蔽VLC-UAV方案，并使用交替优化算法联合优化UAV轨迹和整数块长度。 主要结论：所提出的方案能够实现快速收敛并比传统基准方法获得更高的效用。",
-      "id": "doi:10.1109/lpt.2026.3759316"
+      "id": "doi:10.1109/lpt.2026.3759316",
+      "citationCount": 0
     },
     {
       "title": "Secure Offloading in UAV Relay-Aided IoT Networks with Backscatter Communication and NOMA",
@@ -610,7 +613,7 @@
         "轨迹优化",
         "波束成形"
       ],
-      "score": 32.5,
+      "score": 30.5,
       "firstSeen": "2026-11-28",
       "summaryZh": "研究问题：在UAV-启用ISAC系统中，如何通过友好的干扰辅助隐蔽通信来提高用户公平性。 方法：通过联合设计通信和传感波束成形以及Alice和干扰者的轨迹，提出了一种交替优化（AO）框架来解决非凸问题。 主要结论：所提出的联合设计通过有效利用多天线波束成形、双UAV移动性和友好干扰，实现了比基准方案更高的平均最小隐蔽传输速率。",
       "id": "doi:10.3390/electronics15235561",
@@ -640,7 +643,7 @@
         "安全速率",
         "波束成形"
       ],
-      "score": 14,
+      "score": 12,
       "firstSeen": "2026-11-28",
       "summaryZh": "研究问题：如何通过联合优化移动天线位置、波束成形和无人机部署来增强无人机通信系统的抗侦察能力。 方法：将问题转化为优化问题，利用广义拉格朗日对偶变换和二次变换求解，并采用压缩感知技术同时优化波束成形和移动天线位置。 主要结论：所提出的方法能够有效提高无人机通信系统的抗侦察能力，并通过减少内部迭代次数和加速收敛来提高计算效率。",
       "id": "doi:10.1109/jsac.2026.3757812",
@@ -1885,6 +1888,34 @@
       "firstSeen": "2026-10-04",
       "id": "doi:10.48550/arxiv.2610.04885",
       "summaryZh": "研究问题：针对无人机辅助的可重构智能表面（RIS）辅助的集成感知与通信（ISAC）系统，如何通过模型预测控制（MPC）进行波束成形和轨迹优化，以实现通信安全和感知可靠性。 方法：构建了基于MPC的在线联合优化框架，通过交替优化将问题分解为三个子问题，并利用连续凸近似和差异凸规划进行高效求解。 主要结论：所提出的MPC算法在保密率方面显著优于静态基线，展现出优异的在线校正能力和对环境扰动的鲁棒性。"
+    },
+    {
+      "title": "Feasibility Windows for UAV-RIS Terahertz Secrecy under Shared Feeder Fading",
+      "authors": [
+        "Wafaa M. R. Shakir",
+        "Zeinab Mhanna",
+        "Jinan Charafeddine",
+        "Maher Rebai"
+      ],
+      "abstract": "Molecular absorption attenuates legitimate and eavesdropping paths, creating a distance-dependent secrecy-reliability trade-off. We study a terahertz link assisted by a hovering unmanned aerial vehicle (UAV) carrying a reconfigurable intelligent surface (RIS). A shared feeder gain couples the two receivers, and a coherent-gain envelope bounds reception throughout the eavesdropper region. For fixed wiretap-code rates, we derive a quantile-based power-feasibility interval, the exact envelope-model joint-delivery probability, and a closedform power optimum under normalized alpha-mu fading. An absorption window separates differential attenuation from feeder cost. A feeder-dependent phase-error guard and a finite-grid placement/carrier search complete the design. In the nominal scenario, a 100-milliwatt cap supports 1.841 bits per second per hertz off-peak, while peak-only operation fails the prescribed outage constraints over the hover grid. Parameter sweeps characterize design sensitivity, and directional comparisons quantify the conservatism of the coherent-gain envelope.",
+      "doi": "10.1109/etecom71863.2026.11811149",
+      "venue": "2026 International Conference on Emerging Trends in Engineering and Computing (ETECOM)",
+      "publisher": "IEEE",
+      "type": "conference",
+      "published": "2026-10-01",
+      "url": "https://doi.org/10.1109/etecom71863.2026.11811149",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11811149",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "RIS/IRS",
+        "毫米波/THz"
+      ],
+      "score": 25,
+      "firstSeen": "2026-12-05",
+      "summaryZh": "研究问题：在共享馈线衰落下，无人机-可重构智能表面（UAV-RIS）太赫兹通信的可行性窗口。 方法：通过分析分子吸收对合法和窃听路径的影响，推导了基于分位数的方法、精确的包络模型联合传输概率和归一化α-μ衰落下的闭式功率最优解。 主要结论：吸收窗口分离了差分衰减和馈线成本，馈线依赖的相误差保护和有限网格放置/载波搜索完善了设计，参数扫描表征了设计敏感性，方向比较量化了相干增益包络的保守性。",
+      "id": "doi:10.1109/etecom71863.2026.11811149"
     },
     {
       "title": "RIS Association with Switching Costs for Fresh UAV Data Collection",

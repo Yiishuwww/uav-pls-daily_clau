@@ -5,7 +5,7 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:29:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:09:25 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
     <item>
       <title>Secure Federated Learning in Multi-UAV Networks via Dynamic Role Partitioning and Cooperative Beamforming</title>
@@ -627,6 +627,15 @@
       <category>波束成形</category>
     </item>
     <item>
+      <title>Feasibility Windows for UAV-RIS Terahertz Secrecy under Shared Feeder Fading</title>
+      <link>https://doi.org/10.1109/etecom71863.2026.11811149</link>
+      <guid isPermaLink="false">doi:10.1109/etecom71863.2026.11811149</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Molecular absorption attenuates legitimate and eavesdropping paths, creating a distance-dependent secrecy-reliability trade-off. We study a terahertz link assisted by a hovering unmanned aerial vehicle (UAV) carrying a reconfigurable intelligent surface (RIS). A shared feeder gain couples the two receivers, and a coherent-gain envelope bounds reception throughout the eavesdropper region. For fixed wiretap-code rates, we derive a quantile-based power-feasibility interval, the exact envelope-model joint-delivery probability, and a closedform power optimum under normalized alpha-mu fading. An absorption window separates differential attenuation from feeder cost. A feeder-dependent phase-error guard and a finite-grid placement/carrier search complete the design. In the nominal scenario, a 100-milliwatt cap supports 1.841 bits per second per hertz off-peak, while peak-only operation fails the prescribed outage constraints over the hover grid. Parameter sweeps characterize design sensitivity, and directional comparisons quantify the conservatism of the coherent-gain envelope.</description>
+      <category>RIS/IRS</category>
+      <category>毫米波/THz</category>
+    </item>
+    <item>
       <title>RIS Association with Switching Costs for Fresh UAV Data Collection</title>
       <link>https://doi.org/10.1109/icecai72248.2026.11808723</link>
       <guid isPermaLink="false">doi:10.1109/icecai72248.2026.11808723</guid>
@@ -1042,17 +1051,6 @@
       <category>轨迹优化</category>
       <category>波束成形</category>
       <category>无人机集群</category>
-    </item>
-    <item>
-      <title>DRL-Based Secure Transmission for Rotatable Antenna-Enabled Low-Altitude ISAC Systems</title>
-      <link>https://doi.org/10.48550/arxiv.2608.07170</link>
-      <guid isPermaLink="false">doi:10.48550/arxiv.2608.07170</guid>
-      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
-      <description>The development of the low-altitude economy has driven innovation in intelligent antenna systems within ISAC systems. In this paper, we investigate a Rotatable Antenna (RA)-enabled low-altitude integrated sensing and communication (ISAC) system. In practical terms, the RA array can flexibly adjust the three-dimensional (3D) beam direction of each antenna to enhance array directional gain, thereby improving the communication security of legitimate mobile users against potential eavesdropping risks from the unmanned aerial vehicle (UAV). Our objective is to maximize the minimum secrecy rate (SR) by jointly optimizing transmit beamforming matrix, transmit and receive RAs&apos; pointing matrices. To this end, an multi-agent proximal policy optimization with three improvement mechanisms (MAPPO-T) algorithm is proposed to cope with the issue of complex multi-agent collaborative decision-making problem. Simulation results show that the introduction of RAs can effectively improve SR performance compared to the traditional fixed orientation antenna (FOA)-based system. In addition, the proposed MAPPO-T algorithm validate the superiority compared to the standard MAPPO algorithm.</description>
-      <category>通感一体化</category>
-      <category>安全速率</category>
-      <category>波束成形</category>
-      <category>深度强化学习</category>
     </item>
   </channel>
 </rss>
