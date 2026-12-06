@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T12:09:25+08:00",
+  "updatedAt": "2026-12-06T11:45:54+08:00",
   "papers": [
     {
       "title": "Secure Federated Learning in Multi-UAV Networks via Dynamic Role Partitioning and Cooperative Beamforming",
@@ -20,7 +20,7 @@
       "type": "journal-article",
       "published": "2026-12-03",
       "url": "https://doi.org/10.1145/3862634",
-      "pdfUrl": "",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3862634?download=true",
       "sources": [
         "openalex"
       ],
