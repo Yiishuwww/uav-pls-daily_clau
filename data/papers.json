@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T11:45:54+08:00",
+  "updatedAt": "2026-12-06T12:40:17+08:00",
   "papers": [
     {
       "title": "Secure Federated Learning in Multi-UAV Networks via Dynamic Role Partitioning and Cooperative Beamforming",
@@ -37,7 +37,7 @@
       "tldr": "GAMA-SAC is designed, a DRL algorithm that employs graph attention networks to encode the swarm’s dynamic topology and a structured multi-head actor to natively handle heterogeneous discrete-continuous action types to solve the resulting non-convex problem over a high-dimensional hybrid action space.",
       "summaryZh": "研究问题：如何在多无人机网络中通过动态角色分区和合作波束成形实现安全的联邦学习。 方法：提出了一种基于动态角色分区和合作波束成形的安全联邦学习框架，并设计了联合考虑数据信息性、资源效率和空间几何的无人机选择机制，以及多目标优化问题。 主要结论：该框架能够平衡保密谱效率、系统成本和学习性能，并通过理论收敛分析提供了基于深度强化学习的奖励设计的理论依据。",
       "id": "doi:10.1145/3862634",
-      "oaPdfUrl": "https://doi.org/10.1145/3862634"
+      "oaPdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3862634?download=true"
     },
     {
       "title": "Covert Performance of Cooperative Jamming Aided UAV-NOMA Communication with Channel Inversion Power Control",
@@ -1915,7 +1915,8 @@
       "score": 25,
       "firstSeen": "2026-12-05",
       "summaryZh": "研究问题：在共享馈线衰落下，无人机-可重构智能表面（UAV-RIS）太赫兹通信的可行性窗口。 方法：通过分析分子吸收对合法和窃听路径的影响，推导了基于分位数的方法、精确的包络模型联合传输概率和归一化α-μ衰落下的闭式功率最优解。 主要结论：吸收窗口分离了差分衰减和馈线成本，馈线依赖的相误差保护和有限网格放置/载波搜索完善了设计，参数扫描表征了设计敏感性，方向比较量化了相干增益包络的保守性。",
-      "id": "doi:10.1109/etecom71863.2026.11811149"
+      "id": "doi:10.1109/etecom71863.2026.11811149",
+      "citationCount": 0
     },
     {
       "title": "RIS Association with Switching Costs for Fresh UAV Data Collection",
@@ -1945,7 +1946,8 @@
       "score": 9.5,
       "firstSeen": "2026-12-04",
       "summaryZh": "研究问题：可重构智能表面（RIS）配置切换对无人机数据收集的影响。 方法：采用软演员-评论家（SAC）控制器调整无人机速度和航向，并与延迟深度确定性策略梯度（DDPG）和没有RIS的基线进行比较。 主要结论：SAC控制器在30毫秒切换延迟下，相较于最强速率控制器和滞后控制器，平均信息年龄分别降低了8.03%和5.33%，切换次数分别减少了70.22%和27.05%。",
-      "id": "doi:10.1109/icecai72248.2026.11808723"
+      "id": "doi:10.1109/icecai72248.2026.11808723",
+      "citationCount": 0
     },
     {
       "title": "Blockage-Assisted Proactive Eavesdropping in Urban UAV Networks",
