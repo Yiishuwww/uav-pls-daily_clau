@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T12:40:17+08:00",
+  "updatedAt": "2026-12-07T09:57:00+08:00",
   "papers": [
     {
       "title": "Secure Federated Learning in Multi-UAV Networks via Dynamic Role Partitioning and Cooperative Beamforming",
@@ -1526,7 +1526,7 @@
       "id": "doi:10.1109/sr.2025.3639323",
       "citationCount": 2,
       "tldr": "This article presents the first survey that consolidates and extends the EE perspective in IRS-assisted UAV communications, and investigates cutting-edge optimization algorithms, which jointly manage UAV mobility, IRS beamforming, and computational offloading to reduce energy consumption.",
-      "oaPdfUrl": "https://doi.org/10.1109/sr.2025.3639323",
+      "oaPdfUrl": "https://xplorestaging.ieee.org/ielx8/10347229/11301975/11278464.pdf?arnumber=11278464",
       "summaryZh": "研究问题：如何通过集成智能反射面（IRS）技术提高无人机（UAV）通信的能量效率。 方法：对IRS辅助无人机通信的能量效率进行综合调查，重点关注轨迹优化、功率控制、合作部署和加密传输等领域，并探讨了多种IRS部署策略。 主要结论：通过集成IRS技术，可以动态提高链路可靠性、频谱效率和能量节省，从而有效提升无人机通信的能量效率。"
     },
     {
@@ -1664,7 +1664,9 @@
       "firstSeen": "2026-10-31",
       "id": "doi:10.48550/arxiv.2610.37897",
       "doi": "10.48550/arxiv.2610.37897",
-      "summaryZh": "研究问题：如何实现无人机网络中联合轨迹优化和资源分配，以保障通信安全和高效能源使用。方法：提出一种基于深度强化学习的近端策略优化（PPO）算法，解决存在固定中心和恶意窃听者的无人机网络中的联合轨迹优化和资源分配问题。主要结论：与常规方法和基于DRL的方法相比，该算法实现了更好的保密性能、更低的能耗和更少的干扰。"
+      "summaryZh": "研究问题：如何实现无人机网络中联合轨迹优化和资源分配，以保障通信安全和高效能源使用。方法：提出一种基于深度强化学习的近端策略优化（PPO）算法，解决存在固定中心和恶意窃听者的无人机网络中的联合轨迹优化和资源分配问题。主要结论：与常规方法和基于DRL的方法相比，该算法实现了更好的保密性能、更低的能耗和更少的干扰。",
+      "citationCount": 0,
+      "tldr": "A Proximal Policy Optimization (PPO)-based Deep Reinforcement Learning (DRL) algorithm is proposed to solve the joint trajectory optimization and resource allocation problem in UAV networks in the presence of a tethered UAV flying center and a malicious ground eavesdropper."
     },
     {
       "title": "Poster: Secrecy rate analysis of RIS-assisted UAV networks using DDQN Network",
@@ -1791,7 +1793,9 @@
       "score": 14,
       "firstSeen": "2026-10-20",
       "id": "doi:10.48550/arxiv.2610.28309",
-      "summaryZh": "研究问题：如何通过生成扩散模型实现无人机-集成感知与通信（ISAC）系统的安全实时目标跟踪，以隐藏触发通信流量，防止监听者实时获取目标信息。 方法：提出一种基于无密钥扩散的传输方案，利用条件去噪扩散隐式模型生成与消息无关的安全波形，叠加无人机的信息流，并通过训练使触发和非触发时段在监听者看来统计上不可区分。 主要结论：该方案在保证隐蔽性、可靠性和感知精度的情况下，通过最大化传输速率，有效隐藏了触发通信流量，提高了无人机-集成感知与通信系统的安全性。"
+      "summaryZh": "研究问题：如何通过生成扩散模型实现无人机-集成感知与通信（ISAC）系统的安全实时目标跟踪，以隐藏触发通信流量，防止监听者实时获取目标信息。 方法：提出一种基于无密钥扩散的传输方案，利用条件去噪扩散隐式模型生成与消息无关的安全波形，叠加无人机的信息流，并通过训练使触发和非触发时段在监听者看来统计上不可区分。 主要结论：该方案在保证隐蔽性、可靠性和感知精度的情况下，通过最大化传输速率，有效隐藏了触发通信流量，提高了无人机-集成感知与通信系统的安全性。",
+      "citationCount": 0,
+      "tldr": "The joint design is formulated as a rate maximization under covertness, reliability, and sensing constraints, with the sensing accuracy measured by the posterior Cram\\'er-Rao bound of the beam-dependent tracking problem."
     },
     {
       "title": "Covert communication and secure transmission of unmanned aerial vehicles assisted by intelligent reflective surfaces",
@@ -2081,7 +2085,9 @@
       "score": 30,
       "firstSeen": "2026-10-01",
       "id": "doi:10.48550/arxiv.2610.01307",
-      "summaryZh": "研究问题：如何通过无人机姿态进行隐蔽通信，并设计动态一致的轨迹-姿态协同优化方法。 方法：建立无人机加速度与姿态的关联模型，推导基于KL散度的隐蔽性约束，并采用MM算法进行轨迹和姿态的联合优化。 主要结论：提出了一种基于动态一致性的轨迹-姿态协同设计方法，有效提高了无人机隐蔽通信的传输速率和隐蔽性。"
+      "summaryZh": "研究问题：如何通过无人机姿态进行隐蔽通信，并设计动态一致的轨迹-姿态协同优化方法。 方法：建立无人机加速度与姿态的关联模型，推导基于KL散度的隐蔽性约束，并采用MM算法进行轨迹和姿态的联合优化。 主要结论：提出了一种基于动态一致性的轨迹-姿态协同设计方法，有效提高了无人机隐蔽通信的传输速率和隐蔽性。",
+      "citationCount": 1,
+      "tldr": "A dynamics-consistent trajectory and attitude co-design for rotary-wing UAV covert communications that extends to imperfect attitude control and develops a robust design against attitude tracking errors caused by actuator limitations, sensor noise, and control delays is developed."
     },
     {
       "title": "Eavesdropping Mitigation in RSMA Networks using Latent Space Modification in cGAN Models",
@@ -2168,7 +2174,9 @@
       "score": 12.5,
       "firstSeen": "2026-09-30",
       "id": "doi:10.48550/arxiv.2610.00752",
-      "summaryZh": "研究问题：如何通过战术无人机网络和可微射线追踪实现任意射频（RF）控制，以防止通信被被动监听和干扰。 方法：提出ARCTAN框架，通过反向传播优化无人机基站和合作干扰器的位置、朝向和发射功率。 主要结论：在数字孪生环境中评估，ARCTAN在目标区域内实现约10dB的平均信噪比，同时将目标区域外的平均信噪比从13-16dB降低到-3-5dB，并将信号泄露比率从超过93%降低到低于46%，最多需要10个候选合作干扰器。"
+      "summaryZh": "研究问题：如何通过战术无人机网络和可微射线追踪实现任意射频（RF）控制，以防止通信被被动监听和干扰。 方法：提出ARCTAN框架，通过反向传播优化无人机基站和合作干扰器的位置、朝向和发射功率。 主要结论：在数字孪生环境中评估，ARCTAN在目标区域内实现约10dB的平均信噪比，同时将目标区域外的平均信噪比从13-16dB降低到-3-5dB，并将信号泄露比率从超过93%降低到低于46%，最多需要10个候选合作干扰器。",
+      "citationCount": 0,
+      "tldr": "ARCTAN is presented, a gradient-based optimization framework that jointly optimizes the position, orientation, and transmit power of stationary ABSs and cooperative jammers by backpropagating through site-specific, differentiable 3D ray traced channels."
     },
     {
       "title": "Analysis of Unmanned Aerial Vehicle Compromising Emissions in Terms of the Possibility of Reconstructing the Transmitted Image",
@@ -3255,7 +3263,7 @@
       "id": "doi:10.1109/ojcoms.2026.3719395",
       "citationCount": 0,
       "tldr": "Numerical results demonstrate that the proposed dynamic-role architecture consistently outperforms both a static dedicated-jammer scheme and a fully optimized all-ISAC embedded-AN benchmark, confirming that its secrecy advantage arises from adaptive spatial-functional specialization rather than from artificial-noise transmission alone.",
-      "oaPdfUrl": "https://doi.org/10.1109/ojcoms.2026.3719395",
+      "oaPdfUrl": "https://xplorestaging.ieee.org/ielx8/8782661/11343983/11640741.pdf?arnumber=11640741",
       "summaryZh": "研究问题：在对抗环境中，如何通过动态角色分配机制最大化合法地面用户的保密速率，同时满足目标照明最小传感波束图案增益约束。 方法：提出了一种基于交替优化的算法，该算法结合了基于惩罚的凸凹过程、半定松弛和信任域连续凸近似来解决高度耦合的混合整数非线性规划问题。 主要结论：动态角色架构在保密性方面优于静态专用干扰器方案和完全优化的全ISAC内嵌干扰器基准，其优势源于自适应空间-功能专业化而非仅人工噪声传输。"
     },
     {

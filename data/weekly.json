@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-11-30T12:00:59+08:00",
-  "rangeStart": "2026-11-23",
-  "rangeEnd": "2026-11-29",
-  "count": 8,
+  "generatedAt": "2026-12-07T09:57:05+08:00",
+  "rangeStart": "2026-11-30",
+  "rangeEnd": "2026-12-06",
+  "count": 21,
   "typeCounts": {
-    "journal-article": 4,
+    "journal-article": 17,
     "conference": 3,
     "preprint": 1
   },
-  "ieeeCount": 5,
+  "ieeeCount": 17,
   "topTags": [
     [
-      "波束成形",
-      3
+      "干扰/人工噪声",
+      12
     ],
     [
-      "干扰/人工噪声",
-      3
+      "隐蔽通信",
+      9
     ],
     [
       "轨迹优化",
-      3
+      8
     ],
     [
-      "通感一体化",
-      3
+      "波束成形",
+      6
     ]
   ],
   "picks": [
     {
-      "id": "doi:10.3390/electronics15235561",
-      "title": "Joint Beamforming and Dual-UAV Trajectory Optimization for Friendly-Jamming-Assisted Covert Communications in UAV-Enabled ISAC Systems",
+      "id": "doi:10.1109/jiot.2026.3739275",
+      "title": "UAV-Enabled ISAC Secure Communications: Joint Beamforming and Trajectory Design",
       "type": "journal-article",
-      "published": "2026-11-27",
-      "citationCount": 0,
-      "url": "https://doi.org/10.3390/electronics15235561"
+      "published": "2026-12-01",
+      "citationCount": 1,
+      "url": "https://doi.org/10.1109/jiot.2026.3739275"
     },
     {
-      "id": "doi:10.1109/icccworkshops70794.2026.11796862",
-      "title": "Joint Trajectory and Power Optimization for Dual-UAV Covert Communication",
-      "type": "conference",
-      "published": "2026-08-01",
-      "citationCount": 0,
-      "url": "https://doi.org/10.1109/icccworkshops70794.2026.11796862"
+      "id": "doi:10.1109/mwc.2026.3674868",
+      "title": "When Semantic Communication and Sensing Meet Covert Communication: Analysis, Case Study, and Future Directions",
+      "type": "journal-article",
+      "published": "2026-12-01",
+      "citationCount": 1,
+      "url": "https://doi.org/10.1109/mwc.2026.3674868"
     },
     {
-      "id": "doi:10.1109/icccworkshops70794.2026.11796973",
-      "title": "Two-Timescale Covert Communication and Sensing in UAV-Enabled ISAC Networks",
-      "type": "conference",
-      "published": "2026-08-01",
+      "id": "doi:10.1109/tce.2026.3759441",
+      "title": "Covert Performance of Cooperative Jamming Aided UAV-NOMA Communication with Channel Inversion Power Control",
+      "type": "journal-article",
+      "published": "2026-12-02",
       "citationCount": 0,
-      "url": "https://doi.org/10.1109/icccworkshops70794.2026.11796973"
+      "url": "https://doi.org/10.1109/tce.2026.3759441"
     }
   ],
-  "fingerprint": "2026-11-23|2026-11-29|doi:10.1109/icccworkshops70794.2026.11796862,doi:10.1109/icccworkshops70794.2026.11796973,doi:10.1109/jsac.2026.3757812,doi:10.1109/tcomm.2026.3757354,doi:10.1109/twc.2026.3757230,doi:10.1117/12.3139788,doi:10.3390/electronics15235561,doi:10.48550/arxiv.2611.32506|波束成形:3,干扰/人工噪声:3,轨迹优化:3,通感一体化:3|doi:10.3390/electronics15235561,doi:10.1109/icccworkshops70794.2026.11796862,doi:10.1109/icccworkshops70794.2026.11796973",
-  "summary": "本周共新增8篇论文，涵盖期刊、会议和预印本，IEEE论文占5篇。热门主题包括波束成形、干扰/人工噪声、轨迹优化和通感一体化。值得关注论文有《联合波束成形和双无人机轨迹优化以辅助无人机ISAC系统中的友好干扰隐蔽通信》等。",
+  "fingerprint": "2026-11-30|2026-12-06|doi:10.1007/s40998-026-01314-w,doi:10.1016/j.jfranklin.2026.109305,doi:10.1109/etecom71863.2026.11811149,doi:10.1109/icecai72248.2026.11808723,doi:10.1109/ictc71249.2026.11797503,doi:10.1109/jiot.2026.3732857,doi:10.1109/jiot.2026.3735047,doi:10.1109/jiot.2026.3735870,doi:10.1109/jiot.2026.3737968,doi:10.1109/jiot.2026.3739275,doi:10.1109/jiot.2026.3739303,doi:10.1109/jiot.2026.3758831,doi:10.1109/jmass.2026.3728889,doi:10.1109/lpt.2026.3759316,doi:10.1109/mwc.2026.3674868,doi:10.1109/tce.2026.3759441,doi:10.1109/tvt.2026.3758608,doi:10.1109/tvt.2026.3758677,doi:10.1145/3862634,doi:10.48550/arxiv.2611.35898,doi:10.48550/arxiv.2612.01861|干扰/人工噪声:12,隐蔽通信:9,轨迹优化:8,波束成形:6|doi:10.1109/jiot.2026.3739275,doi:10.1109/mwc.2026.3674868,doi:10.1109/tce.2026.3759441",
+  "summary": "本周共新增论文21篇，涵盖期刊、会议和预印本，IEEE论文占比高达81%。热门主题包括干扰/人工噪声、隐蔽通信和轨迹优化，其中《UAV-Enabled ISAC Secure Communications: Joint Beamforming and Trajectory Design》等论文值得关注。",
   "summarySource": "ai"
 }
