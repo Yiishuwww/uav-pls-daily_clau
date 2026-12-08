@@ -5,8 +5,46 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:07:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:05:48 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
+    <item>
+      <title>Secrecy Energy-Efficient UAV-Assisted RSMA with User Pairing and Imperfect SIC</title>
+      <link>https://doi.org/10.1007/s40998-026-01323-9</link>
+      <guid isPermaLink="false">doi:10.1007/s40998-026-01323-9</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>This paper considers secrecy energy-efficient transmission in an unmanned aerial vehicle (UAV)-assisted rate-splitting multiple access (RSMA) system serving multiple user pairs in the presence of multiple eavesdroppers. A user-pairing strategy is employed to limit the number of simultaneously transmitted private streams and simplify inter-user interference management, while imperfect SIC is considered for both legitimate users and eavesdroppers. Secrecy energy efficiency (SEE) is maximized through the joint optimization of communication scheduling, common-rate allocation, transmit power, and the UAV trajectory. Owing to the fractional objective function and the strong coupling among discrete and continuous optimization variables, the resulting problem is non-convex. The Dinkelbach method is first applied to reformulate the fractional objective, after which the problem is decomposed into four subproblems using a block coordinate descent framework. Simulation results indicate that jointly optimizing these design variables yields higher SEE than optimizing only the transmit power or the UAV trajectory. The proposed RSMA system also achieves higher SEE and total secrecy rate than NOMA and OMA with lower energy consumption.</description>
+      <category>NOMA</category>
+      <category>安全速率</category>
+      <category>轨迹优化</category>
+    </item>
+    <item>
+      <title>GAW-FEEL: Joint Optimization of Physical Layer Security and UAV-Assisted Federated Edge Learning Efficiency via Guided Adaptive Weighting</title>
+      <link>https://doi.org/10.1109/tsipn.2026.3761084</link>
+      <guid isPermaLink="false">doi:10.1109/tsipn.2026.3761084</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The integration of Unmanned Aerial Vehicles (UAVs) into Federated Edge Learning (FEEL) presents a critical trilemma: balancing wireless communication confidentiality against strict energy constraints and channel-induced accuracy degradation. While Physical Layer Security (PLS) can enhance communication confidentiality against eavesdropping, the requisite injection of Artificial Noise (AN) creates a resource conflict with model transmission, while noise accumulation in both uplink and downlink channels further degrades learning accuracy. To rigorously address these interdependencies, we derive explicit convergence upper bounds under noisy two-way channels for both convex and non-convex loss functions, explicitly quantifying the cumulative effect of channel noise and local update heterogeneity on learning performance. Building upon this theoretical foundation, we formulate a joint optimization problem and propose an Alternating Optimization (AO) algorithm employing Sequential Least Squares Programming (SLSQP) to optimize transmission power, AN power ratios, and aggregation frequency. Critically, to resolve the inherent magnitude disparity among objectives (where energy consumption typically dominates accuracy metrics by orders of magnitude), we devise a Guided Adaptive Weighting (GAW) mechanism functioning as a closed-loop feedback controller. GAW dynamically recalibrates objective weights through bounded multiplicative updates based on real-time contribution ratios, progressively steering the relative objective contributions toward user-defined preferences while avoiding numerical scale dominance. Extensive simulations validate the analytical findings and demonstrate the framework&apos;s efficacy in achieving balanced and controllable trade-offs across heterogeneous UAV-assisted FEEL scenarios.</description>
+      <category>干扰/人工噪声</category>
+    </item>
+    <item>
+      <title>Covert Communication under Different Detection Schemes with a Flying Warden Swarm</title>
+      <link>https://doi.org/10.1109/tcomm.2026.3761481</link>
+      <guid isPermaLink="false">doi:10.1109/tcomm.2026.3761481</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Covert communication enables wireless transmissions undetectable by adversarial wardens. This paper investigates a block-stationary unmanned aerial vehicle (UAV) warden swarm employing the degenerate hard decision fusion scheme (DHDFS), hard decision fusion scheme (HDFS), and soft decision fusion scheme (SDFS) under the Bayes and Neyman–Pearson (NP) criteria. For precisely known warden locations, we derive the scheme-specific admissible-power boundaries. Furthermore, necessary relationships among the covertness thresholds corresponding to different detection schemes are analytically derived. For statistically known warden locations, we consider a representative binomial point process (BPP) model and derive the spatially averaged power boundaries of the three schemes. Additional analyses evaluate covertness for individual BPP realizations and examine the finite-blocklength applicability of the asymptotic results. Numerical results validate the analytical expressions and illustrate how the detection scheme, threshold configuration, and swarm geometry determine the admissible transmit power.</description>
+      <category>隐蔽通信</category>
+      <category>无人机集群</category>
+    </item>
+    <item>
+      <title>Low-Complexity Multi-Agent RL for Robust and Covert Wireless Communications</title>
+      <link>https://doi.org/10.1109/jiot.2026.3760853</link>
+      <guid isPermaLink="false">doi:10.1109/jiot.2026.3760853</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>This paper investigates wireless covert communication in unmanned aerial vehicle (UAV) networks, where UAVs (Alices) transmit covert messages to ground receivers (Bobs) while avoiding detection by adversarial detectors (Willies). We herein propose a multi-agent reinforcement learning (RL) approach to jointly optimize the UAV’s flight trajectory, transmit power, and antenna boresight angle. The proposed method improves the effective throughput at Bob while increasing the detection error probability (DEP) at Willie, thereby ensuring highly robust and covert UAV communications. Also, to mitigate the computational complexity of RL, we propose a hierarchical, low-complexity RL framework that adaptively adjusts transmission powers, antenna boresight angles, and flight trajectories of multiple UAVs, even in complex covert communication networks. Furthermore, we provide a convergence analysis for single-agent tabular Q-learning under a stationary finite MDP assumption and demonstrate the performance of the proposed framework through extensive simulations.</description>
+      <category>隐蔽通信</category>
+      <category>轨迹优化</category>
+      <category>无人机集群</category>
+      <category>深度强化学习</category>
+    </item>
     <item>
       <title>Secure Federated Learning in Multi-UAV Networks via Dynamic Role Partitioning and Cooperative Beamforming</title>
       <link>https://doi.org/10.1145/3862634</link>
@@ -1005,50 +1043,6 @@
       <guid isPermaLink="false">doi:10.3390/electronics15163608</guid>
       <pubDate>Thu, 13 Aug 2026 00:00:00 GMT</pubDate>
       <description>Open wireless propagation makes unmanned aerial vehicle (UAV) links vulnerable to eavesdroppers distributed over roads, building clusters, or other continuous regions. This paper proposes a low-rank threat-subspace method for cooperative secure beamforming from distributed ground transmitters to a legitimate UAV. Steering vectors sampled over one or multiple azimuth–elevation threat regions are concatenated into a training matrix, whose dominant left singular vectors compactly represent regional exposure. The legitimate steering vector is projected onto the orthogonal complement of this subspace and power-normalized. We prove global optimality of the normalized projection for every feasible retained rank, derive a leakage bound from the first discarded singular value, and introduce uncertainty padding for independently mismatched region boundaries. Simulations evaluate disconnected and volumetric regions, deterministic geometries, Rician scattering, channel and phase errors, non-colluding and colluding eavesdroppers, and covariance-reconstruction and sampled peak-leakage baselines. In the default setting, six modes retain 98% of the sector energy, and the proposed method reduces average leakage to −26.25 dB, compared with −19.41 dB for pointwise nulling and −9.89 dB for maximum-ratio transmission. Independent boundary-error tests show that interval padding stabilizes leakage at the cost of desired gain, while multi-region tests quantify the progressive increase in effective rank. The results establish both the applicability limits and the low-overhead advantages of spatial-structure-based secure beamforming.</description>
-      <category>波束成形</category>
-      <category>无人机集群</category>
-    </item>
-    <item>
-      <title>Secure Coverage Enhancement in Aerial Reconfigurable Intelligent Surface-Assisted High-Speed Train Communication Systems</title>
-      <link>https://arxiv.org/abs/2608.12046v2</link>
-      <guid isPermaLink="false">arxiv:2608.12046</guid>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
-      <description>High-speed trains (HSTs) have become a prominent means of transportation, requiring high data rates and reliable communication services for HST passengers. However, the wireless channels in HST communication systems are susceptible to various security threats, including eavesdropping. Addressing these security concerns is therefore of critical importance. One promising technology for enhancing security is the integration of a reconfigurable intelligent surface (RIS) on an unmanned aerial vehicle, referred to as an aerial reconfigurable intelligent surface (ARIS). This technology offers significant potential for improving wireless network performance, though it also introduces unique challenges in terms of physical layer security (PLS). This paper investigates the PLS of ARIS-aided HST communication systems. A problem of maximizing the weighted sum secrecy rate is formulated by jointly optimizing the active beamforming at the base station (BS) and the phase shift at the ARIS, subject to constrains on the BS transmit power and the unit modulus of the ARIS reflecting coefficient. To address this problem, a joint optimization algorithm is proposed using the block coordinate descent method. Specifically, the problem is decomposed into two subproblems: active beamforming design and ARIS phase shift optimization. The active beamforming is optimally designed via the successive convex approximation technique, while the ARIS phase shift is efficiently updated using the alternating direction method of multipliers technique. Simulation results demonstrate the rapid convergence of the proposed algorithm, which achieves a higher secrecy rate compared to existing methods in the literature.</description>
-      <category>RIS/IRS</category>
-      <category>安全速率</category>
-      <category>波束成形</category>
-    </item>
-    <item>
-      <title>Gbps-rate sub-noise free-space optical communication using optical frequency comb diversity</title>
-      <link>https://doi.org/10.1364/optcon.603969</link>
-      <guid isPermaLink="false">doi:10.1364/optcon.603969</guid>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
-      <description>High-security wireless communication is indispensable for mission-critical space-to-ground networks, unmanned aerial vehicle (UAV) data relays, and maritime optical links, where physical link deployment is impractical and a low probability of detection (LPD) is essential. Sub-noise communication, which embeds information signals beneath the noise floor, provides a promising physical-layer security approach. However, existing sub-noise communication schemes are typically constrained by limited bandwidth or low transmission rates. Here, we propose a Gbps-rate free-space optical (FSO) sub-noise communication scheme enabled by optical frequency comb (OFC) diversity. By exploiting phase-coherent combining of a 40-line OFC, the proposed architecture extracts communication signals from noise-dominated observations and achieves a 15 dB processing gain. Numerical simulations demonstrate reliable recovery of a 10 Gbps carrier-suppressed double-sideband (CS-DSB) signal at an extreme input in-band SNR of -8 dB, satisfying the forward error correction (FEC) threshold of 10 −3 . Furthermore, Kullback-Leibler (KL) divergence analysis supports the statistical covertness of the proposed scheme by revealing low distinguishability between signal-present and noise-only hypotheses. This work proposes and numerically validates an OFC-diversity-enabled communication architecture for Gbps-rate sub-noise free-space optical transmission under the adopted coherent reception assumptions, providing a scalable approach toward high-capacity LPD optical links.</description>
-      <category>隐蔽通信</category>
-    </item>
-    <item>
-      <title>DRL-based joint optimization for secure and efficient communication in UAV-RIS assisted 6G networks</title>
-      <link>https://doi.org/10.1016/j.iot.2026.102060</link>
-      <guid isPermaLink="false">doi:10.1016/j.iot.2026.102060</guid>
-      <pubDate>Mon, 10 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Unmanned Aerial Vehicles (UAVs) and Reconfigurable Intelligent Surfaces (RIS) are a promising Sixth Generation (6G) wireless technology which provides enhanced coverage and connectivity in urban environments where non-line-of-sight (NLoS) propagation is common. Despite these potentials, the implementation of UAV-RIS-assisted systems is hindered by a number of unsolved issues, such as inefficient UAV flight paths, computationally demanding optimization processes, and the lack of security measures. These problems have a negative impact on key performance metrics, including secrecy rate, throughput, and energy efficiency. To deal with these issues, this paper proposes a single framework that simultaneously maximize energy use, enhances secrecy rate, and responds to changing network conditions in real time. The proposed framework uses the Block Coordinate Descent (BCD) and Alternating Direction Method of Multipliers (ADMM) to decouple interdependent variables, allowing the UAV trajectories, RIS phase configurations, and power allocation to be optimized efficiently. An Artificial Noise(AN)-assisted beamforming scheme is also included, which intentionally degrades the channel quality of the potential attackers without affecting the quality of service (QoS) of the legitimate users, thus improving the physical-layer security. Moreover, a Deep Deterministic Policy Gradient (DDPG)-based feedback loop control mechanism is implemented to constantly adjust the UAV trajectories, RIS configuration, and power distribution in real time. The overall framework is simulated in MATLAB and then compared with baseline schemes to demonstrate its effectiveness. Simulation results show that the proposed approach outperforms the baseline schemes by achieving 5.63% average improvement in secrecy rate, 29.48% in energy efficiency, and 36.58% in minimum achievable rate compared to both Deep Reinforcement Learning with Proximal Policy Optimization (DRL-PPO) and Multi-Agent Twin Delayed Deep Deterministic Policy Gradient (MATD3).</description>
-      <category>RIS/IRS</category>
-      <category>干扰/人工噪声</category>
-      <category>安全速率</category>
-      <category>波束成形</category>
-      <category>深度强化学习</category>
-      <category>资源分配</category>
-    </item>
-    <item>
-      <title>Dynamic Role Allocation in Cooperative Secure UAV-ISAC Networks</title>
-      <link>https://doi.org/10.1109/ojcoms.2026.3719395</link>
-      <guid isPermaLink="false">doi:10.1109/ojcoms.2026.3719395</guid>
-      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
-      <description>This paper proposes a novel physical-layer security framework for multi-UAV Integrated Sensing and Communication (ISAC) networks operating in adversarial environments. To maximize the sum secrecy rate of legitimate ground users (GUs) while satisfying minimum sensing beampattern-gain constraints for target illumination, we introduce a dynamic role allocation mechanism in which each UAV can switch, on a per-time-slot basis, between an ISAC mode—combining coherent communications with radar sensing—and a dedicated artificial noise (AN) jammer mode. The resulting optimization is cast as a highly coupled Mixed-Integer Non-Linear Program (MINLP) that jointly optimizes binary role indicators, transmit beamforming and sensing covariance matrices, and UAV trajectories. We solve this problem with a tailored Alternating Optimization (AO) algorithm that integrates a penalty-based Convex-Concave Procedure (CCP) for the binary role subproblem, Semidefinite Relaxation (SDR) for the beamforming subproblem, and a trust-region Successive Convex Approximation (SCA) for the trajectory subproblem. Numerical results demonstrate that the proposed dynamic-role architecture consistently outperforms both a static dedicated-jammer scheme and a fully optimized all-ISAC embedded-AN benchmark, confirming that its secrecy advantage arises from adaptive spatial-functional specialization rather than from artificial-noise transmission alone. Furthermore, we characterize the fundamental tradeoff between secrecy performance and stringent sensing beampattern-gain constraints, showing that moderate sensing requirements can be accommodated with no secrecy penalty.</description>
-      <category>通感一体化</category>
-      <category>干扰/人工噪声</category>
-      <category>安全速率</category>
-      <category>轨迹优化</category>
       <category>波束成形</category>
       <category>无人机集群</category>
     </item>

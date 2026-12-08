@@ -1,7 +1,125 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T12:07:23+08:00",
+  "updatedAt": "2026-12-08T16:05:48+08:00",
   "papers": [
+    {
+      "title": "Secrecy Energy-Efficient UAV-Assisted RSMA with User Pairing and Imperfect SIC",
+      "authors": [
+        "Tran T. Phuong",
+        "Tran Manh Hoang",
+        "Bui Anh Duc",
+        "Thanh Trung Nguyen"
+      ],
+      "abstract": "This paper considers secrecy energy-efficient transmission in an unmanned aerial vehicle (UAV)-assisted rate-splitting multiple access (RSMA) system serving multiple user pairs in the presence of multiple eavesdroppers. A user-pairing strategy is employed to limit the number of simultaneously transmitted private streams and simplify inter-user interference management, while imperfect SIC is considered for both legitimate users and eavesdroppers. Secrecy energy efficiency (SEE) is maximized through the joint optimization of communication scheduling, common-rate allocation, transmit power, and the UAV trajectory. Owing to the fractional objective function and the strong coupling among discrete and continuous optimization variables, the resulting problem is non-convex. The Dinkelbach method is first applied to reformulate the fractional objective, after which the problem is decomposed into four subproblems using a block coordinate descent framework. Simulation results indicate that jointly optimizing these design variables yields higher SEE than optimizing only the transmit power or the UAV trajectory. The proposed RSMA system also achieves higher SEE and total secrecy rate than NOMA and OMA with lower energy consumption.",
+      "doi": "10.1007/s40998-026-01323-9",
+      "venue": "Iranian Journal of Science and Technology, Transactions of Electrical Engineering",
+      "publisher": "Springer Science and Business Media LLC",
+      "type": "journal-article",
+      "published": "2026-12-08",
+      "url": "https://doi.org/10.1007/s40998-026-01323-9",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s40998-026-01323-9.pdf",
+      "sources": [
+        "crossref",
+        "springer"
+      ],
+      "tags": [
+        "NOMA",
+        "安全速率",
+        "轨迹优化"
+      ],
+      "score": 26,
+      "firstSeen": "2026-12-08",
+      "summaryZh": "研究问题：如何实现无人机辅助的RSMA系统中多用户对在存在多个窃听者时的保密节能传输。 方法：采用用户配对策略限制同时传输的私有流数量，并考虑合法用户和窃听者的不完美SIC，通过联合优化通信调度、共同速率分配、发射功率和无人机轨迹来最大化保密能量效率。 主要结论：联合优化设计变量比单独优化发射功率或无人机轨迹能获得更高的保密能量效率，且所提出的RSMA系统在保密能量效率和总保密率方面优于NOMA和OMA，同时具有更低的能耗。",
+      "id": "doi:10.1007/s40998-026-01323-9"
+    },
+    {
+      "title": "GAW-FEEL: Joint Optimization of Physical Layer Security and UAV-Assisted Federated Edge Learning Efficiency via Guided Adaptive Weighting",
+      "authors": [
+        "Xin Fan",
+        "Zhenyu Zheng",
+        "Xiujuan Zhang",
+        "Dan Luo",
+        "Hongyan Xu",
+        "Longteng Kong",
+        "Chuanwen Luo"
+      ],
+      "abstract": "The integration of Unmanned Aerial Vehicles (UAVs) into Federated Edge Learning (FEEL) presents a critical trilemma: balancing wireless communication confidentiality against strict energy constraints and channel-induced accuracy degradation. While Physical Layer Security (PLS) can enhance communication confidentiality against eavesdropping, the requisite injection of Artificial Noise (AN) creates a resource conflict with model transmission, while noise accumulation in both uplink and downlink channels further degrades learning accuracy. To rigorously address these interdependencies, we derive explicit convergence upper bounds under noisy two-way channels for both convex and non-convex loss functions, explicitly quantifying the cumulative effect of channel noise and local update heterogeneity on learning performance. Building upon this theoretical foundation, we formulate a joint optimization problem and propose an Alternating Optimization (AO) algorithm employing Sequential Least Squares Programming (SLSQP) to optimize transmission power, AN power ratios, and aggregation frequency. Critically, to resolve the inherent magnitude disparity among objectives (where energy consumption typically dominates accuracy metrics by orders of magnitude), we devise a Guided Adaptive Weighting (GAW) mechanism functioning as a closed-loop feedback controller. GAW dynamically recalibrates objective weights through bounded multiplicative updates based on real-time contribution ratios, progressively steering the relative objective contributions toward user-defined preferences while avoiding numerical scale dominance. Extensive simulations validate the analytical findings and demonstrate the framework's efficacy in achieving balanced and controllable trade-offs across heterogeneous UAV-assisted FEEL scenarios.",
+      "doi": "10.1109/tsipn.2026.3761084",
+      "venue": "IEEE Transactions on Signal and Information Processing over Networks",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-07",
+      "url": "https://doi.org/10.1109/tsipn.2026.3761084",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11830289",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "干扰/人工噪声"
+      ],
+      "score": 28,
+      "firstSeen": "2026-12-08",
+      "summaryZh": "研究问题：如何平衡物理层安全与无人机辅助联邦边缘学习效率之间的冲突。 方法：推导了在有噪声的双向信道下，对于凸和非凸损失函数的收敛上界，并提出了一个交替优化算法。 主要结论：通过引入引导自适应加权机制，实现了传输功率、人工噪声功率比和聚合频率的优化，从而提高了学习效率。",
+      "id": "doi:10.1109/tsipn.2026.3761084"
+    },
+    {
+      "title": "Covert Communication under Different Detection Schemes with a Flying Warden Swarm",
+      "authors": [
+        "Xin Sun",
+        "Tiancheng Wu",
+        "Wen Tian",
+        "Guangjie Liu",
+        "Xingwang Li"
+      ],
+      "abstract": "Covert communication enables wireless transmissions undetectable by adversarial wardens. This paper investigates a block-stationary unmanned aerial vehicle (UAV) warden swarm employing the degenerate hard decision fusion scheme (DHDFS), hard decision fusion scheme (HDFS), and soft decision fusion scheme (SDFS) under the Bayes and Neyman–Pearson (NP) criteria. For precisely known warden locations, we derive the scheme-specific admissible-power boundaries. Furthermore, necessary relationships among the covertness thresholds corresponding to different detection schemes are analytically derived. For statistically known warden locations, we consider a representative binomial point process (BPP) model and derive the spatially averaged power boundaries of the three schemes. Additional analyses evaluate covertness for individual BPP realizations and examine the finite-blocklength applicability of the asymptotic results. Numerical results validate the analytical expressions and illustrate how the detection scheme, threshold configuration, and swarm geometry determine the admissible transmit power.",
+      "doi": "10.1109/tcomm.2026.3761481",
+      "venue": "IEEE Transactions on Communications",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-07",
+      "url": "https://doi.org/10.1109/tcomm.2026.3761481",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11831622",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "隐蔽通信",
+        "无人机集群"
+      ],
+      "score": 25,
+      "firstSeen": "2026-12-08",
+      "summaryZh": "研究问题：在飞行守卫群中，如何实现不可检测的隐蔽通信？ 方法：采用不同检测方案（贝叶斯和Neyman-Pearson）下的退化解硬决策融合方案（DHDFS）、硬决策融合方案（HDFS）和软决策融合方案（SDFS）。 主要结论：推导了特定方案的容许功率边界，分析了不同检测方案的隐蔽性阈值关系，并验证了分析表达式和数值结果。",
+      "id": "doi:10.1109/tcomm.2026.3761481"
+    },
+    {
+      "title": "Low-Complexity Multi-Agent RL for Robust and Covert Wireless Communications",
+      "authors": [
+        "Hayoung Seong",
+        "Taewook Kim",
+        "Howon Lee"
+      ],
+      "abstract": "This paper investigates wireless covert communication in unmanned aerial vehicle (UAV) networks, where UAVs (Alices) transmit covert messages to ground receivers (Bobs) while avoiding detection by adversarial detectors (Willies). We herein propose a multi-agent reinforcement learning (RL) approach to jointly optimize the UAV’s flight trajectory, transmit power, and antenna boresight angle. The proposed method improves the effective throughput at Bob while increasing the detection error probability (DEP) at Willie, thereby ensuring highly robust and covert UAV communications. Also, to mitigate the computational complexity of RL, we propose a hierarchical, low-complexity RL framework that adaptively adjusts transmission powers, antenna boresight angles, and flight trajectories of multiple UAVs, even in complex covert communication networks. Furthermore, we provide a convergence analysis for single-agent tabular Q-learning under a stationary finite MDP assumption and demonstrate the performance of the proposed framework through extensive simulations.",
+      "doi": "10.1109/jiot.2026.3760853",
+      "venue": "IEEE Internet of Things Journal",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-07",
+      "url": "https://doi.org/10.1109/jiot.2026.3760853",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11829766",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "隐蔽通信",
+        "轨迹优化",
+        "无人机集群",
+        "深度强化学习"
+      ],
+      "score": 17,
+      "firstSeen": "2026-12-08",
+      "summaryZh": "研究问题：无人机网络中如何实现鲁棒且隐蔽的无线通信。 方法：提出一种多智能体强化学习方法，联合优化无人机的飞行轨迹、发射功率和天线波束指向角。 主要结论：该方法提高了Bob的有效吞吐量，同时增加了Willie的检测错误概率，确保了高度鲁棒的隐蔽无人机通信。",
+      "id": "doi:10.1109/jiot.2026.3760853"
+    },
     {
       "title": "Secure Federated Learning in Multi-UAV Networks via Dynamic Role Partitioning and Cooperative Beamforming",
       "authors": [
@@ -448,7 +566,7 @@
         "轨迹优化",
         "波束成形"
       ],
-      "score": 28,
+      "score": 26,
       "firstSeen": "2026-12-01",
       "summaryZh": "研究问题：在存在移动空中警卫的情况下，如何实现无人机辅助综合感知与通信（ISAC）系统的隐蔽通信。 方法：提出了一种预测ISAC框架，使用注意力增强的双向长短期记忆（Attn-BiLSTM）网络预测警卫的未来状态及其不确定性，并将其纳入信道重建和鲁棒设计。 主要结论：所提出的联合预测波束成形和轨迹优化方案通过交替优化框架（结合半定松弛（SDR）和连续凸近似（SCA））有效地解决了非凸问题，并实现了有效的性能平衡。",
       "id": "doi:10.1109/jiot.2026.3758831",
@@ -479,7 +597,7 @@
         "隐蔽通信",
         "深度强化学习"
       ],
-      "score": 25,
+      "score": 23,
       "firstSeen": "2026-12-01",
       "id": "doi:10.1016/j.jfranklin.2026.109305",
       "citationCount": 0
@@ -509,7 +627,7 @@
         "协作干扰",
         "安全速率"
       ],
-      "score": 23.5,
+      "score": 21.5,
       "firstSeen": "2026-12-01",
       "summaryZh": "研究问题：在存在多个潜在窃听者且位置不确定的情况下，如何实现双无人机协同干扰以服务于多个地面用户，并最大化用户间的最小累积安全吞吐量。 方法：通过联合优化无人机轨迹、用户调度和角色决策，采用最优协同连续悬停和飞行（co-SHF）结构，并通过连续凸近似进行有效求解。 主要结论：动态角色切换相较于固定角色基线提供了显著的保密吞吐量增益，且所提出的设计在保持与Retained-$z$ co-SHF相似保密性能的同时，具有更低的计算负担。",
       "id": "doi:10.1109/tvt.2026.3758677",
@@ -544,7 +662,7 @@
         "无人机集群",
         "资源分配"
       ],
-      "score": 18,
+      "score": 16,
       "firstSeen": "2026-12-01",
       "summaryZh": "研究问题：在多无人机辅助的ISACC网络中，如何进行资源分配以实现隐蔽通信并跟踪移动的守卫者。 方法：提出了一种基于扩展卡尔曼滤波（EKF）的守卫者跟踪和人工噪声（AN）增强隐蔽性的双功能波形，并设计了一种基于迭代算法的鲁棒联合波束成形和带宽分配方案。 主要结论：所提方案在32 dBm功率下，相较于EBA、ECSP和单站DBS-EKF基准，分别提高了5.2%、15.5%和44.1%，验证了多站点合作感知和EKF融合的优势。",
       "id": "doi:10.1109/tvt.2026.3758608",
@@ -577,7 +695,7 @@
         "轨迹优化",
         "波束成形"
       ],
-      "score": 34,
+      "score": 32,
       "firstSeen": "2026-11-30",
       "summaryZh": "研究问题：如何在不确定窃听者位置的情况下，通过流体天线增强无人机安全通信系统的物理层安全性。 方法：采用基于采样的鲁棒设计，结合交替优化算法，优化无人机轨迹、传输波束形成和流体天线位置。 主要结论：所提出的联合设计实现了比传统方法更高的累积保密吞吐量。",
       "id": "doi:10.48550/arxiv.2611.35898",
@@ -3055,7 +3173,7 @@
       "id": "doi:10.1109/ojcoms.2026.3725175",
       "citationCount": 2,
       "tldr": "Investigation of phase quantization in a UAV-mounted STAR-RIS-assisted downlink non-orthogonal multiple access (NOMA) network to maximize secrecy rate demonstrates that QAT enables efficient low-bit STAR-RIS operation, reducing hardware complexity and signaling overhead while preserving secrecy performance, thereby enhancing the practical viability of the proposed framework.",
-      "oaPdfUrl": "https://doi.org/10.1109/ojcoms.2026.3725175",
+      "oaPdfUrl": "https://xplorestaging.ieee.org/ielx8/8782661/11343983/11658898.pdf?arnumber=11658898",
       "summaryZh": "研究问题：如何通过量化感知学习提高无人机搭载STAR-RIS辅助的6G系统中的保密率。 方法：采用后训练量化（PTQ）和量化感知训练（QAT）两种方法，利用TD3智能体联合优化STAR-RIS相移和无人机定位，同时满足用户的最小服务质量（QoS）要求。 主要结论：量化感知训练（QAT）在低分辨率下优于后训练量化（PTQ），在3比特分辨率下QAT保持接近连续的性能，且保密率损失小于1%，显著降低了2比特分辨率下的性能下降。"
     },
     {
