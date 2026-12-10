@@ -1,47 +1,47 @@
 {
-  "updatedAt": "2026-12-10T19:09:38+08:00",
-  "updatedCN": "2026-12-10 19:09",
+  "updatedAt": "2026-12-10T19:27:44+08:00",
+  "updatedCN": "2026-12-10 19:27",
   "sources": [
     {
       "name": "arxiv",
       "ok": true,
       "count": 1,
-      "ms": 1835,
+      "ms": 3352,
       "error": null
     },
     {
       "name": "openalex",
       "ok": true,
       "count": 8,
-      "ms": 11791,
+      "ms": 1490,
       "error": null
     },
     {
       "name": "crossref",
       "ok": true,
-      "count": 129,
-      "ms": 42599,
+      "count": 130,
+      "ms": 38483,
       "error": null
     },
     {
       "name": "ieee",
-      "ok": false,
-      "count": 0,
-      "ms": 1672,
-      "error": "IEEE Xplore 所有查询均失败"
+      "ok": true,
+      "count": 18,
+      "ms": 22981,
+      "error": null
     },
     {
       "name": "doaj",
       "ok": true,
       "count": 12,
-      "ms": 11833,
+      "ms": 12481,
       "error": null
     },
     {
       "name": "zenodo",
       "ok": true,
       "count": 1,
-      "ms": 4603,
+      "ms": 107352,
       "error": null
     }
   ]
