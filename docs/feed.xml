@@ -5,7 +5,7 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:34:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:40:57 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
     <item>
       <title>Secrecy Energy-Efficient UAV-Assisted RSMA with User Pairing and Imperfect SIC</title>
@@ -546,6 +546,15 @@
       <category>资源分配</category>
     </item>
     <item>
+      <title>Joint Power—Position Optimization for Secure URLLC in UAV-Enabled Cell-Free Downlink System with Passive Eavesdroppers</title>
+      <link>https://doi.org/10.23919/cje.2026.00.036</link>
+      <guid isPermaLink="false">doi:10.23919/cje.2026.00.036</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Motivated by sixth-generation air-ground integrated networks, we explore secure ultra-reliable low-latency communication (URLLC) in an unmanned aerial vehicle (UAV)-enabled cell-free downlink with imperfect channel state information (CSI) and passive eavesdroppers without instantaneous CSI in this study. The objective is to minimize communication energy while ensuring finite-blocklength reliability and secrecy. The challenge lies in addressing the stringent reliability and latency requirements of URLLC while securing the system against passive eavesdropping. To tackle this, we derive a use-and-then-forget-based deterministic signal-to-interference-plus-noise ratio lower bound for legitimate links, and propose a statistics-based eavesdropping bound using large-scale information. An alternating optimization based semidefinite relaxation and successive convex approximation algorithm is developed, alternately solving a convex semidefinite programming problem for power allocation and a convex quadratic programming problem for UAV deployment. Simulations show that the proposed method reduces total transmit power by 19.8%-30.3% and improves the minimum secrecy rate by 6.7%-12.6% compared to representative baselines, revealing a clear latency-power-secrecy tradeoff and fast convergence.</description>
+      <category>安全速率</category>
+      <category>资源分配</category>
+    </item>
+    <item>
       <title>An unmanned aerial vehicle-carried RIS covert communication mechanism</title>
       <link>https://doi.org/10.1016/j.phycom.2026.103462</link>
       <guid isPermaLink="false">doi:10.1016/j.phycom.2026.103462</guid>
@@ -1036,15 +1045,6 @@
       <category>空天地网络</category>
       <category>资源分配</category>
       <category>MIMO</category>
-    </item>
-    <item>
-      <title>Low-Rank Modeling of Continuous Threat Regions for Cooperative Secure Beamforming in UAV Networks</title>
-      <link>https://doi.org/10.3390/electronics15163608</link>
-      <guid isPermaLink="false">doi:10.3390/electronics15163608</guid>
-      <pubDate>Thu, 13 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Open wireless propagation makes unmanned aerial vehicle (UAV) links vulnerable to eavesdroppers distributed over roads, building clusters, or other continuous regions. This paper proposes a low-rank threat-subspace method for cooperative secure beamforming from distributed ground transmitters to a legitimate UAV. Steering vectors sampled over one or multiple azimuth–elevation threat regions are concatenated into a training matrix, whose dominant left singular vectors compactly represent regional exposure. The legitimate steering vector is projected onto the orthogonal complement of this subspace and power-normalized. We prove global optimality of the normalized projection for every feasible retained rank, derive a leakage bound from the first discarded singular value, and introduce uncertainty padding for independently mismatched region boundaries. Simulations evaluate disconnected and volumetric regions, deterministic geometries, Rician scattering, channel and phase errors, non-colluding and colluding eavesdroppers, and covariance-reconstruction and sampled peak-leakage baselines. In the default setting, six modes retain 98% of the sector energy, and the proposed method reduces average leakage to −26.25 dB, compared with −19.41 dB for pointwise nulling and −9.89 dB for maximum-ratio transmission. Independent boundary-error tests show that interval padding stabilizes leakage at the cost of desired gain, while multi-region tests quantify the progressive increase in effective rank. The results establish both the applicability limits and the low-overhead advantages of spatial-structure-based secure beamforming.</description>
-      <category>波束成形</category>
-      <category>无人机集群</category>
     </item>
   </channel>
 </rss>

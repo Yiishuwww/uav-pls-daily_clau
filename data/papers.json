@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T15:34:20+08:00",
+  "updatedAt": "2026-12-10T10:40:57+08:00",
   "papers": [
     {
       "title": "Secrecy Energy-Efficient UAV-Assisted RSMA with User Pairing and Imperfect SIC",
@@ -20,7 +20,8 @@
       "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s40998-026-01323-9.pdf",
       "sources": [
         "crossref",
-        "springer"
+        "springer",
+        "openalex"
       ],
       "tags": [
         "NOMA",
@@ -60,7 +61,8 @@
       "score": 28,
       "firstSeen": "2026-12-08",
       "summaryZh": "研究问题：如何平衡物理层安全与无人机辅助联邦边缘学习效率之间的冲突。 方法：推导了在有噪声的双向信道下，对于凸和非凸损失函数的收敛上界，并提出了一个交替优化算法。 主要结论：通过引入引导自适应加权机制，实现了传输功率、人工噪声功率比和聚合频率的优化，从而提高了学习效率。",
-      "id": "doi:10.1109/tsipn.2026.3761084"
+      "id": "doi:10.1109/tsipn.2026.3761084",
+      "citationCount": 0
     },
     {
       "title": "Covert Communication under Different Detection Schemes with a Flying Warden Swarm",
@@ -89,7 +91,8 @@
       "score": 25,
       "firstSeen": "2026-12-08",
       "summaryZh": "研究问题：在飞行守卫群中，如何实现不可检测的隐蔽通信？ 方法：采用不同检测方案（贝叶斯和Neyman-Pearson）下的退化解硬决策融合方案（DHDFS）、硬决策融合方案（HDFS）和软决策融合方案（SDFS）。 主要结论：推导了特定方案的容许功率边界，分析了不同检测方案的隐蔽性阈值关系，并验证了分析表达式和数值结果。",
-      "id": "doi:10.1109/tcomm.2026.3761481"
+      "id": "doi:10.1109/tcomm.2026.3761481",
+      "citationCount": 0
     },
     {
       "title": "Low-Complexity Multi-Agent RL for Robust and Covert Wireless Communications",
@@ -118,7 +121,8 @@
       "score": 17,
       "firstSeen": "2026-12-08",
       "summaryZh": "研究问题：无人机网络中如何实现鲁棒且隐蔽的无线通信。 方法：提出一种多智能体强化学习方法，联合优化无人机的飞行轨迹、发射功率和天线波束指向角。 主要结论：该方法提高了Bob的有效吞吐量，同时增加了Willie的检测错误概率，确保了高度鲁棒的隐蔽无人机通信。",
-      "id": "doi:10.1109/jiot.2026.3760853"
+      "id": "doi:10.1109/jiot.2026.3760853",
+      "citationCount": 0
     },
     {
       "title": "Secure Federated Learning in Multi-UAV Networks via Dynamic Role Partitioning and Cooperative Beamforming",
@@ -184,7 +188,7 @@
         "协作干扰",
         "资源分配"
       ],
-      "score": 34,
+      "score": 32,
       "firstSeen": "2026-12-04",
       "summaryZh": "研究问题：如何提高无人机-NOMA通信在空中网络中的隐蔽性。 方法：提出一种基于叠加的空中到地面（A2G）隐蔽通信框架，结合NOMA、合作干扰和信道反转功率控制（CIPC）策略。 主要结论：通过动态调整传输功率以适应信道变化，提高通信隐蔽性，并通过PSO算法优化功率和3D位置，验证了理论分析的有效性。",
       "id": "doi:10.1109/tce.2026.3759441",
@@ -216,7 +220,7 @@
         "协作干扰",
         "轨迹优化"
       ],
-      "score": 28,
+      "score": 26,
       "firstSeen": "2026-12-04",
       "summaryZh": "研究问题：如何实现VLC-UAV通信中的隐蔽通信，同时优化UAV轨迹和块长度设计。 方法：提出了一种合作干扰辅助的隐蔽VLC-UAV方案，并使用交替优化算法联合优化UAV轨迹和整数块长度。 主要结论：所提出的方案能够实现快速收敛并比传统基准方法获得更高的效用。",
       "id": "doi:10.1109/lpt.2026.3759316",
@@ -1644,8 +1648,38 @@
       "id": "doi:10.1109/sr.2025.3639323",
       "citationCount": 2,
       "tldr": "This article presents the first survey that consolidates and extends the EE perspective in IRS-assisted UAV communications, and investigates cutting-edge optimization algorithms, which jointly manage UAV mobility, IRS beamforming, and computational offloading to reduce energy consumption.",
-      "oaPdfUrl": "https://xplorestaging.ieee.org/ielx8/10347229/11301975/11278464.pdf?arnumber=11278464",
+      "oaPdfUrl": "https://ieeexplore.ieee.org/ielx8/10347229/11301975/11278464.pdf?arnumber=11278464",
       "summaryZh": "研究问题：如何通过集成智能反射面（IRS）技术提高无人机（UAV）通信的能量效率。 方法：对IRS辅助无人机通信的能量效率进行综合调查，重点关注轨迹优化、功率控制、合作部署和加密传输等领域，并探讨了多种IRS部署策略。 主要结论：通过集成IRS技术，可以动态提高链路可靠性、频谱效率和能量节省，从而有效提升无人机通信的能量效率。"
+    },
+    {
+      "title": "Joint Power—Position Optimization for Secure URLLC in UAV-Enabled Cell-Free Downlink System with Passive Eavesdroppers",
+      "authors": [
+        "Zhicong Ye",
+        "Jie Zeng",
+        "Zheng Yang",
+        "Hua Song",
+        "Haitao Du",
+        "Tiejun Lv"
+      ],
+      "abstract": "Motivated by sixth-generation air-ground integrated networks, we explore secure ultra-reliable low-latency communication (URLLC) in an unmanned aerial vehicle (UAV)-enabled cell-free downlink with imperfect channel state information (CSI) and passive eavesdroppers without instantaneous CSI in this study. The objective is to minimize communication energy while ensuring finite-blocklength reliability and secrecy. The challenge lies in addressing the stringent reliability and latency requirements of URLLC while securing the system against passive eavesdropping. To tackle this, we derive a use-and-then-forget-based deterministic signal-to-interference-plus-noise ratio lower bound for legitimate links, and propose a statistics-based eavesdropping bound using large-scale information. An alternating optimization based semidefinite relaxation and successive convex approximation algorithm is developed, alternately solving a convex semidefinite programming problem for power allocation and a convex quadratic programming problem for UAV deployment. Simulations show that the proposed method reduces total transmit power by 19.8%-30.3% and improves the minimum secrecy rate by 6.7%-12.6% compared to representative baselines, revealing a clear latency-power-secrecy tradeoff and fast convergence.",
+      "doi": "10.23919/cje.2026.00.036",
+      "venue": "Chinese Journal of Electronics",
+      "publisher": "CIE",
+      "type": "journal-article",
+      "published": "2026-11-01",
+      "url": "https://doi.org/10.23919/cje.2026.00.036",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11840644",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "安全速率",
+        "资源分配"
+      ],
+      "score": 26,
+      "firstSeen": "2026-12-10",
+      "summaryZh": "研究问题：在UAV辅助的无小区下行系统中，如何实现安全URLLC通信，同时最小化通信能量并确保有限块长度的可靠性和保密性。 方法：提出基于使用后遗忘的确定性信噪比下界和基于大规模信息的统计窃听界限，并开发交替优化的半定松弛和连续凸逼近算法。 主要结论：所提方法相比基线方案，总发射功率降低19.8%-30.3%，最小保密率提高6.7%-12.6%，揭示了明显的延迟-功率-保密性权衡和快速收敛。",
+      "id": "doi:10.23919/cje.2026.00.036"
     },
     {
       "title": "An unmanned aerial vehicle-carried RIS covert communication mechanism",
@@ -3173,7 +3207,7 @@
       "id": "doi:10.1109/ojcoms.2026.3725175",
       "citationCount": 2,
       "tldr": "Investigation of phase quantization in a UAV-mounted STAR-RIS-assisted downlink non-orthogonal multiple access (NOMA) network to maximize secrecy rate demonstrates that QAT enables efficient low-bit STAR-RIS operation, reducing hardware complexity and signaling overhead while preserving secrecy performance, thereby enhancing the practical viability of the proposed framework.",
-      "oaPdfUrl": "https://xplorestaging.ieee.org/ielx8/8782661/11343983/11658898.pdf?arnumber=11658898",
+      "oaPdfUrl": "https://ieeexplore.ieee.org/ielx8/8782661/11343983/11658898.pdf?arnumber=11658898",
       "summaryZh": "研究问题：如何通过量化感知学习提高无人机搭载STAR-RIS辅助的6G系统中的保密率。 方法：采用后训练量化（PTQ）和量化感知训练（QAT）两种方法，利用TD3智能体联合优化STAR-RIS相移和无人机定位，同时满足用户的最小服务质量（QoS）要求。 主要结论：量化感知训练（QAT）在低分辨率下优于后训练量化（PTQ），在3比特分辨率下QAT保持接近连续的性能，且保密率损失小于1%，显著降低了2比特分辨率下的性能下降。"
     },
     {
@@ -3381,7 +3415,7 @@
       "id": "doi:10.1109/ojcoms.2026.3719395",
       "citationCount": 0,
       "tldr": "Numerical results demonstrate that the proposed dynamic-role architecture consistently outperforms both a static dedicated-jammer scheme and a fully optimized all-ISAC embedded-AN benchmark, confirming that its secrecy advantage arises from adaptive spatial-functional specialization rather than from artificial-noise transmission alone.",
-      "oaPdfUrl": "https://xplorestaging.ieee.org/ielx8/8782661/11343983/11640741.pdf?arnumber=11640741",
+      "oaPdfUrl": "https://ieeexplore.ieee.org/ielx8/8782661/11343983/11640741.pdf?arnumber=11640741",
       "summaryZh": "研究问题：在对抗环境中，如何通过动态角色分配机制最大化合法地面用户的保密速率，同时满足目标照明最小传感波束图案增益约束。 方法：提出了一种基于交替优化的算法，该算法结合了基于惩罚的凸凹过程、半定松弛和信任域连续凸近似来解决高度耦合的混合整数非线性规划问题。 主要结论：动态角色架构在保密性方面优于静态专用干扰器方案和完全优化的全ISAC内嵌干扰器基准，其优势源于自适应空间-功能专业化而非仅人工噪声传输。"
     },
     {
