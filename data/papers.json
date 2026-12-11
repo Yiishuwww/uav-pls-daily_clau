@@ -1,7 +1,66 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T19:28:13+08:00",
+  "updatedAt": "2026-12-11T19:58:17+08:00",
   "papers": [
+    {
+      "title": "Physical Layer Security of Slant-Path UAV-to-Ground FSO Links over Fisher-Snedecor F Turbulence with Multiple Eavesdroppers",
+      "authors": [
+        "Kavitha Kamatchi",
+        "Prabu Krishnan"
+      ],
+      "abstract": "This letter studies the physical layer security (PLS) of a slant-path unmanned aerial vehicle (UAV)-to-ground free-space optical (FSO) downlink in the presence of multiple ground eavesdroppers. The composite channel includes path loss, Fisher-Snedecor F turbulence whose parameters are computed from the slant path through a height-dependent refractive-index structure profile with aperture averaging, non-zero boresight pointing errors caused by hovering jitter, and angle-of-arrival (AoA) fluctuations. The channel statistics and the probability of strictly positive secrecy capacity for a single eavesdropper are derived in closed form, and the secrecy outage probability (SOP) for N eavesdroppers is obtained as an exact single integral. The asymptotic analysis gives the secrecy diversity order min (α,ζ2)/2 and clarifies its relation to the AoA outage floor. The results show that pointing jitter dominates the secrecy performance, and that an optimal UAV height exists owing to the trade-off between near-ground turbulence and link length. Monte Carlo simulations validate the analysis.",
+      "doi": "10.1109/lwc.2026.3762627",
+      "venue": "IEEE Wireless Communications Letters",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-10",
+      "url": "https://doi.org/10.1109/lwc.2026.3762627",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11841821",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "安全速率",
+        "保密中断"
+      ],
+      "score": 34,
+      "firstSeen": "2026-12-11",
+      "summaryZh": "研究问题：研究斜路径无人机到地面自由空间光通信链路的物理层安全性，在存在多个窃听者的情况下。 方法：推导了信道统计和单窃听者严格正保密容量的概率，并获得了N个窃听者的保密中断概率。 主要结论：指向抖动主导保密性能，存在一个最优的无人机高度，这是由于近地湍流和链路长度之间的权衡。",
+      "id": "doi:10.1109/lwc.2026.3762627"
+    },
+    {
+      "title": "Embedding Identity-Aware Parameter-Sharing MARL for Secure RSMA-based HetUAV Networks",
+      "authors": [
+        "Ji He",
+        "Lijie Zheng",
+        "Zhiwei Zhang",
+        "Shih Yu Chang",
+        "Yulong Shen"
+      ],
+      "abstract": "This paper exploits the architectural advantages of Heterogeneous UAV Networks (HetUAVNs) to mitigate the severe eavesdropping risks inherent in broadcast aerial channels. We propose a scalable and secure collaborative framework where diverse aerial agents assume specialized roles to enhance secrecy: dedicated jamming UAVs actively impair eavesdroppers through cooperative jamming, while multi-antenna Aerial Base Stations (ABSs) employ Rate-Splitting Multiple Access (RSMA) to focus on serving legitimate users under dynamic interference. To tackle the strong coupling among UAV mobility, RSMA precoding, and jamming policies, we formulate a long-term secrecy rate maximization problem and design a Heterogeneous Parameter-Sharing Proximal Policy Optimization (HePS-PPO) algorithm. Specifically, HePS-PPO incorporates a learnable identity-aware embedding mechanism and a padding-based action alignment strategy to enable scalable coordination among agents with fundamentally distinct roles and action spaces. Finally, we conduct a computational complexity analysis to illustrate the low training overhead of our approach. Extensive simulation results demonstrate that HePS-PPO achieves significant advantages in both secrecy rate and training stability compared to various baselines under diverse environmental parameters, further providing in-depth insights into the learned collaborative mobility patterns and friendly-jamming behaviors through trajectory visualizations.",
+      "doi": "10.1109/twc.2026.3762731",
+      "venue": "IEEE Transactions on Wireless Communications",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-10",
+      "url": "https://doi.org/10.1109/twc.2026.3762731",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11841909",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "干扰/人工噪声",
+        "协作干扰",
+        "安全速率",
+        "轨迹优化",
+        "无人机集群",
+        "深度强化学习"
+      ],
+      "score": 13,
+      "firstSeen": "2026-12-11",
+      "summaryZh": "研究问题：如何通过参数共享和身份感知来增强HetUAV网络的RSMA安全性能？ 方法：提出HePS-PPO算法，结合身份感知嵌入和动作对齐策略，解决UAV移动性、RSMA预编码和干扰策略之间的强耦合问题。 主要结论：HePS-PPO在保密率和训练稳定性方面优于基线方法，并通过轨迹可视化揭示了协作移动模式和友好干扰行为。",
+      "id": "doi:10.1109/twc.2026.3762731"
+    },
     {
       "title": "Secrecy Energy-Efficient UAV-Assisted RSMA with User Pairing and Imperfect SIC",
       "authors": [
@@ -31,7 +90,8 @@
       "score": 26,
       "firstSeen": "2026-12-08",
       "summaryZh": "研究问题：如何实现无人机辅助的RSMA系统中多用户对在存在多个窃听者时的保密节能传输。 方法：采用用户配对策略限制同时传输的私有流数量，并考虑合法用户和窃听者的不完美SIC，通过联合优化通信调度、共同速率分配、发射功率和无人机轨迹来最大化保密能量效率。 主要结论：联合优化设计变量比单独优化发射功率或无人机轨迹能获得更高的保密能量效率，且所提出的RSMA系统在保密能量效率和总保密率方面优于NOMA和OMA，同时具有更低的能耗。",
-      "id": "doi:10.1007/s40998-026-01323-9"
+      "id": "doi:10.1007/s40998-026-01323-9",
+      "citationCount": 0
     },
     {
       "title": "GAW-FEEL: Joint Optimization of Physical Layer Security and UAV-Assisted Federated Edge Learning Efficiency via Guided Adaptive Weighting",
@@ -153,7 +213,7 @@
         "深度强化学习",
         "联邦学习"
       ],
-      "score": 18,
+      "score": 16,
       "firstSeen": "2026-12-04",
       "citationCount": 0,
       "tldr": "GAMA-SAC is designed, a DRL algorithm that employs graph attention networks to encode the swarm’s dynamic topology and a structured multi-head actor to natively handle heterogeneous discrete-continuous action types to solve the resulting non-convex problem over a high-dimensional hybrid action space.",

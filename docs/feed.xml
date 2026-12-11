@@ -5,8 +5,30 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:28:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:58:17 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
+    <item>
+      <title>Physical Layer Security of Slant-Path UAV-to-Ground FSO Links over Fisher-Snedecor F Turbulence with Multiple Eavesdroppers</title>
+      <link>https://doi.org/10.1109/lwc.2026.3762627</link>
+      <guid isPermaLink="false">doi:10.1109/lwc.2026.3762627</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>This letter studies the physical layer security (PLS) of a slant-path unmanned aerial vehicle (UAV)-to-ground free-space optical (FSO) downlink in the presence of multiple ground eavesdroppers. The composite channel includes path loss, Fisher-Snedecor F turbulence whose parameters are computed from the slant path through a height-dependent refractive-index structure profile with aperture averaging, non-zero boresight pointing errors caused by hovering jitter, and angle-of-arrival (AoA) fluctuations. The channel statistics and the probability of strictly positive secrecy capacity for a single eavesdropper are derived in closed form, and the secrecy outage probability (SOP) for N eavesdroppers is obtained as an exact single integral. The asymptotic analysis gives the secrecy diversity order min (α,ζ2)/2 and clarifies its relation to the AoA outage floor. The results show that pointing jitter dominates the secrecy performance, and that an optimal UAV height exists owing to the trade-off between near-ground turbulence and link length. Monte Carlo simulations validate the analysis.</description>
+      <category>安全速率</category>
+      <category>保密中断</category>
+    </item>
+    <item>
+      <title>Embedding Identity-Aware Parameter-Sharing MARL for Secure RSMA-based HetUAV Networks</title>
+      <link>https://doi.org/10.1109/twc.2026.3762731</link>
+      <guid isPermaLink="false">doi:10.1109/twc.2026.3762731</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>This paper exploits the architectural advantages of Heterogeneous UAV Networks (HetUAVNs) to mitigate the severe eavesdropping risks inherent in broadcast aerial channels. We propose a scalable and secure collaborative framework where diverse aerial agents assume specialized roles to enhance secrecy: dedicated jamming UAVs actively impair eavesdroppers through cooperative jamming, while multi-antenna Aerial Base Stations (ABSs) employ Rate-Splitting Multiple Access (RSMA) to focus on serving legitimate users under dynamic interference. To tackle the strong coupling among UAV mobility, RSMA precoding, and jamming policies, we formulate a long-term secrecy rate maximization problem and design a Heterogeneous Parameter-Sharing Proximal Policy Optimization (HePS-PPO) algorithm. Specifically, HePS-PPO incorporates a learnable identity-aware embedding mechanism and a padding-based action alignment strategy to enable scalable coordination among agents with fundamentally distinct roles and action spaces. Finally, we conduct a computational complexity analysis to illustrate the low training overhead of our approach. Extensive simulation results demonstrate that HePS-PPO achieves significant advantages in both secrecy rate and training stability compared to various baselines under diverse environmental parameters, further providing in-depth insights into the learned collaborative mobility patterns and friendly-jamming behaviors through trajectory visualizations.</description>
+      <category>干扰/人工噪声</category>
+      <category>协作干扰</category>
+      <category>安全速率</category>
+      <category>轨迹优化</category>
+      <category>无人机集群</category>
+      <category>深度强化学习</category>
+    </item>
     <item>
       <title>Secrecy Energy-Efficient UAV-Assisted RSMA with User Pairing and Imperfect SIC</title>
       <link>https://doi.org/10.1007/s40998-026-01323-9</link>
@@ -1022,29 +1044,6 @@
       <category>空天地网络</category>
       <category>无人机集群</category>
       <category>深度强化学习</category>
-    </item>
-    <item>
-      <title>Quantization-Aware Learning for Secure and Resilient UAV-STAR-RIS-Enabled 6G Systems</title>
-      <link>https://doi.org/10.1109/ojcoms.2026.3725175</link>
-      <guid isPermaLink="false">doi:10.1109/ojcoms.2026.3725175</guid>
-      <pubDate>Thu, 27 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Secure and reliable wireless communication is a major requirement for upcoming 6G mission-critical applications, such as emergency response and public safety networks. In this respect, unmanned aerial vehicle (UAV)-mounted, simultaneously transmitting and reflecting reconfigurable intelligent surface (STAR-RIS) systems are expected to play an important role in enabling secure, mission-critical 6G communications. However, practical implementations require discrete phase shifts, which can introduce performance degradation due to phase quantization effects. In this paper, we investigate phase quantization in a UAV-mounted STAR-RIS-assisted downlink non-orthogonal multiple access (NOMA) network to maximize secrecy rate. Two approaches are considered, namely, post-training quantization (PTQ) and quantization-aware training (QAT). A Twin Delayed Deep Deterministic Policy Gradient (TD3) agent is developed to jointly optimize STAR-RIS phase shifts and UAV positioning while enforcing minimum quality-of-service (QoS) requirements for users. Simulation results show that QAT consistently outperforms PTQ, particularly at low resolutions. While PTQ suffers significant performance degradation under coarse quantization, QAT maintains near-continuous performance at 3-bit resolution with less than 1% secrecy rate loss, and significantly reduces degradation at 2 bits. These results demonstrate that QAT enables efficient low-bit STAR-RIS operation, reducing hardware complexity and signaling overhead while preserving secrecy performance, thereby enhancing the practical viability of the proposed framework.</description>
-      <category>RIS/IRS</category>
-      <category>NOMA</category>
-      <category>安全速率</category>
-      <category>深度强化学习</category>
-    </item>
-    <item>
-      <title>Joint Secure Beamforming and Computation Offloading for MIMO-Enabled SAGIN-ISCC Systems</title>
-      <link>https://doi.org/10.1109/tmc.2026.3727602</link>
-      <guid isPermaLink="false">doi:10.1109/tmc.2026.3727602</guid>
-      <pubDate>Tue, 25 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Integrated Sensing, Communication, and Computing (ISCC) in Space-Air-Ground Integrated Networks (SAGIN) is a key enabler for 6G intelligent services. However, the open wireless environment and multitier architecture of SAGIN increase vulnerability to eavesdropping, while security provisioning consumes resources that could otherwise enhance sensing, communication, and computing performance. To address this security-efficiency dilemma, we propose a secure multipleinput multiple-output (MIMO)-enabled SAGIN-ISCC framework that jointly optimizes beamforming and computation offloading, assuming the eavesdropper has been identified by dual-functional radar-communication (DFRC)-equipped uncrewed aerial vehicles (UAVs) with its channel state information (CSI) available. We design dualfunctional (sensing/communication) beamformers at ground users (GUs) and UAVs to spatially separate legitimate signals from interference and eavesdroppers, enabling secure transmission without sacrificing spectrum efficiency. The framework unifies ground-layer sensing and communication, UAV-assisted offloading, and satellitecomplementary computing. We formulate a non-convex problem over beamforming vectors, task offloading decisions, and computing resource allocation to minimize total system energy consumption while guaranteeing sensing quality, communication rate, computing latency, and a predefined security level. We develop an iterative algorithm that decouples the problem into six subproblems, solved via fractional programming, minimum mean square error (MMSE) transformation, linearly constrained minimum variance (LCMV) beamforming, and Lagrange-based optimization. Simulation results demonstrate significant energy savings over benchmark schemes, validating the effectiveness of jointly designed secure beamforming and offloading in resolving the security-efficiency dilemma of SAGIN-ISCC systems.</description>
-      <category>通感一体化</category>
-      <category>波束成形</category>
-      <category>空天地网络</category>
-      <category>资源分配</category>
-      <category>MIMO</category>
     </item>
   </channel>
 </rss>
