@@ -1,47 +1,47 @@
 {
-  "updatedAt": "2026-12-11T19:57:25+08:00",
-  "updatedCN": "2026-12-11 19:57",
+  "updatedAt": "2026-12-12T20:13:43+08:00",
+  "updatedCN": "2026-12-12 20:13",
   "sources": [
     {
       "name": "arxiv",
       "ok": true,
-      "count": 1,
-      "ms": 1696,
+      "count": 0,
+      "ms": 1923,
       "error": null
     },
     {
       "name": "openalex",
       "ok": true,
       "count": 10,
-      "ms": 1198,
+      "ms": 669,
       "error": null
     },
     {
       "name": "crossref",
       "ok": true,
-      "count": 161,
-      "ms": 28402,
+      "count": 168,
+      "ms": 23330,
       "error": null
     },
     {
       "name": "ieee",
       "ok": true,
-      "count": 17,
-      "ms": 20241,
+      "count": 18,
+      "ms": 22261,
       "error": null
     },
     {
       "name": "doaj",
       "ok": true,
       "count": 12,
-      "ms": 12587,
+      "ms": 12115,
       "error": null
     },
     {
       "name": "zenodo",
       "ok": true,
       "count": 1,
-      "ms": 5502,
+      "ms": 6777,
       "error": null
     }
   ]
