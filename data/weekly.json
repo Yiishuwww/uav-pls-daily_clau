@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-07T09:57:05+08:00",
-  "rangeStart": "2026-11-30",
-  "rangeEnd": "2026-12-06",
-  "count": 21,
+  "generatedAt": "2026-12-14T18:34:17+08:00",
+  "rangeStart": "2026-12-07",
+  "rangeEnd": "2026-12-13",
+  "count": 7,
   "typeCounts": {
-    "journal-article": 17,
-    "conference": 3,
-    "preprint": 1
+    "journal-article": 7,
+    "conference": 0,
+    "preprint": 0
   },
-  "ieeeCount": 17,
+  "ieeeCount": 6,
   "topTags": [
     [
-      "干扰/人工噪声",
-      12
-    ],
-    [
-      "隐蔽通信",
-      9
+      "安全速率",
+      4
     ],
     [
       "轨迹优化",
-      8
+      3
     ],
     [
-      "波束成形",
-      6
+      "无人机集群",
+      3
+    ],
+    [
+      "干扰/人工噪声",
+      2
     ]
   ],
   "picks": [
     {
-      "id": "doi:10.1109/jiot.2026.3739275",
-      "title": "UAV-Enabled ISAC Secure Communications: Joint Beamforming and Trajectory Design",
+      "id": "doi:10.1109/lwc.2026.3762627",
+      "title": "Physical Layer Security of Slant-Path UAV-to-Ground FSO Links over Fisher-Snedecor F Turbulence with Multiple Eavesdroppers",
       "type": "journal-article",
-      "published": "2026-12-01",
-      "citationCount": 1,
-      "url": "https://doi.org/10.1109/jiot.2026.3739275"
-    },
-    {
-      "id": "doi:10.1109/mwc.2026.3674868",
-      "title": "When Semantic Communication and Sensing Meet Covert Communication: Analysis, Case Study, and Future Directions",
-      "type": "journal-article",
-      "published": "2026-12-01",
-      "citationCount": 1,
-      "url": "https://doi.org/10.1109/mwc.2026.3674868"
-    },
-    {
-      "id": "doi:10.1109/tce.2026.3759441",
-      "title": "Covert Performance of Cooperative Jamming Aided UAV-NOMA Communication with Channel Inversion Power Control",
-      "type": "journal-article",
-      "published": "2026-12-02",
+      "published": "2026-12-10",
       "citationCount": 0,
-      "url": "https://doi.org/10.1109/tce.2026.3759441"
+      "url": "https://doi.org/10.1109/lwc.2026.3762627"
+    },
+    {
+      "id": "doi:10.1109/tsipn.2026.3761084",
+      "title": "GAW-FEEL: Joint Optimization of Physical Layer Security and UAV-Assisted Federated Edge Learning Efficiency via Guided Adaptive Weighting",
+      "type": "journal-article",
+      "published": "2026-12-07",
+      "citationCount": 0,
+      "url": "https://doi.org/10.1109/tsipn.2026.3761084"
+    },
+    {
+      "id": "doi:10.1007/s40998-026-01323-9",
+      "title": "Secrecy Energy-Efficient UAV-Assisted RSMA with User Pairing and Imperfect SIC",
+      "type": "journal-article",
+      "published": "2026-12-08",
+      "citationCount": 0,
+      "url": "https://doi.org/10.1007/s40998-026-01323-9"
     }
   ],
-  "fingerprint": "2026-11-30|2026-12-06|doi:10.1007/s40998-026-01314-w,doi:10.1016/j.jfranklin.2026.109305,doi:10.1109/etecom71863.2026.11811149,doi:10.1109/icecai72248.2026.11808723,doi:10.1109/ictc71249.2026.11797503,doi:10.1109/jiot.2026.3732857,doi:10.1109/jiot.2026.3735047,doi:10.1109/jiot.2026.3735870,doi:10.1109/jiot.2026.3737968,doi:10.1109/jiot.2026.3739275,doi:10.1109/jiot.2026.3739303,doi:10.1109/jiot.2026.3758831,doi:10.1109/jmass.2026.3728889,doi:10.1109/lpt.2026.3759316,doi:10.1109/mwc.2026.3674868,doi:10.1109/tce.2026.3759441,doi:10.1109/tvt.2026.3758608,doi:10.1109/tvt.2026.3758677,doi:10.1145/3862634,doi:10.48550/arxiv.2611.35898,doi:10.48550/arxiv.2612.01861|干扰/人工噪声:12,隐蔽通信:9,轨迹优化:8,波束成形:6|doi:10.1109/jiot.2026.3739275,doi:10.1109/mwc.2026.3674868,doi:10.1109/tce.2026.3759441",
-  "summary": "本周共新增论文21篇，涵盖期刊、会议和预印本，IEEE论文占比高达81%。热门主题包括干扰/人工噪声、隐蔽通信和轨迹优化，其中《UAV-Enabled ISAC Secure Communications: Joint Beamforming and Trajectory Design》等论文值得关注。",
+  "fingerprint": "2026-12-07|2026-12-13|doi:10.1007/s40998-026-01323-9,doi:10.1109/jiot.2026.3760853,doi:10.1109/lwc.2026.3762627,doi:10.1109/tcomm.2026.3761481,doi:10.1109/tsipn.2026.3761084,doi:10.1109/twc.2026.3762731,doi:10.23919/cje.2026.00.036|安全速率:4,轨迹优化:3,无人机集群:3,干扰/人工噪声:2|doi:10.1109/lwc.2026.3762627,doi:10.1109/tsipn.2026.3761084,doi:10.1007/s40998-026-01323-9",
+  "summary": "本周共新增7篇论文，涵盖IEEE期刊，热门主题包括安全速率、轨迹优化和无人机集群。值得关注的有《Physical Layer Security of Slant-Path UAV-to-Ground FSO Links over Fisher-Snedecor F Turbulence with Multiple Eavesdroppers》等。",
   "summarySource": "ai"
 }
