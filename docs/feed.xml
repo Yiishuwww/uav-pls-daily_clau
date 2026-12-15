@@ -5,8 +5,32 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:34:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:53:38 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
+    <item>
+      <title>Integrated Sensing and Covert Transmission for High-Mobility UAV Networks: A New Paradigm</title>
+      <link>https://doi.org/10.1109/mwc.2026.3755992</link>
+      <guid isPermaLink="false">doi:10.1109/mwc.2026.3755992</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>For high-mobility unmanned aerial vehicle (UAV) networks, future wireless systems are expected to support reliable communication, accurate sensing, and effective protection of communication behaviors. Although Integrated Sensing and Communication (ISAC) improves spectral and hardware efficiency through unified waveform and resource design, the open nature of wireless transmission may expose communication activities to potential wardens. To address this issue, this paper proposes an integrated sensing and covert transmission framework for high-mobility UAV networks. Orthogonal Time Frequency Space (OTFS) is adopted as the unified waveform to improve robustness against severe Doppler effects and support delay-Doppler-domain sensing. Non-Orthogonal Multiple Access (NOMA) is further employed to establish functional power-domain layering, where the high-power sensing component supports target sensing while providing a masking background for the low-power covert communication component. In addition, a Twin Delayed Deep Deterministic Policy Gradient (TD3)-based framework is introduced to adaptively optimize sensing/communication power allocation, transmit beamforming, and UAV mobility. Numerical results demonstrate the sensing-assisted masking effect, the effectiveness of TD3-based optimization, and the robustness of the proposed framework under high-mobility conditions.</description>
+      <category>NOMA</category>
+      <category>通感一体化</category>
+      <category>隐蔽通信</category>
+      <category>波束成形</category>
+      <category>无人机集群</category>
+      <category>深度强化学习</category>
+      <category>资源分配</category>
+    </item>
+    <item>
+      <title>Secrecy Performance of RIS-Enabled UAV-Assisted Mixed RF-FSO Systems</title>
+      <link>https://doi.org/10.1109/lwc.2026.3763694</link>
+      <guid isPermaLink="false">doi:10.1109/lwc.2026.3763694</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>This letter investigates the physical layer security of a reconfigurable intelligent surface (RIS)-enabled unmanned aerial vehicle (UAV)-assisted mixed radio frequency-free-space optical system, wherein an RIS operates at the terrestrial level while a UAV serves as an aerial mobile relay, to further assist the source node. To begin with, we model the mobility-induced impairments that include RIS phase errors, non-zero boresight pointing errors, and angle-of-arrival fluctuations. In addition, we derive novel closed-form analytical expressions for the secrecy performance in terms of secrecy outage probability and average secrecy capacity. Finally, Monte Carlo simulations are provided to validate the proposed mathematical framework. Numerical results reveal the detrimental impact of the boresight displacement on the secrecy performance, which can be mitigated by increasing the number of RIS elements.</description>
+      <category>RIS/IRS</category>
+      <category>安全速率</category>
+      <category>保密中断</category>
+    </item>
     <item>
       <title>Physical Layer Security of Slant-Path UAV-to-Ground FSO Links over Fisher-Snedecor F Turbulence with Multiple Eavesdroppers</title>
       <link>https://doi.org/10.1109/lwc.2026.3762627</link>
@@ -1021,29 +1045,6 @@
       <category>安全速率</category>
       <category>联邦学习</category>
       <category>资源分配</category>
-    </item>
-    <item>
-      <title>Active IRS-Enhanced UAV Relaying for Secure Hybrid RF/FSO Communications: Joint Phase Shift, Beamforming, and Power Optimization</title>
-      <link>https://doi.org/10.18280/jesa.590808</link>
-      <guid isPermaLink="false">doi:10.18280/jesa.590808</guid>
-      <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
-      <description>We investigate an unmanned aerial vehicle (UAV)-assisted wireless communication network that employs intelligent reflecting surfaces (IRS) to enhance physical-layer security and reliability against eavesdropping.The proposed system integrates a cooperative decode-and-forward (DF) relay realized by a UAV with hybrid radio frequency/free-space optical (RF/FSO) links to improve outage performance while securing data transmission.An IRS (passive or active) is deployed on the UAV to reconfigure wireless propagation, creating virtual line-of-sight paths and directing signal energy toward legitimate users.We provide a simulation-based numerical analysis of the outage probability and secrecy performance of the proposed system under practical impairments including imperfect channel state information (CSI), IRS phase errors, and FSO pointing misalignment.Artificial noise (AN) and joint power/beamforming optimization are employed to enhance secrecy performance.Simulation-based results in the downlink show that aerial IRS with many elements significantly reduces secrecy outage, and active IRS can not only compensate for multiplicative path loss but also achieve substantial secrecy-capacity gains.</description>
-      <category>RIS/IRS</category>
-      <category>干扰/人工噪声</category>
-      <category>安全速率</category>
-      <category>保密中断</category>
-      <category>波束成形</category>
-      <category>无人机中继</category>
-    </item>
-    <item>
-      <title>Toward Secure Communications for a UAV Swarm with Movable Antennas in SAGIN: CKM-Enabled Multi-Agent Reinforcement Learning Framework</title>
-      <link>https://doi.org/10.48550/arxiv.2608.27973</link>
-      <guid isPermaLink="false">doi:10.48550/arxiv.2608.27973</guid>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
-      <description>Space-air-ground integrated networks (SAGINs) can provide ubiquitous and reliable connectivity for unmanned aerial vehicles (UAVs). However, air-to-ground links, which are typically dominated by line-of-sight (LoS) propagation, are vulnerable to passive eavesdropping due to the broadcast nature of wireless channels. To enhance physical-layer security, we investigate a SAGIN-enabled secure downlink communication system in which UAVs select service links among satellite, aerial, and terrestrial networks while adjusting the positions of the movable antenna (MA) array to fully exploit connectivity and spatial degrees of freedom for improved secrecy communication performance. Specifically, we maximize the secrecy energy efficiency (SEE) of a UAV swarm by jointly optimizing the MA positions, UAV trajectories, and link selections, subject to UAV mobility, MA movement, and link connectivity constraints. To reduce the real-time channel state information (CSI) acquisition overhead, we propose a channel knowledge map (CKM)-assisted multi-agent reinforcement learning framework. Specifically, the CKM is first constructed from sparse channel measurements via Kriging interpolation and is then leveraged together with satellite ephemeris information to enable efficient storage and retrieval of CSI. To reduce the action-space dimensionality and computational complexity, we model the MA array using rigid-body kinematics and adjust its position through global rigid-body translation, thereby constructing a low-dimensional hybrid action space for the joint optimization decisions. To align local decisions with system-wide performance under system constraints, we design an individual-team collaborative reward mechanism and introduce action masks to enforce constraints on UAV mobility, collision avoidance, MA regions, and connectivity capacity.</description>
-      <category>空天地网络</category>
-      <category>无人机集群</category>
-      <category>深度强化学习</category>
     </item>
   </channel>
 </rss>

@@ -1,7 +1,71 @@
 {
-  "updatedAt": "2026-12-14T18:33:41+08:00",
-  "total": 123,
+  "updatedAt": "2026-12-15T16:53:00+08:00",
+  "total": 125,
   "papers": [
+    {
+      "title": "Integrated Sensing and Covert Transmission for High-Mobility UAV Networks: A New Paradigm",
+      "authors": [
+        "Jiansong Huang",
+        "Wen-Bin Sun",
+        "Ling Wang",
+        "Zhaolin Zhang",
+        "Haochen Liu"
+      ],
+      "abstract": "For high-mobility unmanned aerial vehicle (UAV) networks, future wireless systems are expected to support reliable communication, accurate sensing, and effective protection of communication behaviors. Although Integrated Sensing and Communication (ISAC) improves spectral and hardware efficiency through unified waveform and resource design, the open nature of wireless transmission may expose communication activities to potential wardens. To address this issue, this paper proposes an integrated sensing and covert transmission framework for high-mobility UAV networks. Orthogonal Time Frequency Space (OTFS) is adopted as the unified waveform to improve robustness against severe Doppler effects and support delay-Doppler-domain sensing. Non-Orthogonal Multiple Access (NOMA) is further employed to establish functional power-domain layering, where the high-power sensing component supports target sensing while providing a masking background for the low-power covert communication component. In addition, a Twin Delayed Deep Deterministic Policy Gradient (TD3)-based framework is introduced to adaptively optimize sensing/communication power allocation, transmit beamforming, and UAV mobility. Numerical results demonstrate the sensing-assisted masking effect, the effectiveness of TD3-based optimization, and the robustness of the proposed framework under high-mobility conditions.",
+      "doi": "10.1109/mwc.2026.3755992",
+      "venue": "IEEE Wireless Communications",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-14",
+      "url": "https://doi.org/10.1109/mwc.2026.3755992",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11843962",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "NOMA",
+        "通感一体化",
+        "隐蔽通信",
+        "波束成形",
+        "无人机集群",
+        "深度强化学习",
+        "资源分配"
+      ],
+      "score": 34,
+      "firstSeen": "2026-12-15",
+      "summaryZh": "研究问题：如何在高机动性无人机网络中实现可靠的通信、精确的感知和有效的通信行为保护。 方法：提出了一种集成感知和隐蔽传输框架，采用OTFS作为统一波形，NOMA建立功能功率域分层，并引入TD3框架进行自适应优化。 主要结论：该框架在感知辅助掩蔽效果、基于TD3的优化有效性以及在高机动性条件下的鲁棒性方面均表现出色。",
+      "id": "doi:10.1109/mwc.2026.3755992"
+    },
+    {
+      "title": "Secrecy Performance of RIS-Enabled UAV-Assisted Mixed RF-FSO Systems",
+      "authors": [
+        "Amani A. F. Osman",
+        "Jules M. Moualeu",
+        "Olutayo O. Oyerinde",
+        "Fambirai Takawira",
+        "Alain R. Ndjiongue"
+      ],
+      "abstract": "This letter investigates the physical layer security of a reconfigurable intelligent surface (RIS)-enabled unmanned aerial vehicle (UAV)-assisted mixed radio frequency-free-space optical system, wherein an RIS operates at the terrestrial level while a UAV serves as an aerial mobile relay, to further assist the source node. To begin with, we model the mobility-induced impairments that include RIS phase errors, non-zero boresight pointing errors, and angle-of-arrival fluctuations. In addition, we derive novel closed-form analytical expressions for the secrecy performance in terms of secrecy outage probability and average secrecy capacity. Finally, Monte Carlo simulations are provided to validate the proposed mathematical framework. Numerical results reveal the detrimental impact of the boresight displacement on the secrecy performance, which can be mitigated by increasing the number of RIS elements.",
+      "doi": "10.1109/lwc.2026.3763694",
+      "venue": "IEEE Wireless Communications Letters",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-14",
+      "url": "https://doi.org/10.1109/lwc.2026.3763694",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11844335",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "RIS/IRS",
+        "安全速率",
+        "保密中断"
+      ],
+      "score": 26,
+      "firstSeen": "2026-12-15",
+      "summaryZh": "研究问题：RIS-辅助混合RF-FSO系统的保密性能 方法：建模移动性引入的干扰，推导保密性能的闭式解析表达式，进行蒙特卡洛仿真 主要结论：RIS元素数量的增加可以减轻瞄准位移对保密性能的负面影响",
+      "id": "doi:10.1109/lwc.2026.3763694"
+    },
     {
       "title": "Physical Layer Security of Slant-Path UAV-to-Ground FSO Links over Fisher-Snedecor F Turbulence with Multiple Eavesdroppers",
       "authors": [
@@ -118,7 +182,7 @@
       "tags": [
         "干扰/人工噪声"
       ],
-      "score": 28,
+      "score": 26,
       "firstSeen": "2026-12-08",
       "summaryZh": "研究问题：如何平衡物理层安全与无人机辅助联邦边缘学习效率之间的冲突。 方法：推导了在有噪声的双向信道下，对于凸和非凸损失函数的收敛上界，并提出了一个交替优化算法。 主要结论：通过引入引导自适应加权机制，实现了传输功率、人工噪声功率比和聚合频率的优化，从而提高了学习效率。",
       "id": "doi:10.1109/tsipn.2026.3761084",
@@ -148,7 +212,7 @@
         "隐蔽通信",
         "无人机集群"
       ],
-      "score": 25,
+      "score": 23,
       "firstSeen": "2026-12-08",
       "summaryZh": "研究问题：在飞行守卫群中，如何实现不可检测的隐蔽通信？ 方法：采用不同检测方案（贝叶斯和Neyman-Pearson）下的退化解硬决策融合方案（DHDFS）、硬决策融合方案（HDFS）和软决策融合方案（SDFS）。 主要结论：推导了特定方案的容许功率边界，分析了不同检测方案的隐蔽性阈值关系，并验证了分析表达式和数值结果。",
       "id": "doi:10.1109/tcomm.2026.3761481",
@@ -178,7 +242,7 @@
         "无人机集群",
         "深度强化学习"
       ],
-      "score": 17,
+      "score": 15,
       "firstSeen": "2026-12-08",
       "summaryZh": "研究问题：无人机网络中如何实现鲁棒且隐蔽的无线通信。 方法：提出一种多智能体强化学习方法，联合优化无人机的飞行轨迹、发射功率和天线波束指向角。 主要结论：该方法提高了Bob的有效吞吐量，同时增加了Willie的检测错误概率，确保了高度鲁棒的隐蔽无人机通信。",
       "id": "doi:10.1109/jiot.2026.3760853",
@@ -1384,7 +1448,7 @@
       "summaryZh": "研究问题：在存在勾结守卫的情况下，分析双无人机系统中隐蔽通信的性能。 方法：引入随机干扰功率策略，采用决策级OR融合规则，并优化守卫的检测阈值，同时考虑半双工解码转发中可达的端到端隐蔽通信速率。 主要结论：通过优化检测阈值和传输功率，实现了在隐蔽通信约束下的最小联合检测错误概率。",
       "citationCount": 0,
       "tldr": "This paper investigates a dual-UAV-assisted covert communication system in the presence of colluding wardens, where one UAV serves as a decode-and-forward relay and the other performs cooperative jamming.",
-      "oaPdfUrl": "https://doi.org/10.3390/electronics15225293"
+      "oaPdfUrl": "https://www.mdpi.com/2079-9292/15/22/5293/pdf"
     },
     {
       "title": "UAV-Based Massive Covert Communications for Sports Venues",
