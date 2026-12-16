@@ -5,8 +5,31 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:30:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:08:41 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
+    <item>
+      <title>Analysis of Secure Transmission Strategy for Drone Communication Physical Layer Combined with Intelligent Communication Technology</title>
+      <link>https://doi.org/10.13052/jcsm2245-1439.1561</link>
+      <guid isPermaLink="false">doi:10.13052/jcsm2245-1439.1561</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The rapid advancement of Unmanned Aerial Vehicle (UAV)-assisted wireless communication systems has enabled flexible and on-demand connectivity for diverse applications. However, ensuring secure and reliable data transmission remains a critical challenge due to high UAV mobility, time-varying wireless channels, and increased susceptibility to adversarial threats such as jamming and eavesdropping. These issues necessitate intelligent and adaptive security solutions at the physical layer. The objective of this work is to enhance communication security, reliability, and adaptability in UAV-enabled wireless networks operating under dynamic and adversarial environments. To achieve this goal, an intelligent secure transmission framework is proposed by integrating Artificial Intelligence (AI) driven optimization with Physical Layer Security (PLS) techniques. The proposed framework jointly optimizes beamforming, transmit power, and artificial noise injection while incorporating an attack-aware control strategy. Before learning, channel features are normalized, UAV mobility parameters are extracted, and communication scenarios are labelled to represent normal, jamming, and eavesdropping conditions. A Reinforcement Learning (RL) based control model is then employed to dynamically adjust transmission parameters in response to real-time channel variations, UAV movement, and adversarial behaviors. Simulation results demonstrate the performance under realistic UAV mobility models and wireless channel conditions showing significant improvements over conventional secure communication schemes.</description>
+      <category>干扰/人工噪声</category>
+      <category>波束成形</category>
+      <category>深度强化学习</category>
+    </item>
+    <item>
+      <title>Security-Aware AGI-MEC for Power Transmission IoT: Multi-Agent Constrained Soft Policy Optimization</title>
+      <link>https://doi.org/10.1109/tvt.2026.3764151</link>
+      <guid isPermaLink="false">doi:10.1109/tvt.2026.3764151</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>In modern power systems, numerous Internet of Things (IoT) devices are deployed along high-voltage transmission corridors to perform complex tasks such as video inspection, condition monitoring, and fault warning. However, their limited computing and energy resources, together with security vulnerabilities like eavesdropping in complicated field environments, hinder the timely and reliable execution of these tasks. To overcome these challenges, this paper proposes a secure Air-Ground Integrated Mobile Edge Computing (AGI-MEC) architecture, in which multiple unmanned aerial vehicles (UAVs) cooperate with a ground base station to provide task offloading services for IoT devices, while actively suppressing eavesdropping via adaptive transmission beamforming and artificial noise injection. We then formulate a joint optimization problem that incorporates offloading decisions, UAV trajectory design, and time-space-computing resource allocation, with the objective of optimally balancing system energy consumption and task processing throughput. To tackle the intractable problem, Lyapunov optimization is first utilized to decompose the long-term queue stability constraints and short-term decision making. Subsequently, we develop a Multi-Agent Constrained Soft Proximal Policy Optimization (MACS-PPO) algorithm, which explicitly embeds safety and security constraints into agent training, whilst combining maximum-entropy exploration with clipped policy updates to enhance convergence efficiency. In addition, a low-complexity algorithm is proposed to allocate time-space-computing resources in an alternative manner. Simulation results based on a real-world remote power transmission scenario demonstrate the superiority of the proposed approach, achieving over an 8.9% reduction in energy consumption, a 47.3% increase in average system throughput, and at least a 47.2% reduction in queue backlog compared with baseline approaches.</description>
+      <category>干扰/人工噪声</category>
+      <category>轨迹优化</category>
+      <category>波束成形</category>
+      <category>深度强化学习</category>
+      <category>边缘计算</category>
+      <category>资源分配</category>
+    </item>
     <item>
       <title>Integrated Sensing and Covert Transmission for High-Mobility UAV Networks: A New Paradigm</title>
       <link>https://doi.org/10.1109/mwc.2026.3755992</link>
@@ -720,6 +743,18 @@
       <category>波束成形</category>
     </item>
     <item>
+      <title>Secure and Fair Energy-Efficiency Optimization for Multi-UAV MEC Systems under Intelligent Eavesdropping</title>
+      <link>https://doi.org/10.1109/cisp-bmei72961.2026.11818834</link>
+      <guid isPermaLink="false">doi:10.1109/cisp-bmei72961.2026.11818834</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <description>This paper studies secure computation offloading and fair energy-efficiency optimization for a mobile edge computing (MEC) system assisted by multiple unmanned aerial vehicles (UAVs) in the presence of an intelligent eavesdropping UAV (E-UAV). Multiple legitimate UAVs (L-UAVs) provide MEC services, while the E-UAV intercepts the offloaded task data. A physical-layer security model with artificial noise (AN) is established by jointly integrating communication, computation, flight, and jamming energy consumption. Under task-latency, minimum secrecy-rate, user association, UAV mobility, energy-budget, and Jain load-fairness constraints, the problem is formulated as a max-min adversarial optimization between the legitimate UAV cluster and the intelligent eavesdropper. To solve this dynamic nonconvex problem, an adversarial reinforcement learning (ARL) method based on multi-agent proximal policy optimization (MAPPO) is adopted under centralized training and decentralized execution (CTDE), where a lightweight one-sided policy-space response (OPSR) mechanism is introduced to search for stronger eavesdropping responses through multi-start E-UAV response optimization under a fixed training budget, thereby improving robustness against worst-case attacks. Simulation results show that the proposed method effectively improves secure energy efficiency and load fairness under worst-case intelligent eavesdropping.</description>
+      <category>干扰/人工噪声</category>
+      <category>安全速率</category>
+      <category>无人机集群</category>
+      <category>深度强化学习</category>
+      <category>边缘计算</category>
+    </item>
+    <item>
       <title>Feasibility Windows for UAV-RIS Terahertz Secrecy under Shared Feeder Fading</title>
       <link>https://doi.org/10.1109/etecom71863.2026.11811149</link>
       <guid isPermaLink="false">doi:10.1109/etecom71863.2026.11811149</guid>
@@ -1013,38 +1048,6 @@
       <category>通感一体化</category>
       <category>干扰/人工噪声</category>
       <category>波束成形</category>
-    </item>
-    <item>
-      <title>Rating-aware graded security offloading and cost optimization for UAV-assisted MEC networks</title>
-      <link>https://doi.org/10.1007/s44443-026-01228-x</link>
-      <guid isPermaLink="false">doi:10.1007/s44443-026-01228-x</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description>UAV-assisted mobile edge computing (MEC) provides a flexible way to process computation-intensive tasks for ground users, but the open air-to-ground transmission links expose offloaded data to eavesdropping risks. Existing secure offloading schemes often apply fixed protection policies to all tasks, which may introduce unnecessary overhead for low-sensitivity data while providing insufficient adaptation for highly sensitive data. To address this issue, this paper proposes a rating-aware graded security offloading framework for UAV-assisted MEC networks. Each task is assigned a normalized sensitivity rating, and the rating is mapped to a security-strength coefficient that affects encryption/decryption delay, security-related energy consumption, and offloading cost. Based on this model, the offloading decision among local computing, UAV-MEC computing, and cloud computing is jointly optimized with transmission power and computing resource allocation. The resulting mixed-integer non-convex problem is solved by a tailored alternating optimization algorithm. Simulation results under the same baseline parameter settings show that the proposed framework maintains a higher offloading ratio and lower system cost than the fixed-security and no-rating baselines in the considered hover-based UAV-MEC scenario.</description>
-      <category>边缘计算</category>
-      <category>资源分配</category>
-    </item>
-    <item>
-      <title>Secrecy Rate Maximization for UAV-Mounted Six-Dimensional Movable IRS-Assisted ISAC Systems</title>
-      <link>https://doi.org/10.1109/pimrc69400.2026.11711783</link>
-      <guid isPermaLink="false">doi:10.1109/pimrc69400.2026.11711783</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Integrated sensing and communication (ISAC) is a key enabling technology for 6G wireless networks, but its broadcast nature raises a physical-layer security concern when the sensing target can act as a potential eavesdropper. Although intelligent reflecting surfaces (IRSs) can enhance wireless propagation and improve secrecy, existing secure IRS-assisted ISAC designs are mostly limited to fixed deployments and passive phase control, which offer limited spatial adaptability in line-of-sight-dominated low-altitude scenarios. To address this limitation, we investigate an unmanned aerial vehicle (UAV)-mounted six-dimensional movable IRS-assisted secure ISAC system, where the IRS location, orientation, and reflection coefficients are jointly optimized with the BS beamformer to maximize the secrecy rate under communication quality-of-service (QoS), power, unit-modulus, and visibility constraints. The resulting problem is highly non-convex due to the coupled active/passive beamforming variables and the location-and-orientation-dependent (pose-dependent) channel responses. To solve it efficiently, we develop a three-block alternating optimization (AO) framework, in which the active beamformer, IRS pose, and passive reflection vector are updated via linearized ADMM, warm-started particle swarm optimization, and Riemannian gradient descent, respectively. Simulation results show that the proposed design significantly outperforms fixed-location and orientation-only baselines, highlighting the importance of joint translation, rotation, and phase control for secure ISAC.</description>
-      <category>RIS/IRS</category>
-      <category>通感一体化</category>
-      <category>安全速率</category>
-      <category>波束成形</category>
-      <category>无人机集群</category>
-    </item>
-    <item>
-      <title>Federated learning assisted power control for covert and secure UAV-enabled IoT communications</title>
-      <link>https://doi.org/10.47974/jios-2358</link>
-      <guid isPermaLink="false">doi:10.47974/jios-2358</guid>
-      <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
-      <description>UAVs enhance IoT communication in dynamic, infrastructure-limited settings but face risks of information leakage and eavesdropping.The majority of existing works on covert communication are based on deterministic models and assume a centralized optimization with global CSI, which is not suitable for dynamic UAV-IoT scenarios.To address these challenges, this paper presents a framework, FL-SCA (federated learning-assisted successive convex approximation), for joint secrecy-covertness optimization in UAV-enabled IoT communications.In this context, the distributed IoT devices are trained using the developed FL model to estimate the warden&apos;s detection error probability, while keeping their data private to safeguard their collected data and reduce overused communication resources.The learned detection predictor is used to solve the power-control optimization problem of maximizing the achievable secrecy rate subject to covert communication and transmitpower constraints.Successive Convex Approximation (SCA) is used to solve the non-convex problem and Monte Carlo simulations verify the improvement in terms of secrecy-covertness and resource efficiency.As a result, distributed learning-assisted optimization is applicable to the secure and covert UAV-assisted IoT communication in the dynamic wireless networks.</description>
-      <category>隐蔽通信</category>
-      <category>安全速率</category>
-      <category>联邦学习</category>
-      <category>资源分配</category>
     </item>
   </channel>
 </rss>

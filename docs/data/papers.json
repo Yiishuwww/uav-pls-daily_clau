@@ -1,7 +1,66 @@
 {
-  "updatedAt": "2026-12-16T00:29:44+08:00",
-  "total": 125,
+  "updatedAt": "2026-12-16T18:07:55+08:00",
+  "total": 128,
   "papers": [
+    {
+      "title": "Analysis of Secure Transmission Strategy for Drone Communication Physical Layer Combined with Intelligent Communication Technology",
+      "authors": [
+        "Wei Wu"
+      ],
+      "abstract": "The rapid advancement of Unmanned Aerial Vehicle (UAV)-assisted wireless communication systems has enabled flexible and on-demand connectivity for diverse applications. However, ensuring secure and reliable data transmission remains a critical challenge due to high UAV mobility, time-varying wireless channels, and increased susceptibility to adversarial threats such as jamming and eavesdropping. These issues necessitate intelligent and adaptive security solutions at the physical layer. The objective of this work is to enhance communication security, reliability, and adaptability in UAV-enabled wireless networks operating under dynamic and adversarial environments. To achieve this goal, an intelligent secure transmission framework is proposed by integrating Artificial Intelligence (AI) driven optimization with Physical Layer Security (PLS) techniques. The proposed framework jointly optimizes beamforming, transmit power, and artificial noise injection while incorporating an attack-aware control strategy. Before learning, channel features are normalized, UAV mobility parameters are extracted, and communication scenarios are labelled to represent normal, jamming, and eavesdropping conditions. A Reinforcement Learning (RL) based control model is then employed to dynamically adjust transmission parameters in response to real-time channel variations, UAV movement, and adversarial behaviors. Simulation results demonstrate the performance under realistic UAV mobility models and wireless channel conditions showing significant improvements over conventional secure communication schemes.",
+      "doi": "10.13052/jcsm2245-1439.1561",
+      "venue": "Journal of Cyber Security and Mobility",
+      "publisher": "River Publishers",
+      "type": "journal-article",
+      "published": "2026-12-15",
+      "url": "https://doi.org/10.13052/jcsm2245-1439.1561",
+      "pdfUrl": "https://journals.riverpublishers.com/index.php/JCSANDM/article/download/33215/24441",
+      "sources": [
+        "crossref"
+      ],
+      "tags": [
+        "干扰/人工噪声",
+        "波束成形",
+        "深度强化学习"
+      ],
+      "score": 28,
+      "firstSeen": "2026-12-16",
+      "summaryZh": "研究问题：如何增强无人机通信物理层在动态和对抗环境下的通信安全、可靠性和适应性。 方法：提出了一种结合人工智能优化和物理层安全技术的智能安全传输框架。 主要结论：通过联合优化波束成形、发射功率和人工噪声注入，并采用攻击感知控制策略，实现了对无人机通信物理层的安全增强。",
+      "id": "doi:10.13052/jcsm2245-1439.1561"
+    },
+    {
+      "title": "Security-Aware AGI-MEC for Power Transmission IoT: Multi-Agent Constrained Soft Policy Optimization",
+      "authors": [
+        "Peng Qin",
+        "Yifei Wang",
+        "Xiangchao Zhang",
+        "Yang Fu",
+        "Jinghan Li"
+      ],
+      "abstract": "In modern power systems, numerous Internet of Things (IoT) devices are deployed along high-voltage transmission corridors to perform complex tasks such as video inspection, condition monitoring, and fault warning. However, their limited computing and energy resources, together with security vulnerabilities like eavesdropping in complicated field environments, hinder the timely and reliable execution of these tasks. To overcome these challenges, this paper proposes a secure Air-Ground Integrated Mobile Edge Computing (AGI-MEC) architecture, in which multiple unmanned aerial vehicles (UAVs) cooperate with a ground base station to provide task offloading services for IoT devices, while actively suppressing eavesdropping via adaptive transmission beamforming and artificial noise injection. We then formulate a joint optimization problem that incorporates offloading decisions, UAV trajectory design, and time-space-computing resource allocation, with the objective of optimally balancing system energy consumption and task processing throughput. To tackle the intractable problem, Lyapunov optimization is first utilized to decompose the long-term queue stability constraints and short-term decision making. Subsequently, we develop a Multi-Agent Constrained Soft Proximal Policy Optimization (MACS-PPO) algorithm, which explicitly embeds safety and security constraints into agent training, whilst combining maximum-entropy exploration with clipped policy updates to enhance convergence efficiency. In addition, a low-complexity algorithm is proposed to allocate time-space-computing resources in an alternative manner. Simulation results based on a real-world remote power transmission scenario demonstrate the superiority of the proposed approach, achieving over an 8.9% reduction in energy consumption, a 47.3% increase in average system throughput, and at least a 47.2% reduction in queue backlog compared with baseline approaches.",
+      "doi": "10.1109/tvt.2026.3764151",
+      "venue": "IEEE Transactions on Vehicular Technology",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-15",
+      "url": "https://doi.org/10.1109/tvt.2026.3764151",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11846210",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "干扰/人工噪声",
+        "轨迹优化",
+        "波束成形",
+        "深度强化学习",
+        "边缘计算",
+        "资源分配"
+      ],
+      "score": 11,
+      "firstSeen": "2026-12-16",
+      "summaryZh": "研究问题：如何提高电力传输物联网中AGI-MEC架构的安全性和效率。 方法：提出一种安全的AGI-MEC架构，结合自适应传输波束成形和人工噪声注入来抑制窃听，并采用MACS-PPO算法进行多智能体约束软近端策略优化。 主要结论：通过优化任务卸载决策、无人机轨迹设计和时空计算资源分配，实现了系统能耗和任务处理吞吐量的平衡，提高了系统的安全性和效率。",
+      "id": "doi:10.1109/tvt.2026.3764151"
+    },
     {
       "title": "Integrated Sensing and Covert Transmission for High-Mobility UAV Networks: A New Paradigm",
       "authors": [
@@ -90,7 +149,8 @@
       "score": 34,
       "firstSeen": "2026-12-11",
       "summaryZh": "研究问题：研究斜路径无人机到地面自由空间光通信链路的物理层安全性，在存在多个窃听者的情况下。 方法：推导了信道统计和单窃听者严格正保密容量的概率，并获得了N个窃听者的保密中断概率。 主要结论：指向抖动主导保密性能，存在一个最优的无人机高度，这是由于近地湍流和链路长度之间的权衡。",
-      "id": "doi:10.1109/lwc.2026.3762627"
+      "id": "doi:10.1109/lwc.2026.3762627",
+      "citationCount": 0
     },
     {
       "title": "Embedding Identity-Aware Parameter-Sharing MARL for Secure RSMA-based HetUAV Networks",
@@ -123,7 +183,8 @@
       "score": 13,
       "firstSeen": "2026-12-11",
       "summaryZh": "研究问题：如何通过参数共享和身份感知来增强HetUAV网络的RSMA安全性能？ 方法：提出HePS-PPO算法，结合身份感知嵌入和动作对齐策略，解决UAV移动性、RSMA预编码和干扰策略之间的强耦合问题。 主要结论：HePS-PPO在保密率和训练稳定性方面优于基线方法，并通过轨迹可视化揭示了协作移动模式和友好干扰行为。",
-      "id": "doi:10.1109/twc.2026.3762731"
+      "id": "doi:10.1109/twc.2026.3762731",
+      "citationCount": 0
     },
     {
       "title": "Secrecy Energy-Efficient UAV-Assisted RSMA with User Pairing and Imperfect SIC",
@@ -2169,6 +2230,37 @@
       "firstSeen": "2026-10-04",
       "id": "doi:10.48550/arxiv.2610.04885",
       "summaryZh": "研究问题：针对无人机辅助的可重构智能表面（RIS）辅助的集成感知与通信（ISAC）系统，如何通过模型预测控制（MPC）进行波束成形和轨迹优化，以实现通信安全和感知可靠性。 方法：构建了基于MPC的在线联合优化框架，通过交替优化将问题分解为三个子问题，并利用连续凸近似和差异凸规划进行高效求解。 主要结论：所提出的MPC算法在保密率方面显著优于静态基线，展现出优异的在线校正能力和对环境扰动的鲁棒性。"
+    },
+    {
+      "title": "Secure and Fair Energy-Efficiency Optimization for Multi-UAV MEC Systems under Intelligent Eavesdropping",
+      "authors": [
+        "Ting Zhang",
+        "Haifeng Sun",
+        "Jun Gong",
+        "Di Ouyang"
+      ],
+      "abstract": "This paper studies secure computation offloading and fair energy-efficiency optimization for a mobile edge computing (MEC) system assisted by multiple unmanned aerial vehicles (UAVs) in the presence of an intelligent eavesdropping UAV (E-UAV). Multiple legitimate UAVs (L-UAVs) provide MEC services, while the E-UAV intercepts the offloaded task data. A physical-layer security model with artificial noise (AN) is established by jointly integrating communication, computation, flight, and jamming energy consumption. Under task-latency, minimum secrecy-rate, user association, UAV mobility, energy-budget, and Jain load-fairness constraints, the problem is formulated as a max-min adversarial optimization between the legitimate UAV cluster and the intelligent eavesdropper. To solve this dynamic nonconvex problem, an adversarial reinforcement learning (ARL) method based on multi-agent proximal policy optimization (MAPPO) is adopted under centralized training and decentralized execution (CTDE), where a lightweight one-sided policy-space response (OPSR) mechanism is introduced to search for stronger eavesdropping responses through multi-start E-UAV response optimization under a fixed training budget, thereby improving robustness against worst-case attacks. Simulation results show that the proposed method effectively improves secure energy efficiency and load fairness under worst-case intelligent eavesdropping.",
+      "doi": "10.1109/cisp-bmei72961.2026.11818834",
+      "venue": "2026 19th International Congress on Image and Signal Processing, BioMedical Engineering and Informatics (CISP-BMEI)",
+      "publisher": "IEEE",
+      "type": "conference",
+      "published": "2026-10-01",
+      "url": "https://doi.org/10.1109/cisp-bmei72961.2026.11818834",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11818834",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "干扰/人工噪声",
+        "安全速率",
+        "无人机集群",
+        "深度强化学习",
+        "边缘计算"
+      ],
+      "score": 25,
+      "firstSeen": "2026-12-16",
+      "summaryZh": "研究问题：在智能窃听无人机存在的情况下，如何实现多无人机辅助移动边缘计算系统的安全计算卸载和公平能效优化。 方法：建立了一个结合通信、计算、飞行和干扰能耗的物理层安全模型，并采用基于多智能体近端策略优化的对抗性强化学习方法进行求解。 主要结论：所提出的方法在应对最坏情况智能窃听攻击时，有效提高了系统的安全能效和负载公平性。",
+      "id": "doi:10.1109/cisp-bmei72961.2026.11818834"
     },
     {
       "title": "Feasibility Windows for UAV-RIS Terahertz Secrecy under Shared Feeder Fading",
