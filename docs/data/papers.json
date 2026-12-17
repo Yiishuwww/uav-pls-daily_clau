@@ -1,32 +1,35 @@
 {
-  "updatedAt": "2026-12-16T18:07:55+08:00",
-  "total": 128,
+  "updatedAt": "2026-12-17T11:06:04+08:00",
+  "total": 129,
   "papers": [
     {
-      "title": "Analysis of Secure Transmission Strategy for Drone Communication Physical Layer Combined with Intelligent Communication Technology",
+      "title": "Causal Artificial Intelligence Counterfactual Optimization and Chaotic Spread Spectrum for Multi-Domain Fusion Link Protection of Autonomous IoT UAV Systems",
       "authors": [
-        "Wei Wu"
+        "Jiaxing Hao",
+        "Bin Wang",
+        "Yuewei Liu",
+        "Sen Yang",
+        "Zhaoyun Liu"
       ],
-      "abstract": "The rapid advancement of Unmanned Aerial Vehicle (UAV)-assisted wireless communication systems has enabled flexible and on-demand connectivity for diverse applications. However, ensuring secure and reliable data transmission remains a critical challenge due to high UAV mobility, time-varying wireless channels, and increased susceptibility to adversarial threats such as jamming and eavesdropping. These issues necessitate intelligent and adaptive security solutions at the physical layer. The objective of this work is to enhance communication security, reliability, and adaptability in UAV-enabled wireless networks operating under dynamic and adversarial environments. To achieve this goal, an intelligent secure transmission framework is proposed by integrating Artificial Intelligence (AI) driven optimization with Physical Layer Security (PLS) techniques. The proposed framework jointly optimizes beamforming, transmit power, and artificial noise injection while incorporating an attack-aware control strategy. Before learning, channel features are normalized, UAV mobility parameters are extracted, and communication scenarios are labelled to represent normal, jamming, and eavesdropping conditions. A Reinforcement Learning (RL) based control model is then employed to dynamically adjust transmission parameters in response to real-time channel variations, UAV movement, and adversarial behaviors. Simulation results demonstrate the performance under realistic UAV mobility models and wireless channel conditions showing significant improvements over conventional secure communication schemes.",
-      "doi": "10.13052/jcsm2245-1439.1561",
-      "venue": "Journal of Cyber Security and Mobility",
-      "publisher": "River Publishers",
+      "abstract": "The booming deployment of consumer-grade Internet-of-Things (IoT) systems renders unmanned aerial vehicle (UAV) platforms essential autonomous perception and transmission terminals for intelligent IoT scenarios. Nevertheless, Unmanned Aerial Vehicle- Internet of Things (UAV-IoT) measurement and control links face severe intelligent jamming and eavesdropping risks under complicated time-varying electromagnetic environments. Conventional single-domain link-defense schemes are restricted by weak environmental adaptability, insufficient chaotic key space and rigid empirical parameter scheduling, which fail to satisfy the high-reliability and secure transmission requirements of autonomous UAV communication systems. To tackle these bottlenecks, this paper proposes a signal-energy-frequency three-domain collaborative protection framework empowered by causal artificial intelligence and counterfactual optimization. An iterative cascaded chaotic spreading sequence and dynamic spectrum reconstruction strategy are designed to enhance physical-layer confidentiality. A causal inference model is built to quantify the inherent relationship between electromagnetic interference, transmission parameters and link quality, and counterfactual optimization is adopted to realize intelligent cross- domain parameter tuning. Combined with adaptive power control and dual-threshold FFT-wavelet-packet joint interference localization, the system completes joint multi-domain optimization.The results demonstrate that the system bit error rate (BER) is reduced by 15%– 30% within a signal-to-interference ratio (SIR) of 0 – 20 dB, maintains interception probability below 5%, and obtains over 95% interference localization accuracy. With manageable computational overhead, the proposed scheme meets real-time constraints of lightweight UAV terminals and provides a practical solution for anti-jamming and anti-interception protection of UAV-IoT measurement-control links.",
+      "doi": "10.1109/jiot.2026.3764417",
+      "venue": "IEEE Internet of Things Journal",
+      "publisher": "IEEE",
       "type": "journal-article",
-      "published": "2026-12-15",
-      "url": "https://doi.org/10.13052/jcsm2245-1439.1561",
-      "pdfUrl": "https://journals.riverpublishers.com/index.php/JCSANDM/article/download/33215/24441",
+      "published": "2026-12-16",
+      "url": "https://doi.org/10.1109/jiot.2026.3764417",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11849520",
       "sources": [
-        "crossref"
+        "ieee"
       ],
       "tags": [
         "干扰/人工噪声",
-        "波束成形",
-        "深度强化学习"
+        "资源分配"
       ],
-      "score": 28,
-      "firstSeen": "2026-12-16",
-      "summaryZh": "研究问题：如何增强无人机通信物理层在动态和对抗环境下的通信安全、可靠性和适应性。 方法：提出了一种结合人工智能优化和物理层安全技术的智能安全传输框架。 主要结论：通过联合优化波束成形、发射功率和人工噪声注入，并采用攻击感知控制策略，实现了对无人机通信物理层的安全增强。",
-      "id": "doi:10.13052/jcsm2245-1439.1561"
+      "score": 18,
+      "firstSeen": "2026-12-17",
+      "summaryZh": "研究问题：如何提高自主物联网无人机系统多域融合链路保护能力。 方法：提出基于因果人工智能和反事实优化的信号能量频率三域协同保护框架，设计迭代级联混沌扩频序列和动态频谱重建策略，构建因果推理模型，采用反事实优化实现智能跨域参数调整，结合自适应功率控制和双阈值FFT小波包联合干扰定位。 主要结论：该系统实现了联合多域优化，提高了物理层保密性，有效提升了无人机通信系统的可靠性和安全性。",
+      "id": "doi:10.1109/jiot.2026.3764417"
     },
     {
       "title": "Security-Aware AGI-MEC for Power Transmission IoT: Multi-Agent Constrained Soft Policy Optimization",
@@ -93,7 +96,8 @@
       "score": 34,
       "firstSeen": "2026-12-15",
       "summaryZh": "研究问题：如何在高机动性无人机网络中实现可靠的通信、精确的感知和有效的通信行为保护。 方法：提出了一种集成感知和隐蔽传输框架，采用OTFS作为统一波形，NOMA建立功能功率域分层，并引入TD3框架进行自适应优化。 主要结论：该框架在感知辅助掩蔽效果、基于TD3的优化有效性以及在高机动性条件下的鲁棒性方面均表现出色。",
-      "id": "doi:10.1109/mwc.2026.3755992"
+      "id": "doi:10.1109/mwc.2026.3755992",
+      "citationCount": 0
     },
     {
       "title": "Secrecy Performance of RIS-Enabled UAV-Assisted Mixed RF-FSO Systems",
@@ -123,7 +127,8 @@
       "score": 26,
       "firstSeen": "2026-12-15",
       "summaryZh": "研究问题：RIS-辅助混合RF-FSO系统的保密性能 方法：建模移动性引入的干扰，推导保密性能的闭式解析表达式，进行蒙特卡洛仿真 主要结论：RIS元素数量的增加可以减轻瞄准位移对保密性能的负面影响",
-      "id": "doi:10.1109/lwc.2026.3763694"
+      "id": "doi:10.1109/lwc.2026.3763694",
+      "citationCount": 0
     },
     {
       "title": "Physical Layer Security of Slant-Path UAV-to-Ground FSO Links over Fisher-Snedecor F Turbulence with Multiple Eavesdroppers",
@@ -1831,10 +1836,37 @@
       "score": 17,
       "firstSeen": "2026-11-04",
       "id": "doi:10.1109/sr.2025.3639323",
-      "citationCount": 2,
+      "citationCount": 3,
       "tldr": "This article presents the first survey that consolidates and extends the EE perspective in IRS-assisted UAV communications, and investigates cutting-edge optimization algorithms, which jointly manage UAV mobility, IRS beamforming, and computational offloading to reduce energy consumption.",
       "oaPdfUrl": "https://ieeexplore.ieee.org/ielx8/10347229/11301975/11278464.pdf?arnumber=11278464",
       "summaryZh": "研究问题：如何通过集成智能反射面（IRS）技术提高无人机（UAV）通信的能量效率。 方法：对IRS辅助无人机通信的能量效率进行综合调查，重点关注轨迹优化、功率控制、合作部署和加密传输等领域，并探讨了多种IRS部署策略。 主要结论：通过集成IRS技术，可以动态提高链路可靠性、频谱效率和能量节省，从而有效提升无人机通信的能量效率。"
+    },
+    {
+      "title": "Analysis of Secure Transmission Strategy for Drone Communication Physical Layer Combined with Intelligent Communication Technology",
+      "authors": [
+        "Wei Wu"
+      ],
+      "abstract": "The rapid advancement of Unmanned Aerial Vehicle (UAV)-assisted wireless communication systems has enabled flexible and on-demand connectivity for diverse applications. However, ensuring secure and reliable data transmission remains a critical challenge due to high UAV mobility, time-varying wireless channels, and increased susceptibility to adversarial threats such as jamming and eavesdropping. These issues necessitate intelligent and adaptive security solutions at the physical layer. The objective of this work is to enhance communication security, reliability, and adaptability in UAV-enabled wireless networks operating under dynamic and adversarial environments. To achieve this goal, an intelligent secure transmission framework is proposed by integrating Artificial Intelligence (AI) driven optimization with Physical Layer Security (PLS) techniques. The proposed framework jointly optimizes beamforming, transmit power, and artificial noise injection while incorporating an attack-aware control strategy. Before learning, channel features are normalized, UAV mobility parameters are extracted, and communication scenarios are labelled to represent normal, jamming, and eavesdropping conditions. A Reinforcement Learning (RL) based control model is then employed to dynamically adjust transmission parameters in response to real-time channel variations, UAV movement, and adversarial behaviors. Simulation results demonstrate the performance under realistic UAV mobility models and wireless channel conditions showing significant improvements over conventional secure communication schemes.",
+      "doi": "10.13052/jcsm2245-1439.1561",
+      "venue": "Journal of Cyber Security and Mobility",
+      "publisher": "River Publishers",
+      "type": "journal-article",
+      "published": "2026-11-01",
+      "url": "https://doi.org/10.13052/jcsm2245-1439.1561",
+      "pdfUrl": "https://journals.riverpublishers.com/index.php/JCSANDM/article/download/33215/24441",
+      "sources": [
+        "crossref",
+        "ieee"
+      ],
+      "tags": [
+        "干扰/人工噪声",
+        "波束成形",
+        "深度强化学习"
+      ],
+      "score": 26,
+      "firstSeen": "2026-12-16",
+      "summaryZh": "研究问题：如何增强无人机通信物理层在动态和对抗环境下的通信安全、可靠性和适应性。 方法：提出了一种结合人工智能优化和物理层安全技术的智能安全传输框架。 主要结论：通过联合优化波束成形、发射功率和人工噪声注入，并采用攻击感知控制策略，实现了对无人机通信物理层的安全增强。",
+      "id": "doi:10.13052/jcsm2245-1439.1561"
     },
     {
       "title": "Joint Power—Position Optimization for Secure URLLC in UAV-Enabled Cell-Free Downlink System with Passive Eavesdroppers",
