@@ -1,7 +1,135 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T11:06:41+08:00",
+  "updatedAt": "2026-12-18T10:01:11+08:00",
   "papers": [
+    {
+      "title": "Physical Layer Security for UAV Communications Aided by Dual Active RIS and Artificial Noise",
+      "authors": [
+        "Jie Wen",
+        "Jianbo Ji",
+        "Zhiliang Zhang",
+        "Dong Xie",
+        "Juan Yang",
+        "Wenbin Liang"
+      ],
+      "abstract": "This paper addresses the physical layer security problem in dual active reconfigurable intelligent surface (ACRIS)-aided unmanned aerial vehicle (UAV) secure communication systems. Existing UAV secure communication systems aided by a single RIS suffer from limited spatial diversity, while passive cascaded links are severely constrained by the multiplicative double-fading effect. To overcome these limitations, we adopt a dual-ACRIS architecture in which a building-mounted ACRIS and a UAV-mounted ACRIS cooperate through cascaded reflection links to compensate for path attenuation and jointly shape single- and double-reflection paths. Meanwhile, the base station (BS) introduces artificial noise (AN) to suppress the eavesdropping channel. Under the assumption of perfect eavesdropper channel state information and perfect AN cancellation at the legitimate user, we formulate a secrecy rate maximization problem that jointly optimizes the BS transmit beamforming, the AN beamforming, the phase-shift matrices of both ACRIS units, and the UAV hovering position. Due to the high non-convexity of the problem, we propose an alternating optimization (AO)-based joint algorithm that decomposes it into five subproblems, which are solved by combining the Charnes-Cooper transformation, semidefinite relaxation, Gaussian randomization, and successive convex approximation. We analyze the convergence of the proposed algorithm and derive its computational complexity. Simulation results show that, compared with passive RIS, the dual ACRIS effectively overcomes the double-fading effect, and its cooperation with AN yields the highest secrecy rate under varying transmit powers, numbers of BS antennas, and numbers of reflecting elements. In addition, the amplification factor exhibits diminishing marginal returns, a higher UAV altitude leads to a lower secrecy rate, and expanding the hovering region improves the performance, where this gain can only be effectively exploited by ACRIS. These results verify the effectiveness and robustness of the proposed scheme for secure UAV communications.",
+      "doi": "10.1109/ojcoms.2026.3764495",
+      "venue": "IEEE Open Journal of the Communications Society",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-17",
+      "url": "https://doi.org/10.1109/ojcoms.2026.3764495",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11849574",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "RIS/IRS",
+        "干扰/人工噪声",
+        "安全速率",
+        "波束成形"
+      ],
+      "score": 34,
+      "firstSeen": "2026-12-18",
+      "summaryZh": "研究问题：如何提高双活动可重构智能表面（ACRIS）辅助无人机（UAV）安全通信系统的物理层安全性。 方法：采用双-ACRIS架构，通过级联反射链路补偿路径衰减，并联合形成单次和双次反射路径；基站引入人工噪声（AN）抑制窃听信道；基于完美窃听信道状态信息和完美AN消除在合法用户处，建立联合优化BS发射波束成形、AN波束成形、ACRIS单元的相移矩阵和UAV悬停位置的保密率最大化问题；提出基于交替优化（AO）的联合算法，将问题分解为五个子问题，通过结合Charnes-Cooper变换、半定松弛、高斯随机化和连续凸近似求解。 主要结论：所提算法能够有效提高保密率，并通过仿真验证了算法的有效性。",
+      "id": "doi:10.1109/ojcoms.2026.3764495"
+    },
+    {
+      "title": "Balancing Covertness and Time Efficiency in UAV-Assisted Communications: A Multi-Agent Reinforcement Learning Approach",
+      "authors": [
+        "Wenyu Dong",
+        "Guangquan Xu",
+        "Wen Wen",
+        "Zhilu Zhang",
+        "Hongpeng Bai",
+        "Xibin Zhao"
+      ],
+      "abstract": "Unmanned aerial vehicles (UAVs) are increasingly used in edge-assisted and time-sensitive missions. However, UAV communications are vulnerable to exposure over open Line-of-Sight (LoS) channels, which makes covert transmission essential yet challenging. Existing covert edge computing studies emphasize processing or offloading latency, with limited attention to waiting time induced by scheduling. Joint trajectory planning and user scheduling for minimizing total task completion delay in cooperative multi-UAV systems under uncertain monitoring by multiple wardens (Willies) remain insufficiently explored. To bridge this gap, we propose a novel time-efficient reinforcement learning framework based on multi-agent twin delayed deep deterministic policy gradient (MATD3) for covert UAV-assisted communications. We jointly optimize trajectory planning and user scheduling to minimize task completion delay, enabling cooperative service while avoiding violation of the covertness constraint of multi-Willie. The noise uncertainty at Willie is adopted to support covert learning under more practical monitoring conditions. In the proposed framework, we develop a task-aware reward shaping mechanism for faster task completion, where the detection error probability is converted into an online penalty. We also apply adaptive Gaussian noise to the training procedure, which effectively improves exploration stability in the hybrid decision space. Simulation results show that the proposed framework achieves stable convergence and full user coverage across different system scales. Compared with the mean performance of the five representative baselines, it improves average covert rate (ACR) by 20.4%, while reducing the average task completion delay by 39.9%, demonstrating a favorable covertness-efficiency tradeoff.",
+      "doi": "10.1109/tmc.2026.3765050",
+      "venue": "IEEE Transactions on Mobile Computing",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-17",
+      "url": "https://doi.org/10.1109/tmc.2026.3765050",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11852316",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "隐蔽通信",
+        "轨迹优化",
+        "无人机集群",
+        "深度强化学习",
+        "边缘计算"
+      ],
+      "score": 28,
+      "firstSeen": "2026-12-18",
+      "summaryZh": "研究问题：如何在UAV辅助通信中平衡隐蔽性和时间效率？ 方法：提出基于多智能体双延迟深度确定性策略梯度（MATD3）的强化学习框架，联合优化轨迹规划和用户调度。 主要结论：该框架能够有效减少任务完成延迟，同时满足隐蔽性约束，提高UAV辅助通信的隐蔽性和时间效率。",
+      "id": "doi:10.1109/tmc.2026.3765050"
+    },
+    {
+      "title": "Secrecy Analysis of Hybrid FSO/RF Satellite–Aerial–Terrestrial Networks with Relay Selection and Cooperative Jamming",
+      "authors": [
+        "Lingyun Hui",
+        "Zhan Xu",
+        "Zihang Chai",
+        "Jiachi Li",
+        "Chunshuai Ma",
+        "Zihan Yang"
+      ],
+      "abstract": "Hybrid free-space optical/radio-frequency (FSO/RF) satellite–aerial–terrestrial networks face a coupled secrecy threat when detection of the optical transmission activates additional eavesdroppers on the RF hop. This paper analyzes a two-hop system in which the strongest of N aerial relays receives the satellite signal, while the remaining relays transmit artificial noise during forwarding. An aerial warden monitors the first hop and alerts a ground eavesdropper, which activates auxiliary receivers; the destination cancels the artificial noise imperfectly. We derive the first-hop outage probability and the warden’s detection probability under Gamma–Gamma turbulence and pointing errors. For the RF hop, we characterize the destination and eavesdropper signal-to-interference-plus-noise ratios (SINRs) under independent decoding and desired-channel-based maximum-ratio combining, and obtain the alarm-conditioned RF-secrecy outage and joint optical-reliability/RF-secrecy outage probabilities. At high signal-to-noise ratios (SNRs), the analysis identifies the roles of optical selection and RF fading and shows how residual artificial noise can produce an outage floor when jamming power grows with forwarding power. Parameter comparisons illustrate the effects of relay population, eavesdropper cooperation, pointing errors, and jamming power. The resulting framework connects optical monitoring with RF-secrecy performance while accounting for imperfect artificial-noise cancellation under the specified activation, receiver, and channel models.",
+      "doi": "10.3390/electronics15245953",
+      "venue": "Electronics",
+      "publisher": "MDPI AG",
+      "type": "journal-article",
+      "published": "2026-12-17",
+      "url": "https://doi.org/10.3390/electronics15245953",
+      "pdfUrl": "",
+      "sources": [
+        "crossref"
+      ],
+      "tags": [
+        "干扰/人工噪声",
+        "协作干扰",
+        "保密中断",
+        "空天地网络",
+        "无人机中继"
+      ],
+      "score": 23.5,
+      "firstSeen": "2026-12-18",
+      "summaryZh": "研究问题：混合FSO/RF卫星-空中-地面网络在检测到光传输时，射频跳段会激活额外的窃听者，如何分析这种耦合的保密威胁。 方法：分析了一个两跳系统，其中最强的N个空中中继接收卫星信号，其余中继在转发时传输人工噪声。空中守卫监控第一跳并警告地面窃听者，目的地不完美地取消人工噪声。 主要结论：推导了第一跳中断概率和守卫的检测概率，在独立解码和基于期望信道最大比合并下，表征了目的地的窃听者信号-干扰加噪声比（SINR），并获得了警报条件下的射频保密中断和联合光可靠性/射频保密中断概率。在高信噪比（SNR）下，分析了光选择和射频衰落的作用，并展示了当干扰功率随着转发功率增长时，剩余的人工噪声如何产生中断地板。参数比较说明了中继数量、窃听者合作、指向误差和干扰功率的影响。",
+      "id": "doi:10.3390/electronics15245953"
+    },
+    {
+      "title": "UAV Swarm-Enabled Secure Broadcasting via Collaborative Beamforming",
+      "authors": [
+        "Jiaxin Du",
+        "Lizhi Qin",
+        "Wenbo Guo",
+        "Hongzhi Zhao",
+        "Shihai Shao"
+      ],
+      "abstract": "Uncrewed aerial vehicles (UAVs) are playing a pivotal role in broadcast networks. However, due to the limitations of onboard resources, a single UAV cannot support long-range broadcasting. Moreover, the line-of-sight (LoS) dominated air-to-ground channel renders UAV-enabled broadcasting susceptible to being wiretapped by the eavesdropper. Hence, inthis paper, we consider a secure broadcasting system based on the UAV swarm, in which multiple UAVs form a UAV-enabled virtual antenna array (UVAA) and perform collaborative beamforming(CB) to send information to ground terminals within the remote broadcasting region while suppressing information leakage to the eavesdropper. Additionally, the dynamic range ratio (DRR) of the UVAA weighting coefficients is introduced to control the load of UAVs. On this basis, a secure broadcasting optimization problem is formulated to maximize the broadcast secrecy rate by jointly optimizing the positions and weighting coefficients of UAVs, subject to constraints on the sidelobe region power, the energy consumption of UAVs, and the DRR of the weighting coefficients, among others. To solve this highly non-convex semi-infinite programming (SIP) problem, we design a cutting-set method (CSM)-based framework. Furthermore, within this framework, an alternating direction penalty method (ADPM) that integrates projected gradient descent (PGD) and successive convex approximation (SCA), termed ADPM-PGD-SCA, is proposed to iteratively update the variables. Simulation results demonstrate that the proposed algorithm can effectively solve the formulated problem and exhibits better performance than existing algorithms.",
+      "doi": "10.1109/tbc.2026.3761563",
+      "venue": "IEEE Transactions on Broadcasting",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-17",
+      "url": "https://doi.org/10.1109/tbc.2026.3761563",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11848523",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "安全速率",
+        "波束成形",
+        "无人机集群"
+      ],
+      "score": 16,
+      "firstSeen": "2026-12-18",
+      "summaryZh": "研究问题：如何通过无人机群实现安全的广播传输。 方法：构建无人机虚拟天线阵列（UVAA）并进行协同波束成形（CB），同时引入动态范围比（DRR）控制无人机负载。 主要结论：提出了一种基于切割集方法（CSM）的框架，并设计了ADPM-PGD-SCA算法迭代更新变量，以优化无人机位置和加权系数，最大化广播保密率。",
+      "id": "doi:10.1109/tbc.2026.3761563"
+    },
     {
       "title": "Causal Artificial Intelligence Counterfactual Optimization and Chaotic Spread Spectrum for Multi-Domain Fusion Link Protection of Autonomous IoT UAV Systems",
       "authors": [
@@ -151,7 +279,7 @@
         "安全速率",
         "保密中断"
       ],
-      "score": 34,
+      "score": 32,
       "firstSeen": "2026-12-11",
       "summaryZh": "研究问题：研究斜路径无人机到地面自由空间光通信链路的物理层安全性，在存在多个窃听者的情况下。 方法：推导了信道统计和单窃听者严格正保密容量的概率，并获得了N个窃听者的保密中断概率。 主要结论：指向抖动主导保密性能，存在一个最优的无人机高度，这是由于近地湍流和链路长度之间的权衡。",
       "id": "doi:10.1109/lwc.2026.3762627",
@@ -185,7 +313,7 @@
         "无人机集群",
         "深度强化学习"
       ],
-      "score": 13,
+      "score": 11,
       "firstSeen": "2026-12-11",
       "summaryZh": "研究问题：如何通过参数共享和身份感知来增强HetUAV网络的RSMA安全性能？ 方法：提出HePS-PPO算法，结合身份感知嵌入和动作对齐策略，解决UAV移动性、RSMA预编码和干扰策略之间的强耦合问题。 主要结论：HePS-PPO在保密率和训练稳定性方面优于基线方法，并通过轨迹可视化揭示了协作移动模式和友好干扰行为。",
       "id": "doi:10.1109/twc.2026.3762731",
@@ -1856,7 +1984,8 @@
       "pdfUrl": "https://journals.riverpublishers.com/index.php/JCSANDM/article/download/33215/24441",
       "sources": [
         "crossref",
-        "ieee"
+        "ieee",
+        "openalex"
       ],
       "tags": [
         "干扰/人工噪声",
@@ -2264,6 +2393,38 @@
       "summaryZh": "研究问题：针对无人机辅助的可重构智能表面（RIS）辅助的集成感知与通信（ISAC）系统，如何通过模型预测控制（MPC）进行波束成形和轨迹优化，以实现通信安全和感知可靠性。 方法：构建了基于MPC的在线联合优化框架，通过交替优化将问题分解为三个子问题，并利用连续凸近似和差异凸规划进行高效求解。 主要结论：所提出的MPC算法在保密率方面显著优于静态基线，展现出优异的在线校正能力和对环境扰动的鲁棒性。"
     },
     {
+      "title": "Securing UAV-Assisted Vehicular AF Relay Networks: A Covert Communication-Based Endogenous Warden Perspective",
+      "authors": [
+        "Chaojie Chen",
+        "Yuanai Xie",
+        "Yijing Liu",
+        "Yuna Jiang",
+        "Rui Hou",
+        "Zhicai Zhang"
+      ],
+      "abstract": "This paper investigates covert communication in an unmanned aerial vehicle (UAV)-assisted mobile vehicular relay network, where a UAV relays legitimate messages from a source vehicle to a destination vehicle while concealing the existence of its own transmission from the source, which acts as an endogenous warden. To balance covert transmission performance and legitimate relaying, we formulate an average covert rate maximization problem by jointly optimizing the UAV trajectory and power subject to UAV mobility, transmit-power, legitimate-rate, and covertness constraints. To characterize source-side covertness, we derive a deterministic sufficient condition using Pinsker’s inequality and the Kullback-Leibler divergence of the Gaussian residual observations. Its conservatism is quantified through comparison with an exact-detection benchmark. Moreover, since the channel gains and the amplify-and-forward coefficient vary dynamically with the UAV trajectory, the formulated problem is highly coupled and non-convex. To address this non-convexity, we adopt an alternating optimization framework that decomposes the formulated problem into covert-power allocation and trajectory optimization subproblems. Specifically, we derive the globally optimal power allocation in closed form for a fixed trajectory, and apply successive convex approximation to solve the non-convex trajectory subproblem for a given power allocation. Numerical results verify the effectiveness of the proposed algorithm.",
+      "doi": "10.1109/hpcc71871.2026.00068",
+      "venue": "2026 IEEE International Conference on High Performance Computing and Communications (HPCC)",
+      "publisher": "IEEE",
+      "type": "conference",
+      "published": "2026-10-01",
+      "url": "https://doi.org/10.1109/hpcc71871.2026.00068",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11817387",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "隐蔽通信",
+        "轨迹优化",
+        "无人机中继",
+        "资源分配"
+      ],
+      "score": 31,
+      "firstSeen": "2026-12-18",
+      "summaryZh": "研究问题：如何在不泄露无人机存在的情况下，通过无人机辅助的车辆中继网络实现隐蔽通信。 方法：通过联合优化无人机轨迹和功率，并使用交替优化框架解决非凸问题。 主要结论：提出了一种基于隐蔽通信的无人机辅助车辆中继网络的安全方案，并通过数值结果验证了其有效性。",
+      "id": "doi:10.1109/hpcc71871.2026.00068"
+    },
+    {
       "title": "Secure and Fair Energy-Efficiency Optimization for Multi-UAV MEC Systems under Intelligent Eavesdropping",
       "authors": [
         "Ting Zhang",
@@ -2292,7 +2453,8 @@
       "score": 25,
       "firstSeen": "2026-12-16",
       "summaryZh": "研究问题：在智能窃听无人机存在的情况下，如何实现多无人机辅助移动边缘计算系统的安全计算卸载和公平能效优化。 方法：建立了一个结合通信、计算、飞行和干扰能耗的物理层安全模型，并采用基于多智能体近端策略优化的对抗性强化学习方法进行求解。 主要结论：所提出的方法在应对最坏情况智能窃听攻击时，有效提高了系统的安全能效和负载公平性。",
-      "id": "doi:10.1109/cisp-bmei72961.2026.11818834"
+      "id": "doi:10.1109/cisp-bmei72961.2026.11818834",
+      "citationCount": 0
     },
     {
       "title": "Feasibility Windows for UAV-RIS Terahertz Secrecy under Shared Feeder Fading",
@@ -3025,7 +3187,7 @@
       "score": 32,
       "firstSeen": "2026-09-01",
       "id": "doi:10.1007/s11801-026-5056-6",
-      "citationCount": 0,
+      "citationCount": 1,
       "tldr": "Under two different eavesdropping scenarios where an eavesdropper is located close to the legitimate transmitter or receiver, the exact closed-form expressions of the secrecy outage probability (SOP) and strictly positive secrecy capacity (SPSC) are derived.",
       "summaryZh": "研究问题：分析地面到无人机自由空间光通信系统在F分布湍流信道和存在窃听者情况下的物理层安全性。 方法：通过考虑大气湍流、指向误差、大气衰减和到达角波动对信道的影响，从通信理论安全的角度研究了两个合法用户在存在外部窃听者情况下的通信。 主要结论：推导了在两种不同窃听场景下（窃听者位于合法发射机或接收机附近）的保密中断概率（SOP）和严格正保密容量（SPSC）的精确闭式表达式，并通过蒙特卡洛仿真验证了这些分析结果，并分析了主信道和窃听信道各种链路参数对系统性能的影响。"
     },

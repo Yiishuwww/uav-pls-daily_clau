@@ -5,8 +5,53 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:06:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:01:11 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
+    <item>
+      <title>Physical Layer Security for UAV Communications Aided by Dual Active RIS and Artificial Noise</title>
+      <link>https://doi.org/10.1109/ojcoms.2026.3764495</link>
+      <guid isPermaLink="false">doi:10.1109/ojcoms.2026.3764495</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>This paper addresses the physical layer security problem in dual active reconfigurable intelligent surface (ACRIS)-aided unmanned aerial vehicle (UAV) secure communication systems. Existing UAV secure communication systems aided by a single RIS suffer from limited spatial diversity, while passive cascaded links are severely constrained by the multiplicative double-fading effect. To overcome these limitations, we adopt a dual-ACRIS architecture in which a building-mounted ACRIS and a UAV-mounted ACRIS cooperate through cascaded reflection links to compensate for path attenuation and jointly shape single- and double-reflection paths. Meanwhile, the base station (BS) introduces artificial noise (AN) to suppress the eavesdropping channel. Under the assumption of perfect eavesdropper channel state information and perfect AN cancellation at the legitimate user, we formulate a secrecy rate maximization problem that jointly optimizes the BS transmit beamforming, the AN beamforming, the phase-shift matrices of both ACRIS units, and the UAV hovering position. Due to the high non-convexity of the problem, we propose an alternating optimization (AO)-based joint algorithm that decomposes it into five subproblems, which are solved by combining the Charnes-Cooper transformation, semidefinite relaxation, Gaussian randomization, and successive convex approximation. We analyze the convergence of the proposed algorithm and derive its computational complexity. Simulation results show that, compared with passive RIS, the dual ACRIS effectively overcomes the double-fading effect, and its cooperation with AN yields the highest secrecy rate under varying transmit powers, numbers of BS antennas, and numbers of reflecting elements. In addition, the amplification factor exhibits diminishing marginal returns, a higher UAV altitude leads to a lower secrecy rate, and expanding the hovering region improves the performance, where this gain can only be effectively exploited by ACRIS. These results verify the effectiveness and robustness of the proposed scheme for secure UAV communications.</description>
+      <category>RIS/IRS</category>
+      <category>干扰/人工噪声</category>
+      <category>安全速率</category>
+      <category>波束成形</category>
+    </item>
+    <item>
+      <title>Balancing Covertness and Time Efficiency in UAV-Assisted Communications: A Multi-Agent Reinforcement Learning Approach</title>
+      <link>https://doi.org/10.1109/tmc.2026.3765050</link>
+      <guid isPermaLink="false">doi:10.1109/tmc.2026.3765050</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Unmanned aerial vehicles (UAVs) are increasingly used in edge-assisted and time-sensitive missions. However, UAV communications are vulnerable to exposure over open Line-of-Sight (LoS) channels, which makes covert transmission essential yet challenging. Existing covert edge computing studies emphasize processing or offloading latency, with limited attention to waiting time induced by scheduling. Joint trajectory planning and user scheduling for minimizing total task completion delay in cooperative multi-UAV systems under uncertain monitoring by multiple wardens (Willies) remain insufficiently explored. To bridge this gap, we propose a novel time-efficient reinforcement learning framework based on multi-agent twin delayed deep deterministic policy gradient (MATD3) for covert UAV-assisted communications. We jointly optimize trajectory planning and user scheduling to minimize task completion delay, enabling cooperative service while avoiding violation of the covertness constraint of multi-Willie. The noise uncertainty at Willie is adopted to support covert learning under more practical monitoring conditions. In the proposed framework, we develop a task-aware reward shaping mechanism for faster task completion, where the detection error probability is converted into an online penalty. We also apply adaptive Gaussian noise to the training procedure, which effectively improves exploration stability in the hybrid decision space. Simulation results show that the proposed framework achieves stable convergence and full user coverage across different system scales. Compared with the mean performance of the five representative baselines, it improves average covert rate (ACR) by 20.4%, while reducing the average task completion delay by 39.9%, demonstrating a favorable covertness-efficiency tradeoff.</description>
+      <category>隐蔽通信</category>
+      <category>轨迹优化</category>
+      <category>无人机集群</category>
+      <category>深度强化学习</category>
+      <category>边缘计算</category>
+    </item>
+    <item>
+      <title>Secrecy Analysis of Hybrid FSO/RF Satellite–Aerial–Terrestrial Networks with Relay Selection and Cooperative Jamming</title>
+      <link>https://doi.org/10.3390/electronics15245953</link>
+      <guid isPermaLink="false">doi:10.3390/electronics15245953</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Hybrid free-space optical/radio-frequency (FSO/RF) satellite–aerial–terrestrial networks face a coupled secrecy threat when detection of the optical transmission activates additional eavesdroppers on the RF hop. This paper analyzes a two-hop system in which the strongest of N aerial relays receives the satellite signal, while the remaining relays transmit artificial noise during forwarding. An aerial warden monitors the first hop and alerts a ground eavesdropper, which activates auxiliary receivers; the destination cancels the artificial noise imperfectly. We derive the first-hop outage probability and the warden’s detection probability under Gamma–Gamma turbulence and pointing errors. For the RF hop, we characterize the destination and eavesdropper signal-to-interference-plus-noise ratios (SINRs) under independent decoding and desired-channel-based maximum-ratio combining, and obtain the alarm-conditioned RF-secrecy outage and joint optical-reliability/RF-secrecy outage probabilities. At high signal-to-noise ratios (SNRs), the analysis identifies the roles of optical selection and RF fading and shows how residual artificial noise can produce an outage floor when jamming power grows with forwarding power. Parameter comparisons illustrate the effects of relay population, eavesdropper cooperation, pointing errors, and jamming power. The resulting framework connects optical monitoring with RF-secrecy performance while accounting for imperfect artificial-noise cancellation under the specified activation, receiver, and channel models.</description>
+      <category>干扰/人工噪声</category>
+      <category>协作干扰</category>
+      <category>保密中断</category>
+      <category>空天地网络</category>
+      <category>无人机中继</category>
+    </item>
+    <item>
+      <title>UAV Swarm-Enabled Secure Broadcasting via Collaborative Beamforming</title>
+      <link>https://doi.org/10.1109/tbc.2026.3761563</link>
+      <guid isPermaLink="false">doi:10.1109/tbc.2026.3761563</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Uncrewed aerial vehicles (UAVs) are playing a pivotal role in broadcast networks. However, due to the limitations of onboard resources, a single UAV cannot support long-range broadcasting. Moreover, the line-of-sight (LoS) dominated air-to-ground channel renders UAV-enabled broadcasting susceptible to being wiretapped by the eavesdropper. Hence, inthis paper, we consider a secure broadcasting system based on the UAV swarm, in which multiple UAVs form a UAV-enabled virtual antenna array (UVAA) and perform collaborative beamforming(CB) to send information to ground terminals within the remote broadcasting region while suppressing information leakage to the eavesdropper. Additionally, the dynamic range ratio (DRR) of the UVAA weighting coefficients is introduced to control the load of UAVs. On this basis, a secure broadcasting optimization problem is formulated to maximize the broadcast secrecy rate by jointly optimizing the positions and weighting coefficients of UAVs, subject to constraints on the sidelobe region power, the energy consumption of UAVs, and the DRR of the weighting coefficients, among others. To solve this highly non-convex semi-infinite programming (SIP) problem, we design a cutting-set method (CSM)-based framework. Furthermore, within this framework, an alternating direction penalty method (ADPM) that integrates projected gradient descent (PGD) and successive convex approximation (SCA), termed ADPM-PGD-SCA, is proposed to iteratively update the variables. Simulation results demonstrate that the proposed algorithm can effectively solve the formulated problem and exhibits better performance than existing algorithms.</description>
+      <category>安全速率</category>
+      <category>波束成形</category>
+      <category>无人机集群</category>
+    </item>
     <item>
       <title>Causal Artificial Intelligence Counterfactual Optimization and Chaotic Spread Spectrum for Multi-Domain Fusion Link Protection of Autonomous IoT UAV Systems</title>
       <link>https://doi.org/10.1109/jiot.2026.3764417</link>
@@ -752,6 +797,17 @@
       <category>波束成形</category>
     </item>
     <item>
+      <title>Securing UAV-Assisted Vehicular AF Relay Networks: A Covert Communication-Based Endogenous Warden Perspective</title>
+      <link>https://doi.org/10.1109/hpcc71871.2026.00068</link>
+      <guid isPermaLink="false">doi:10.1109/hpcc71871.2026.00068</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <description>This paper investigates covert communication in an unmanned aerial vehicle (UAV)-assisted mobile vehicular relay network, where a UAV relays legitimate messages from a source vehicle to a destination vehicle while concealing the existence of its own transmission from the source, which acts as an endogenous warden. To balance covert transmission performance and legitimate relaying, we formulate an average covert rate maximization problem by jointly optimizing the UAV trajectory and power subject to UAV mobility, transmit-power, legitimate-rate, and covertness constraints. To characterize source-side covertness, we derive a deterministic sufficient condition using Pinsker’s inequality and the Kullback-Leibler divergence of the Gaussian residual observations. Its conservatism is quantified through comparison with an exact-detection benchmark. Moreover, since the channel gains and the amplify-and-forward coefficient vary dynamically with the UAV trajectory, the formulated problem is highly coupled and non-convex. To address this non-convexity, we adopt an alternating optimization framework that decomposes the formulated problem into covert-power allocation and trajectory optimization subproblems. Specifically, we derive the globally optimal power allocation in closed form for a fixed trajectory, and apply successive convex approximation to solve the non-convex trajectory subproblem for a given power allocation. Numerical results verify the effectiveness of the proposed algorithm.</description>
+      <category>隐蔽通信</category>
+      <category>轨迹优化</category>
+      <category>无人机中继</category>
+      <category>资源分配</category>
+    </item>
+    <item>
       <title>Secure and Fair Energy-Efficiency Optimization for Multi-UAV MEC Systems under Intelligent Eavesdropping</title>
       <link>https://doi.org/10.1109/cisp-bmei72961.2026.11818834</link>
       <guid isPermaLink="false">doi:10.1109/cisp-bmei72961.2026.11818834</guid>
@@ -997,55 +1053,6 @@
       <description>This work investigates the efficient optimization of UAV trajectory, user assignment and power splitting for unmanned aerial vehicle (UAV)-enabled covert communication facing cooperative wardens over Nakagami- m channel. We begin by analyzing the cooperative detection behavior among multiple wardens and derive a closed-form expression for the covertness metric under the considered channel model, thereby facilitating a transformation of the original problem. The optimal successive-hover-and-fly (SHF) structure is then employed to convert the original infinite-dimensional problem into a finite-dimensional formulation. To solve the reformulated problem, we develop an efficient algorithm based on a novel convex approximation technique. Finally, numerical simulations confirm the performance advantages of proposed design.</description>
       <category>隐蔽通信</category>
       <category>轨迹优化</category>
-    </item>
-    <item>
-      <title>Bursty Covert Communication in Finite-Buffer UAV Relay Networks for Autonomous Vehicular Systems</title>
-      <link>https://doi.org/10.1109/pimrc69400.2026.11711797</link>
-      <guid isPermaLink="false">doi:10.1109/pimrc69400.2026.11711797</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description>This paper investigates bursty covert communication in a finite-buffer two-hop unmanned aerial vehicle (UAV) relay network for autonomous vehicular systems. Multiple autonomous vehicles generate status and emergency packets and forward them to a traffic-control gateway through a decodeand-forward UAV relay. Different from conventional smoothtraffic models, the packet generation process is represented by a two-state bursty Poisson model with a normal monitoring state and an emergency burst state. The UAV relay is equipped with a finite buffer, so emergency packet surges may cause buffer overflow when the covert forwarding capability is insufficient. The legitimate and eavesdropping links are subject to distance-dependent path loss, Nakagami- m fading, aggregate interference, and noise. A tractable covert success model is developed by jointly considering legitimate decoding and worstcase eavesdropper detectability on both hops. Based on this model, we derive the effective covert arrival rate, effective covert service rate, finite-buffer evolution, blocking probability, and effective covert throughput. The simulation results show how emergency burstiness, buffer size, relay transmit power, number of eavesdroppers, and aggregate interference affect covert throughput and packet blocking. The results also show that covert throughput may saturate when the effective covert arrival rate exceeds the covert relay service rate, and that interference has a dual role in covert UAV relay communication.</description>
-      <category>隐蔽通信</category>
-      <category>无人机中继</category>
-    </item>
-    <item>
-      <title>Utility Maximization Integrating Secrecy, Energy Consumption, and Latency for UAV-Assisted MEC Systems via Dual-Replay TD3</title>
-      <link>https://doi.org/10.3390/electronics15173938</link>
-      <guid isPermaLink="false">doi:10.3390/electronics15173938</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Unmanned aerial vehicle (UAV)-assisted mobile edge computing (MEC) has emerged as a practical means of providing computation and communication support for geographically dispersed Internet of Things (IoT) terminals. However, the broadcast nature of wireless links makes offloading data vulnerable to cooperative eavesdropping. Moreover, the limited onboard energy of UAVs and the latency-sensitive characteristics of MEC services lead to a challenging trade-off between the secrecy rate, energy consumption, and latency. To address this issue, we formulate a utility maximization problem to jointly optimize UAV trajectory and task-offloading decisions in UAV-assisted MEC systems against multiple eavesdroppers. Due to the strong coupling among optimization variables and the non-convexity of the problem, an enhanced twin-delayed deep deterministic policy gradient (TD3) framework integrating Hindsight Experience Replay (HER) and Prioritized Experience Replay (PER) is proposed to improve convergence efficiency and learning stability. Furthermore, a system utility-driven reward function is designed to balance the secrecy rate, energy consumption, and processing latency under different application requirements. The simulation results demonstrate that the proposed approach consistently outperforms DDQN, DDPG, and conventional TD3 in terms of system utility, secrecy performance, convergence speed, and adaptability to different scenarios.</description>
-      <category>安全速率</category>
-      <category>轨迹优化</category>
-      <category>深度强化学习</category>
-      <category>边缘计算</category>
-    </item>
-    <item>
-      <title>Secrecy Energy Efficiency Maximization for RIS-Assisted UAV Communications via Joint 3D Trajectory and Passive Beamforming Design</title>
-      <link>https://doi.org/10.1109/pimrc69400.2026.11711659</link>
-      <guid isPermaLink="false">doi:10.1109/pimrc69400.2026.11711659</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Unmanned aerial vehicle (UAV) communications show great potential in establishing strong line-of-sight (LoS) links for ground users, which also leads to more susceptible terrestrial eavesdropping. Integrating a reconfigurable intelligent surface (RIS) into UAV communications offers a promising approach for secure transmission. This paper considers a secure uplink system assisted by RIS and UAV, in which a rotary-wing UAV acts as an aerial receiver to collect the information from two ground users under the threat of a terrestrial eavesdropper. A probabilistic LoS (PLoS) channel model is employed to characterize the ground-to-air (G2A) links. We formulate the design objective as maximizing the secrecy energy efficiency (SEE) through the joint optimization of the three-dimensional UAV trajectory, RIS passive beamforming, and user scheduling. The corresponding problem is highly coupled and nonconvex. To effectively solve it, we develop an iterative framework and adopt the method of block coordinate descent (BCD) to decompose the original problem into several tractable subproblems, which are handled via semi-definite relaxation (SDR), Dinkelbach’s algorithm, and successive convex approximation (SCA). Numerical results demonstrate that the proposed design achieves significant SEE gains over benchmark schemes. Index Terms-Unmanned aerial vehicle (UAV), reconfigurable intelligent surface (RIS), secrecy energy efficiency (SEE), probabilistic LoS channel, 3D trajectory design.</description>
-      <category>RIS/IRS</category>
-      <category>轨迹优化</category>
-      <category>波束成形</category>
-    </item>
-    <item>
-      <title>Cooperative multi-agent DRL-based robust secure transmission in UAV-assisted HetNets</title>
-      <link>https://doi.org/10.1016/j.dcan.2026.09.003</link>
-      <guid isPermaLink="false">doi:10.1016/j.dcan.2026.09.003</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description>This paper investigates robust physical-layer security (PLS) for UAV-assisted double-layer heterogeneous networks (HetNets) under channel state information (CSI) uncertainty. A joint channel assignment and power control optimization problem is formulated to maximize system sum capacity while satisfying worst-case secrecy constraints. To address the resulting mixed-integer nonlinear programming (MINLP) problem and multi-agent non-stationarity, we propose a Robust Action-Masked Multi-Agent Deep Reinforcement Learning (RAM-MADRL) framework. In this framework, the action-masking mechanism enforces physical feasibility during decision making, while the cooperative mini-batch mechanism is adopted as a training strategy to improve learning stability under the CTDE architecture. Simulation results under a representative setup with four UAVs, seven U2A links, a secrecy-rate requirement of c 0 = 2 bps/Hz, and a UAV altitude of 20 m show that the proposed RAM-MADRL achieves about a 10% improvement in system sum capacity over learning-based baselines while maintaining robust secrecy performance under CSI uncertainty.</description>
-      <category>安全速率</category>
-      <category>深度强化学习</category>
-      <category>资源分配</category>
-    </item>
-    <item>
-      <title>Robust Secrecy-Throughput Efficiency Maximization for UAV-Assisted Mobile Edge Computing under Imperfect CSI</title>
-      <link>https://doi.org/10.1109/pimrc69400.2026.11711998</link>
-      <guid isPermaLink="false">doi:10.1109/pimrc69400.2026.11711998</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description>UAV-assisted mobile edge computing (MEC) is a promising solution for computation-intensive and securitysensitive applications, especially in infrastructure-limited environments. However, most existing secure UAV-MEC designs assume perfect channel state information (CSI), which is unrealistic in practice due to channel estimation errors, quantization noise, and feedback delays. In this paper, we study robust secrecy-throughput efficiency (STE) maximization for a dual-UAV secure MEC system under imperfect CSI, where a computing UAV (UAV-C) collects computation tasks from multiple ground users and a jamming UAV (UAV-J) interferes with a passive eavesdropper. To account for CSI uncertainty, we adopt bounded multiplicative error sets and formulate a worst-case robust optimization problem that jointly optimizes user transmit power, task offloading allocation, and UAV trajectories. To solve the resulting non-convex fractional program, we develop an iterative algorithm based on Dinkelbach’s method, block coordinate descent (BCD), and successive convex approximation (SCA). Simulation results show that the proposed robust design achieves a provable worst-case STE guarantee under channel uncertainty, while incurring only marginal averageperformance loss compared with the perfect-CSI baseline.</description>
-      <category>干扰/人工噪声</category>
-      <category>边缘计算</category>
     </item>
   </channel>
 </rss>
