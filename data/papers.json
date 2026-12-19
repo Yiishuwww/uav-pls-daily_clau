@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T10:01:11+08:00",
+  "updatedAt": "2026-12-19T09:57:53+08:00",
   "papers": [
     {
       "title": "Physical Layer Security for UAV Communications Aided by Dual Active RIS and Artificial Noise",
@@ -86,7 +86,8 @@
       "url": "https://doi.org/10.3390/electronics15245953",
       "pdfUrl": "",
       "sources": [
-        "crossref"
+        "crossref",
+        "openalex"
       ],
       "tags": [
         "干扰/人工噪声",

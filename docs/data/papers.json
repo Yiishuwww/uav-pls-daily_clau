@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:59:43+08:00",
+  "updatedAt": "2026-12-19T09:57:03+08:00",
   "total": 134,
   "papers": [
     {
@@ -86,7 +86,8 @@
       "url": "https://doi.org/10.3390/electronics15245953",
       "pdfUrl": "",
       "sources": [
-        "crossref"
+        "crossref",
+        "openalex"
       ],
       "tags": [
         "干扰/人工噪声",
