@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:57:03+08:00",
+  "updatedAt": "2026-12-20T09:44:04+08:00",
   "total": 134,
   "papers": [
     {
@@ -84,7 +84,7 @@
       "type": "journal-article",
       "published": "2026-12-17",
       "url": "https://doi.org/10.3390/electronics15245953",
-      "pdfUrl": "",
+      "pdfUrl": "https://www.mdpi.com/2079-9292/15/24/5953/pdf",
       "sources": [
         "crossref",
         "openalex"
@@ -158,7 +158,8 @@
       "score": 18,
       "firstSeen": "2026-12-17",
       "summaryZh": "研究问题：如何提高自主物联网无人机系统多域融合链路保护能力。 方法：提出基于因果人工智能和反事实优化的信号能量频率三域协同保护框架，设计迭代级联混沌扩频序列和动态频谱重建策略，构建因果推理模型，采用反事实优化实现智能跨域参数调整，结合自适应功率控制和双阈值FFT小波包联合干扰定位。 主要结论：该系统实现了联合多域优化，提高了物理层保密性，有效提升了无人机通信系统的可靠性和安全性。",
-      "id": "doi:10.1109/jiot.2026.3764417"
+      "id": "doi:10.1109/jiot.2026.3764417",
+      "citationCount": 0
     },
     {
       "title": "Security-Aware AGI-MEC for Power Transmission IoT: Multi-Agent Constrained Soft Policy Optimization",
@@ -191,7 +192,8 @@
       "score": 11,
       "firstSeen": "2026-12-16",
       "summaryZh": "研究问题：如何提高电力传输物联网中AGI-MEC架构的安全性和效率。 方法：提出一种安全的AGI-MEC架构，结合自适应传输波束成形和人工噪声注入来抑制窃听，并采用MACS-PPO算法进行多智能体约束软近端策略优化。 主要结论：通过优化任务卸载决策、无人机轨迹设计和时空计算资源分配，实现了系统能耗和任务处理吞吐量的平衡，提高了系统的安全性和效率。",
-      "id": "doi:10.1109/tvt.2026.3764151"
+      "id": "doi:10.1109/tvt.2026.3764151",
+      "citationCount": 0
     },
     {
       "title": "Integrated Sensing and Covert Transmission for High-Mobility UAV Networks: A New Paradigm",
@@ -1996,7 +1998,10 @@
       "score": 26,
       "firstSeen": "2026-12-16",
       "summaryZh": "研究问题：如何增强无人机通信物理层在动态和对抗环境下的通信安全、可靠性和适应性。 方法：提出了一种结合人工智能优化和物理层安全技术的智能安全传输框架。 主要结论：通过联合优化波束成形、发射功率和人工噪声注入，并采用攻击感知控制策略，实现了对无人机通信物理层的安全增强。",
-      "id": "doi:10.13052/jcsm2245-1439.1561"
+      "id": "doi:10.13052/jcsm2245-1439.1561",
+      "citationCount": 0,
+      "tldr": "An intelligent secure transmission framework is proposed by integrating Artificial Intelligence (AI) driven optimization with Physical Layer Security (PLS) techniques that jointly optimizes beamforming, transmit power, and artificial noise injection while incorporating an attack-aware control strategy.",
+      "oaPdfUrl": "https://journals.riverpublishers.com/index.php/JCSANDM/article/download/33215/24441"
     },
     {
       "title": "Joint Power—Position Optimization for Secure URLLC in UAV-Enabled Cell-Free Downlink System with Passive Eavesdroppers",
