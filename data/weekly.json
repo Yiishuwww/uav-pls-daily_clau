@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-14T18:34:17+08:00",
-  "rangeStart": "2026-12-07",
-  "rangeEnd": "2026-12-13",
-  "count": 7,
+  "generatedAt": "2026-12-21T09:55:42+08:00",
+  "rangeStart": "2026-12-14",
+  "rangeEnd": "2026-12-20",
+  "count": 11,
   "typeCounts": {
-    "journal-article": 7,
-    "conference": 0,
+    "journal-article": 9,
+    "conference": 2,
     "preprint": 0
   },
-  "ieeeCount": 6,
+  "ieeeCount": 10,
   "topTags": [
+    [
+      "干扰/人工噪声",
+      6
+    ],
+    [
+      "波束成形",
+      5
+    ],
+    [
+      "深度强化学习",
+      5
+    ],
     [
       "安全速率",
       4
-    ],
-    [
-      "轨迹优化",
-      3
-    ],
-    [
-      "无人机集群",
-      3
-    ],
-    [
-      "干扰/人工噪声",
-      2
     ]
   ],
   "picks": [
     {
-      "id": "doi:10.1109/lwc.2026.3762627",
-      "title": "Physical Layer Security of Slant-Path UAV-to-Ground FSO Links over Fisher-Snedecor F Turbulence with Multiple Eavesdroppers",
+      "id": "doi:10.1109/ojcoms.2026.3764495",
+      "title": "Physical Layer Security for UAV Communications Aided by Dual Active RIS and Artificial Noise",
       "type": "journal-article",
-      "published": "2026-12-10",
+      "published": "2026-12-17",
       "citationCount": 0,
-      "url": "https://doi.org/10.1109/lwc.2026.3762627"
+      "url": "https://doi.org/10.1109/ojcoms.2026.3764495"
     },
     {
-      "id": "doi:10.1109/tsipn.2026.3761084",
-      "title": "GAW-FEEL: Joint Optimization of Physical Layer Security and UAV-Assisted Federated Edge Learning Efficiency via Guided Adaptive Weighting",
+      "id": "doi:10.1109/mwc.2026.3755992",
+      "title": "Integrated Sensing and Covert Transmission for High-Mobility UAV Networks: A New Paradigm",
       "type": "journal-article",
-      "published": "2026-12-07",
+      "published": "2026-12-14",
       "citationCount": 0,
-      "url": "https://doi.org/10.1109/tsipn.2026.3761084"
+      "url": "https://doi.org/10.1109/mwc.2026.3755992"
     },
     {
-      "id": "doi:10.1007/s40998-026-01323-9",
-      "title": "Secrecy Energy-Efficient UAV-Assisted RSMA with User Pairing and Imperfect SIC",
-      "type": "journal-article",
-      "published": "2026-12-08",
+      "id": "doi:10.1109/hpcc71871.2026.00068",
+      "title": "Securing UAV-Assisted Vehicular AF Relay Networks: A Covert Communication-Based Endogenous Warden Perspective",
+      "type": "conference",
+      "published": "2026-10-01",
       "citationCount": 0,
-      "url": "https://doi.org/10.1007/s40998-026-01323-9"
+      "url": "https://doi.org/10.1109/hpcc71871.2026.00068"
     }
   ],
-  "fingerprint": "2026-12-07|2026-12-13|doi:10.1007/s40998-026-01323-9,doi:10.1109/jiot.2026.3760853,doi:10.1109/lwc.2026.3762627,doi:10.1109/tcomm.2026.3761481,doi:10.1109/tsipn.2026.3761084,doi:10.1109/twc.2026.3762731,doi:10.23919/cje.2026.00.036|安全速率:4,轨迹优化:3,无人机集群:3,干扰/人工噪声:2|doi:10.1109/lwc.2026.3762627,doi:10.1109/tsipn.2026.3761084,doi:10.1007/s40998-026-01323-9",
-  "summary": "本周共新增7篇论文，涵盖IEEE期刊，热门主题包括安全速率、轨迹优化和无人机集群。值得关注的有《Physical Layer Security of Slant-Path UAV-to-Ground FSO Links over Fisher-Snedecor F Turbulence with Multiple Eavesdroppers》等。",
+  "fingerprint": "2026-12-14|2026-12-20|doi:10.1109/cisp-bmei72961.2026.11818834,doi:10.1109/hpcc71871.2026.00068,doi:10.1109/jiot.2026.3764417,doi:10.1109/lwc.2026.3763694,doi:10.1109/mwc.2026.3755992,doi:10.1109/ojcoms.2026.3764495,doi:10.1109/tbc.2026.3761563,doi:10.1109/tmc.2026.3765050,doi:10.1109/tvt.2026.3764151,doi:10.13052/jcsm2245-1439.1561,doi:10.3390/electronics15245953|干扰/人工噪声:6,波束成形:5,深度强化学习:5,安全速率:4|doi:10.1109/ojcoms.2026.3764495,doi:10.1109/mwc.2026.3755992,doi:10.1109/hpcc71871.2026.00068",
+  "summary": "本周共新增11篇论文，涵盖期刊与会议类型，IEEE论文占多数。热门主题包括干扰/人工噪声、波束成形和深度强化学习。值得关注的有《基于双活动RIS和人工噪声的无人机通信物理层安全》等论文。",
   "summarySource": "ai"
 }
