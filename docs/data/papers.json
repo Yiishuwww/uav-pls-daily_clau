@@ -1,7 +1,168 @@
 {
-  "updatedAt": "2026-12-21T09:54:50+08:00",
-  "total": 134,
+  "updatedAt": "2026-12-22T11:44:33+08:00",
+  "total": 140,
   "papers": [
+    {
+      "title": "Movable-Antenna Array Enhanced UAV Covert Communications: Joint UAV Trajectory, Antenna Position, and Beamforming Design",
+      "authors": [
+        "Haobin Mao",
+        "Lipeng Zhu",
+        "Zhenyu Xiao",
+        "Rui Zhang"
+      ],
+      "abstract": "Uncrewed aerial vehicle (UAV) communications are vulnerable to security threats from hostile entities, which challenges their transmission covertness. The recent advancement of movable antenna (MA) technology presents a promising opportunity for UAV covert communications by fully exploiting the spatial degrees of freedom (DoFs) in large-scale location adjustment of UAVs and small-scale position movement of MAs. In this paper, we propose to employ an MA array at the UAV to enhance its covert communications to ground users, aiming to hide its transmission from an adversarial warden. First, based on statistical channel state information (CSI) of UAV-to-ground links, we derive an upper bound on the maximum correct detection probability at the warden and a lower bound on the ergodic achievable rate of each user. Then, for maximizing the minimum data satisfaction rate over the ground users, we formulate an optimization problem to jointly design the UAV’s three-dimensional (3D) trajectory, MAs’ positions, and transmit beamforming, subject to the constraint on maximum correct detection probability at the warden. To tackle this highly non-convex optimization problem, we develop an alternating optimization algorithm based on the block coordinate descent (BCD) framework. Specifically, the subproblem of transmit beamforming and the subproblem of UAV 3D trajectory design are solved by introducing slack variables and employing the successive convex approximation (SCA) technique. The subproblem of antenna position optimization is addressed by an approximate SCA based scheme with relaxation and backtracking line search. Moreover, to guarantee the robustness of the proposed solution, we extend the proposed solution to the case with imperfect knowledge of the warden’s location. Finally, extensive simulation results demonstrate that the proposed MA-based method can effectively and robustly enhance covert performance of UAV communication systems, and significantly outperform conventional systems with fixed-position antenna (FPA) arrays.",
+      "doi": "10.1109/tcomm.2026.3766425",
+      "venue": "IEEE Transactions on Communications",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-21",
+      "url": "https://doi.org/10.1109/tcomm.2026.3766425",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11860048",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "隐蔽通信",
+        "轨迹优化",
+        "波束成形"
+      ],
+      "score": 34,
+      "firstSeen": "2026-12-22",
+      "summaryZh": "研究问题：如何增强无人机隐蔽通信，使其免受敌方实体威胁。 方法：利用可移动天线阵列，联合设计无人机轨迹、天线位置和波束成形。 主要结论：提出了一种基于交替优化的算法，通过引入松弛变量和采用连续凸近似技术，解决了无人机轨迹和波束成形的设计问题。",
+      "id": "doi:10.1109/tcomm.2026.3766425"
+    },
+    {
+      "title": "Enhancing Secrecy in Short-Packet URLLC: A UAV-ARIS and RSMA-Based Hierarchical Learning Approach",
+      "authors": [
+        "Dawei Wang",
+        "Tong Liu",
+        "Hongbo Zhao",
+        "Zhongxiang Wei",
+        "Yixin He",
+        "Weichao Yang",
+        "Li Li",
+        "Rugui Yao"
+      ],
+      "abstract": "To address the challenges posed by multi-user interference and eavesdropping vulnerabilities in ultra-reliable low-latency communication (URLLC), we propose a secure communication scheme based on rate-split multiple access (RSMA) for short packet transmission. In addition, an unmanned aerial vehicle (UAV) equipped with an active reconfigurable intelligent surface (ARIS) facilitates secure transmission. The ARIS enables the establishment of line-of-sight links on demand, bypassing obstacles and amplifying the signal, while also adjusting its phase to enhance the signal disparity between legitimate receivers and eavesdroppers. RSMA provides robust interference management capabilities. Under the strict reliability constraint of finite data block length, we formulate an optimization problem to jointly optimize transmit beamforming, data block length allocation, ARIS phase offset, and UAV positioning, with the goal of maximizing the achievable secure rate. Given the strong coupling among the variables and the complex nonlinear correction terms due to finite block lengths, we decompose the original problem into four subproblems. An innovative hierarchical learning-driven alternating optimization (HLAO) algorithm is then proposed. The outer layer employs the distributional soft actor-critic with three refinements (DSAC-T) algorithm to optimize the UAV’s position as an agent. For each UAV location provided by the outer layer, the inner layer employs a BCD-based alternating optimization framework, where the beamforming matrix and ARIS phase shift are optimized via successive convex approximation (SCA), the block length allocation is updated through a tractable numerical optimization procedure, with KKT conditions used to characterize its stationary structure. We then analyze the algorithm’s computational complexity. Simulation results show that, compared to NOMA and SDMA schemes, the proposed scheme improves secrecy performance by 22.83% and 26.57%, respectively. Furthermore, compared to passive RIS, the active RIS scheme enhances secrecy performance by 43.63%, demonstrating the effectiveness and robustness of the proposed framework.",
+      "doi": "10.1109/tcomm.2026.3766079",
+      "venue": "IEEE Transactions on Communications",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-21",
+      "url": "https://doi.org/10.1109/tcomm.2026.3766079",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11859991",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "RIS/IRS",
+        "NOMA",
+        "安全速率",
+        "波束成形",
+        "深度强化学习"
+      ],
+      "score": 28,
+      "firstSeen": "2026-12-22",
+      "summaryZh": "研究问题：如何增强超可靠低延迟通信（URLLC）中短数据包传输的保密性。 方法：基于速率分割多址接入（RSMA）和无人机-ARIS（主动可重构智能表面）的分层学习方案。 主要结论：提出了一种基于DSAC-T算法的分层学习交替优化（HLAO）算法，以最大化可实现的保密速率。",
+      "id": "doi:10.1109/tcomm.2026.3766079"
+    },
+    {
+      "title": "Maximizing Covert Energy Efficiency for UAV-Aided MEC System: A Multi-Agent Reinforcement Learning Approach",
+      "authors": [
+        "Lifeng Chen",
+        "Jianyu Wei",
+        "Xinliang Chen",
+        "Xin Weng",
+        "Haichao Wang"
+      ],
+      "abstract": "The integration of unmanned aerial vehicles (UAVs) with mobile edge computing (MEC) enables flexible computation offloading services for ground users. However, due to the broadcast nature of wireless communications, offloading transmissions are vulnerable to detection by a passive warden. This paper investigates covert transmission in a UAV-MEC system comprising multiple ground users, a UAV-mountedMEC server, and a passive warden. The UAV is required to process the computational tasks offloaded by users while flying from a prescribed starting point to its destination. Considering the limited onboard energy of the UAV and the covertness requirements, we formulate a UAV-side computation energy efficiency (EE) maximization problem by jointly optimizing user scheduling, the UAV trajectory, task offloading ratios, and UAV computing resources, subject to covertness and latency constraints. To address the computational complexity and nonconvexity of the formulated optimization problem, we propose a multi- agent proximal policy optimization (MAPPO)-based covert EE maximization algorithm, termed MAPPO-CE. Specifically, the proposed framework learns discrete user-selection decisions together with continuous trajectory and resource-allocation actions under the centralized training and decentralized execution (CTDE) paradigm. Furthermore, a feasibility-aware action mapping mechanism and a Dinkelbach-based reward function are designed to improve constraint satisfaction, training stability, and policy convergence. Simulation results demonstrate that the proposed algorithm effectively improves UAV-side computation EE in the UAV-MEC system and outperforms the considered baseline schemes in terms of convergence performance and scalability.",
+      "doi": "10.1109/jiot.2026.3766585",
+      "venue": "IEEE Internet of Things Journal",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-21",
+      "url": "https://doi.org/10.1109/jiot.2026.3766585",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11859977",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "隐蔽通信",
+        "轨迹优化",
+        "深度强化学习",
+        "边缘计算",
+        "资源分配"
+      ],
+      "score": 28,
+      "firstSeen": "2026-12-22",
+      "summaryZh": "研究问题：在UAV-MEC系统中，如何最大化隐蔽能量效率？ 方法：提出基于MAPPO的隐蔽能量效率最大化算法MAPPO-CE，通过联合优化用户调度、UAV轨迹、任务卸载比和UAV计算资源。 主要结论：MAPPO-CE算法能够有效提高隐蔽能量效率，并通过可行性感知动作映射机制和Dinkelbach奖励函数改进约束满足度和训练稳定性。",
+      "id": "doi:10.1109/jiot.2026.3766585"
+    },
+    {
+      "title": "Secure Collaborative Beamforming for UAV Swarms: An Online Quantum-Assisted Phase-Locking Framework",
+      "authors": [
+        "Prateek Saurabh Srivastav",
+        "Sudhanshu Arya",
+        "Yeon Ho Chung"
+      ],
+      "abstract": "This paper proposes a framework for unmanned aerial vehicle (UAV) swarm beamforming. The framework combines online adaptive quantum phase locking with a secure Rician fading channel model. First, an online learning-with-errors (LWE) recursion limits the Grover search to a small neighbourhood of 125 candidates, which a Kalman filter predicts. Second, adaptive basis refinement, classically emulated quantum Hamiltonian descent, online noise estimation and an adaptive coherence window complete the estimation pipeline. Third, a key-distillation layer inspired by the Bennett–Brassard 1984 (BB84) protocol and lattice-based signatures protect the phase-correction broadcasts under a clearly stated threat model. The security arguments are heuristic and are not complete proofs. Because the quantum part works on only a small neighbourhood, this paper compares it with a matched classical decoder. Explicit Qiskit circuits show that its success drops sharply under realistic gate noise. The latency per cycle is 1.61 ms. Monte Carlo tests against seven baselines show lower position error. The error grows by only 28% at 200 Hz Doppler, against 98% for the quantum phase-locked loop baseline. The secrecy outage probability is about 0.2. It is set by the sidelobes of the sparse array toward the eavesdroppers, not by the signal-to-noise ratio. A closed-form expression shows that it falls exponentially with the swarm size, and null steering toward localised eavesdroppers reaches a 0.05 target with eight UAVs. Finally, quantum minimum finding over discrete phase settings finds the most secure beam among two million configurations with about 560 times fewer queries than exhaustive search. At the same query budget, it cuts the secrecy outage from 27% to 8%, while classical greedy search gives no improvement. An independent model-level Monte Carlo code confirms the gain of the adaptive coherence window at high Doppler and the phase-locking gain for larger swarms.",
+      "doi": "10.1109/ojcoms.2026.3765669",
+      "venue": "IEEE Open Journal of the Communications Society",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-21",
+      "url": "https://doi.org/10.1109/ojcoms.2026.3765669",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11854576",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "保密中断",
+        "波束成形",
+        "无人机集群"
+      ],
+      "score": 16,
+      "firstSeen": "2026-12-22",
+      "summaryZh": "研究问题：如何为无人机编队实现安全的协作波束成形。 方法：结合在线自适应量子相位锁定和安全的Rician衰落信道模型。 主要结论：提出的框架在降低位置误差和保密中断概率方面表现出色，同时具有较低的延迟。",
+      "id": "doi:10.1109/ojcoms.2026.3765669"
+    },
+    {
+      "title": "From Denoising to Decision Making: A Survey on Diffusion Model-Enabled Deep Reinforcement Learning for Wireless Networks",
+      "authors": [
+        "Nguyen Cong Luong",
+        "Zeping Sui",
+        "Jie Cao",
+        "Min Xu",
+        "Nguyen Duc Hai",
+        "Zhihao Dong",
+        "Nguyen Duc Duy Anh",
+        "Qiushi Zhao",
+        "Nguyen Quoc Khanh",
+        "Zhe Fu",
+        "Shaohan Feng",
+        "Bo Ma"
+      ],
+      "abstract": "Deep reinforcement learning (DRL) has long been a promising solution for sequential resource management in wireless networks. However, conventional DRL methods are fundamentally limited by their reliance on unimodal policy distributions, inefficient exploration in high-dimensional action spaces, and poor adaptability to dynamic and heterogeneous environments. Meanwhile, diffusion models (DMs), as one of the most powerful families of generative AI, have demonstrated remarkable capabilities in modeling complex, multi-modal data distributions across diverse domains. The integration of DMs and DRL has opened a new and rapidly growing research direction, in which DM-enabled policies substantially enhance decision quality by capturing the complex, discontinuous, and multimodal action structures inherent in wireless resource management. In this paper, we present a comprehensive survey of DM-enabled DRL algorithms and their applications for various issues in wireless networks. Particularly, we first provide the theoretical background of DM and present different DM-enabled DRL algorithms. We then systematically review applications of DM-enabled DRL for computation offloading in mobile edge computing, UAV-assisted, vehicular, and AIGC-driven systems, as well as wireless resource allocation, physical-layer security, and robotics and UAV planning. We conclude the paper by highlighting future research directions.",
+      "doi": "10.1109/jiot.2026.3766417",
+      "venue": "IEEE Internet of Things Journal",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-21",
+      "url": "https://doi.org/10.1109/jiot.2026.3766417",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11859978",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "深度强化学习",
+        "边缘计算",
+        "资源分配"
+      ],
+      "score": 7.5,
+      "firstSeen": "2026-12-22",
+      "summaryZh": "研究问题：如何利用扩散模型增强深度强化学习在无线网络中的应用。 方法：对扩散模型和深度强化学习算法进行综述，并探讨其在无线网络中的应用。 主要结论：扩散模型可以显著提高深度强化学习在无线网络决策中的决策质量。",
+      "id": "doi:10.1109/jiot.2026.3766417"
+    },
     {
       "title": "Physical Layer Security for UAV Communications Aided by Dual Active RIS and Artificial Noise",
       "authors": [
@@ -32,7 +193,10 @@
       "score": 34,
       "firstSeen": "2026-12-18",
       "summaryZh": "研究问题：如何提高双活动可重构智能表面（ACRIS）辅助无人机（UAV）安全通信系统的物理层安全性。 方法：采用双-ACRIS架构，通过级联反射链路补偿路径衰减，并联合形成单次和双次反射路径；基站引入人工噪声（AN）抑制窃听信道；基于完美窃听信道状态信息和完美AN消除在合法用户处，建立联合优化BS发射波束成形、AN波束成形、ACRIS单元的相移矩阵和UAV悬停位置的保密率最大化问题；提出基于交替优化（AO）的联合算法，将问题分解为五个子问题，通过结合Charnes-Cooper变换、半定松弛、高斯随机化和连续凸近似求解。 主要结论：所提算法能够有效提高保密率，并通过仿真验证了算法的有效性。",
-      "id": "doi:10.1109/ojcoms.2026.3764495"
+      "id": "doi:10.1109/ojcoms.2026.3764495",
+      "citationCount": 0,
+      "tldr": "Simulation results show that, compared with passive RIS, the dual ACRIS effectively overcomes the double-fading effect, and its cooperation with AN yields the highest secrecy rate under varying transmit powers, numbers of BS antennas, and numbers of reflecting elements.",
+      "oaPdfUrl": "https://doi.org/10.1109/ojcoms.2026.3764495"
     },
     {
       "title": "Balancing Covertness and Time Efficiency in UAV-Assisted Communications: A Multi-Agent Reinforcement Learning Approach",
@@ -65,7 +229,8 @@
       "score": 28,
       "firstSeen": "2026-12-18",
       "summaryZh": "研究问题：如何在UAV辅助通信中平衡隐蔽性和时间效率？ 方法：提出基于多智能体双延迟深度确定性策略梯度（MATD3）的强化学习框架，联合优化轨迹规划和用户调度。 主要结论：该框架能够有效减少任务完成延迟，同时满足隐蔽性约束，提高UAV辅助通信的隐蔽性和时间效率。",
-      "id": "doi:10.1109/tmc.2026.3765050"
+      "id": "doi:10.1109/tmc.2026.3765050",
+      "citationCount": 0
     },
     {
       "title": "Secrecy Analysis of Hybrid FSO/RF Satellite–Aerial–Terrestrial Networks with Relay Selection and Cooperative Jamming",
@@ -99,7 +264,10 @@
       "score": 23.5,
       "firstSeen": "2026-12-18",
       "summaryZh": "研究问题：混合FSO/RF卫星-空中-地面网络在检测到光传输时，射频跳段会激活额外的窃听者，如何分析这种耦合的保密威胁。 方法：分析了一个两跳系统，其中最强的N个空中中继接收卫星信号，其余中继在转发时传输人工噪声。空中守卫监控第一跳并警告地面窃听者，目的地不完美地取消人工噪声。 主要结论：推导了第一跳中断概率和守卫的检测概率，在独立解码和基于期望信道最大比合并下，表征了目的地的窃听者信号-干扰加噪声比（SINR），并获得了警报条件下的射频保密中断和联合光可靠性/射频保密中断概率。在高信噪比（SNR）下，分析了光选择和射频衰落的作用，并展示了当干扰功率随着转发功率增长时，剩余的人工噪声如何产生中断地板。参数比较说明了中继数量、窃听者合作、指向误差和干扰功率的影响。",
-      "id": "doi:10.3390/electronics15245953"
+      "id": "doi:10.3390/electronics15245953",
+      "citationCount": 0,
+      "tldr": "A two-hop system in which the strongest of N aerial relays receives the satellite signal, while the remaining relays transmit artificial noise during forwarding, and the resulting framework connects optical monitoring with RF-secrecy performance while accounting for imperfect artificial-noise cancellation under the specified activation, receiver, and channel models.",
+      "oaPdfUrl": "https://www.mdpi.com/2079-9292/15/24/5953/pdf"
     },
     {
       "title": "UAV Swarm-Enabled Secure Broadcasting via Collaborative Beamforming",
@@ -129,7 +297,8 @@
       "score": 16,
       "firstSeen": "2026-12-18",
       "summaryZh": "研究问题：如何通过无人机群实现安全的广播传输。 方法：构建无人机虚拟天线阵列（UVAA）并进行协同波束成形（CB），同时引入动态范围比（DRR）控制无人机负载。 主要结论：提出了一种基于切割集方法（CSM）的框架，并设计了ADPM-PGD-SCA算法迭代更新变量，以优化无人机位置和加权系数，最大化广播保密率。",
-      "id": "doi:10.1109/tbc.2026.3761563"
+      "id": "doi:10.1109/tbc.2026.3761563",
+      "citationCount": 0
     },
     {
       "title": "Causal Artificial Intelligence Counterfactual Optimization and Chaotic Spread Spectrum for Multi-Domain Fusion Link Protection of Autonomous IoT UAV Systems",
@@ -224,7 +393,7 @@
         "深度强化学习",
         "资源分配"
       ],
-      "score": 34,
+      "score": 32,
       "firstSeen": "2026-12-15",
       "summaryZh": "研究问题：如何在高机动性无人机网络中实现可靠的通信、精确的感知和有效的通信行为保护。 方法：提出了一种集成感知和隐蔽传输框架，采用OTFS作为统一波形，NOMA建立功能功率域分层，并引入TD3框架进行自适应优化。 主要结论：该框架在感知辅助掩蔽效果、基于TD3的优化有效性以及在高机动性条件下的鲁棒性方面均表现出色。",
       "id": "doi:10.1109/mwc.2026.3755992",
@@ -255,7 +424,7 @@
         "安全速率",
         "保密中断"
       ],
-      "score": 26,
+      "score": 24,
       "firstSeen": "2026-12-15",
       "summaryZh": "研究问题：RIS-辅助混合RF-FSO系统的保密性能 方法：建模移动性引入的干扰，推导保密性能的闭式解析表达式，进行蒙特卡洛仿真 主要结论：RIS元素数量的增加可以减轻瞄准位移对保密性能的负面影响",
       "id": "doi:10.1109/lwc.2026.3763694",
@@ -2428,7 +2597,8 @@
       "score": 31,
       "firstSeen": "2026-12-18",
       "summaryZh": "研究问题：如何在不泄露无人机存在的情况下，通过无人机辅助的车辆中继网络实现隐蔽通信。 方法：通过联合优化无人机轨迹和功率，并使用交替优化框架解决非凸问题。 主要结论：提出了一种基于隐蔽通信的无人机辅助车辆中继网络的安全方案，并通过数值结果验证了其有效性。",
-      "id": "doi:10.1109/hpcc71871.2026.00068"
+      "id": "doi:10.1109/hpcc71871.2026.00068",
+      "citationCount": 0
     },
     {
       "title": "Secure and Fair Energy-Efficiency Optimization for Multi-UAV MEC Systems under Intelligent Eavesdropping",
@@ -3895,6 +4065,34 @@
       "firstSeen": "2026-08-05",
       "id": "title:1snc1de",
       "summaryZh": "研究问题：如何提高RIS辅助无人机网络中的物理层安全性，特别是在存在信道状态信息不完美的情况下。 方法：提出了一种鲁棒的波束成形优化框架，通过联合优化无人机和RIS的波束成形向量，以最大化合法通信链路的最大秘密速率。 主要结论：该框架通过考虑信道不确定性，有效地提高了无人机网络在存在恶意窃听时的物理层安全性。"
+    },
+    {
+      "title": "Covert Grant-Free Access Scheduling for UAV Swarms in LEO Networks via Minimum-Cost Flow",
+      "authors": [
+        "Xiaoyang Zhao",
+        "Rui Zhang",
+        "Shixun Luo"
+      ],
+      "abstract": "Low Earth orbit (LEO) satellite networks provide a promising solution for beyond-line-of-sight communication of unmanned aerial vehicle (UAV) swarms in remote and infrastructure-limited environments. However, massive grant-free access from mission-oriented UAVs may cause severe synchronization-preamble aggregation, resulting in significant energy peaks that increase the detection risk at adversarial satellites. This paper investigates covert access scheduling for UAV swarms in LEO satellite networks. A covert-aware access scheduling problem is formulated by jointly considering detection risk, satellite access capacity, and mission latency. To construct feasible schedules for the formulated mixed-integer optimization problem, a covert minimum-cost flow (Covert-MCF) framework is proposed. The key idea is to dynamically update the incremental energy received on the surveillance side in a time-expanded minimum-cost flow framework for efficient transmission timing optimization. Simulation results demonstrate that Covert-MCF jointly optimizes covertness, access reliability, and mission latency, achieving higher successful access rates and lower latency while satisfying the prescribed detection constraint. These results indicate its suitability for large-scale UAV swarm communications over LEO satellite networks.",
+      "doi": "10.23919/icfeeiecps00104.2026.00065",
+      "venue": "2026 3rd International Conference on the Frontiers of Electronic, Electrical and Information Engineering (ICFEEIE)",
+      "publisher": "Additional Conference Content",
+      "type": "conference",
+      "published": "2026-08-01",
+      "url": "https://doi.org/10.23919/icfeeiecps00104.2026.00065",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11860145",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "隐蔽通信",
+        "空天地网络",
+        "无人机集群"
+      ],
+      "score": 23,
+      "firstSeen": "2026-12-22",
+      "summaryZh": "研究问题：如何为低地球轨道（LEO）卫星网络中的无人机群实现隐蔽的免授权接入调度。 方法：提出了一种隐蔽最小成本流（Covert-MCF）框架，通过动态更新监视侧的增量能量接收，在时间扩展的最小成本流框架中进行高效的传输时间优化。 主要结论：Covert-MCF框架能够联合优化隐蔽性、接入可靠性和任务延迟，实现更高的成功接入率和更低的延迟，同时满足规定的检测约束。",
+      "id": "doi:10.23919/icfeeiecps00104.2026.00065"
     },
     {
       "title": "Joint Trajectory and Power Optimization for Dual-UAV Covert Communication",

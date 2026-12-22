@@ -5,8 +5,62 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:55:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:45:27 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
+    <item>
+      <title>Movable-Antenna Array Enhanced UAV Covert Communications: Joint UAV Trajectory, Antenna Position, and Beamforming Design</title>
+      <link>https://doi.org/10.1109/tcomm.2026.3766425</link>
+      <guid isPermaLink="false">doi:10.1109/tcomm.2026.3766425</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Uncrewed aerial vehicle (UAV) communications are vulnerable to security threats from hostile entities, which challenges their transmission covertness. The recent advancement of movable antenna (MA) technology presents a promising opportunity for UAV covert communications by fully exploiting the spatial degrees of freedom (DoFs) in large-scale location adjustment of UAVs and small-scale position movement of MAs. In this paper, we propose to employ an MA array at the UAV to enhance its covert communications to ground users, aiming to hide its transmission from an adversarial warden. First, based on statistical channel state information (CSI) of UAV-to-ground links, we derive an upper bound on the maximum correct detection probability at the warden and a lower bound on the ergodic achievable rate of each user. Then, for maximizing the minimum data satisfaction rate over the ground users, we formulate an optimization problem to jointly design the UAV’s three-dimensional (3D) trajectory, MAs’ positions, and transmit beamforming, subject to the constraint on maximum correct detection probability at the warden. To tackle this highly non-convex optimization problem, we develop an alternating optimization algorithm based on the block coordinate descent (BCD) framework. Specifically, the subproblem of transmit beamforming and the subproblem of UAV 3D trajectory design are solved by introducing slack variables and employing the successive convex approximation (SCA) technique. The subproblem of antenna position optimization is addressed by an approximate SCA based scheme with relaxation and backtracking line search. Moreover, to guarantee the robustness of the proposed solution, we extend the proposed solution to the case with imperfect knowledge of the warden’s location. Finally, extensive simulation results demonstrate that the proposed MA-based method can effectively and robustly enhance covert performance of UAV communication systems, and significantly outperform conventional systems with fixed-position antenna (FPA) arrays.</description>
+      <category>隐蔽通信</category>
+      <category>轨迹优化</category>
+      <category>波束成形</category>
+    </item>
+    <item>
+      <title>Enhancing Secrecy in Short-Packet URLLC: A UAV-ARIS and RSMA-Based Hierarchical Learning Approach</title>
+      <link>https://doi.org/10.1109/tcomm.2026.3766079</link>
+      <guid isPermaLink="false">doi:10.1109/tcomm.2026.3766079</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>To address the challenges posed by multi-user interference and eavesdropping vulnerabilities in ultra-reliable low-latency communication (URLLC), we propose a secure communication scheme based on rate-split multiple access (RSMA) for short packet transmission. In addition, an unmanned aerial vehicle (UAV) equipped with an active reconfigurable intelligent surface (ARIS) facilitates secure transmission. The ARIS enables the establishment of line-of-sight links on demand, bypassing obstacles and amplifying the signal, while also adjusting its phase to enhance the signal disparity between legitimate receivers and eavesdroppers. RSMA provides robust interference management capabilities. Under the strict reliability constraint of finite data block length, we formulate an optimization problem to jointly optimize transmit beamforming, data block length allocation, ARIS phase offset, and UAV positioning, with the goal of maximizing the achievable secure rate. Given the strong coupling among the variables and the complex nonlinear correction terms due to finite block lengths, we decompose the original problem into four subproblems. An innovative hierarchical learning-driven alternating optimization (HLAO) algorithm is then proposed. The outer layer employs the distributional soft actor-critic with three refinements (DSAC-T) algorithm to optimize the UAV’s position as an agent. For each UAV location provided by the outer layer, the inner layer employs a BCD-based alternating optimization framework, where the beamforming matrix and ARIS phase shift are optimized via successive convex approximation (SCA), the block length allocation is updated through a tractable numerical optimization procedure, with KKT conditions used to characterize its stationary structure. We then analyze the algorithm’s computational complexity. Simulation results show that, compared to NOMA and SDMA schemes, the proposed scheme improves secrecy performance by 22.83% and 26.57%, respectively. Furthermore, compared to passive RIS, the active RIS scheme enhances secrecy performance by 43.63%, demonstrating the effectiveness and robustness of the proposed framework.</description>
+      <category>RIS/IRS</category>
+      <category>NOMA</category>
+      <category>安全速率</category>
+      <category>波束成形</category>
+      <category>深度强化学习</category>
+    </item>
+    <item>
+      <title>Maximizing Covert Energy Efficiency for UAV-Aided MEC System: A Multi-Agent Reinforcement Learning Approach</title>
+      <link>https://doi.org/10.1109/jiot.2026.3766585</link>
+      <guid isPermaLink="false">doi:10.1109/jiot.2026.3766585</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The integration of unmanned aerial vehicles (UAVs) with mobile edge computing (MEC) enables flexible computation offloading services for ground users. However, due to the broadcast nature of wireless communications, offloading transmissions are vulnerable to detection by a passive warden. This paper investigates covert transmission in a UAV-MEC system comprising multiple ground users, a UAV-mountedMEC server, and a passive warden. The UAV is required to process the computational tasks offloaded by users while flying from a prescribed starting point to its destination. Considering the limited onboard energy of the UAV and the covertness requirements, we formulate a UAV-side computation energy efficiency (EE) maximization problem by jointly optimizing user scheduling, the UAV trajectory, task offloading ratios, and UAV computing resources, subject to covertness and latency constraints. To address the computational complexity and nonconvexity of the formulated optimization problem, we propose a multi- agent proximal policy optimization (MAPPO)-based covert EE maximization algorithm, termed MAPPO-CE. Specifically, the proposed framework learns discrete user-selection decisions together with continuous trajectory and resource-allocation actions under the centralized training and decentralized execution (CTDE) paradigm. Furthermore, a feasibility-aware action mapping mechanism and a Dinkelbach-based reward function are designed to improve constraint satisfaction, training stability, and policy convergence. Simulation results demonstrate that the proposed algorithm effectively improves UAV-side computation EE in the UAV-MEC system and outperforms the considered baseline schemes in terms of convergence performance and scalability.</description>
+      <category>隐蔽通信</category>
+      <category>轨迹优化</category>
+      <category>深度强化学习</category>
+      <category>边缘计算</category>
+      <category>资源分配</category>
+    </item>
+    <item>
+      <title>Secure Collaborative Beamforming for UAV Swarms: An Online Quantum-Assisted Phase-Locking Framework</title>
+      <link>https://doi.org/10.1109/ojcoms.2026.3765669</link>
+      <guid isPermaLink="false">doi:10.1109/ojcoms.2026.3765669</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>This paper proposes a framework for unmanned aerial vehicle (UAV) swarm beamforming. The framework combines online adaptive quantum phase locking with a secure Rician fading channel model. First, an online learning-with-errors (LWE) recursion limits the Grover search to a small neighbourhood of 125 candidates, which a Kalman filter predicts. Second, adaptive basis refinement, classically emulated quantum Hamiltonian descent, online noise estimation and an adaptive coherence window complete the estimation pipeline. Third, a key-distillation layer inspired by the Bennett–Brassard 1984 (BB84) protocol and lattice-based signatures protect the phase-correction broadcasts under a clearly stated threat model. The security arguments are heuristic and are not complete proofs. Because the quantum part works on only a small neighbourhood, this paper compares it with a matched classical decoder. Explicit Qiskit circuits show that its success drops sharply under realistic gate noise. The latency per cycle is 1.61 ms. Monte Carlo tests against seven baselines show lower position error. The error grows by only 28% at 200 Hz Doppler, against 98% for the quantum phase-locked loop baseline. The secrecy outage probability is about 0.2. It is set by the sidelobes of the sparse array toward the eavesdroppers, not by the signal-to-noise ratio. A closed-form expression shows that it falls exponentially with the swarm size, and null steering toward localised eavesdroppers reaches a 0.05 target with eight UAVs. Finally, quantum minimum finding over discrete phase settings finds the most secure beam among two million configurations with about 560 times fewer queries than exhaustive search. At the same query budget, it cuts the secrecy outage from 27% to 8%, while classical greedy search gives no improvement. An independent model-level Monte Carlo code confirms the gain of the adaptive coherence window at high Doppler and the phase-locking gain for larger swarms.</description>
+      <category>保密中断</category>
+      <category>波束成形</category>
+      <category>无人机集群</category>
+    </item>
+    <item>
+      <title>From Denoising to Decision Making: A Survey on Diffusion Model-Enabled Deep Reinforcement Learning for Wireless Networks</title>
+      <link>https://doi.org/10.1109/jiot.2026.3766417</link>
+      <guid isPermaLink="false">doi:10.1109/jiot.2026.3766417</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Deep reinforcement learning (DRL) has long been a promising solution for sequential resource management in wireless networks. However, conventional DRL methods are fundamentally limited by their reliance on unimodal policy distributions, inefficient exploration in high-dimensional action spaces, and poor adaptability to dynamic and heterogeneous environments. Meanwhile, diffusion models (DMs), as one of the most powerful families of generative AI, have demonstrated remarkable capabilities in modeling complex, multi-modal data distributions across diverse domains. The integration of DMs and DRL has opened a new and rapidly growing research direction, in which DM-enabled policies substantially enhance decision quality by capturing the complex, discontinuous, and multimodal action structures inherent in wireless resource management. In this paper, we present a comprehensive survey of DM-enabled DRL algorithms and their applications for various issues in wireless networks. Particularly, we first provide the theoretical background of DM and present different DM-enabled DRL algorithms. We then systematically review applications of DM-enabled DRL for computation offloading in mobile edge computing, UAV-assisted, vehicular, and AIGC-driven systems, as well as wireless resource allocation, physical-layer security, and robotics and UAV planning. We conclude the paper by highlighting future research directions.</description>
+      <category>深度强化学习</category>
+      <category>边缘计算</category>
+      <category>资源分配</category>
+    </item>
     <item>
       <title>Physical Layer Security for UAV Communications Aided by Dual Active RIS and Artificial Noise</title>
       <link>https://doi.org/10.1109/ojcoms.2026.3764495</link>
@@ -1001,58 +1055,6 @@
       <description>Abstract Securing unmanned aerial vehicle (UAV) communications against eavesdropping is critical due to the vulnerability of dominant air-to-ground line-of-sight links. This work examines physical-layer security under a practical yet often neglected condition: statistical correlation between the fading channels of the legitimate receiver and the eavesdropper. We propose an analytical framework employing the Farlie–Gumbel–Morgenstern (FGM) copula to model this correlation within a Rician fading environment, which accurately captures UAV channel characteristics. Mathematical expressions for the joint distribution, the average secrecy capacity (ASC), the secrecy outage probability (SOP) are derived. The numerical analysis demonstrates that negative dependence parameter substantially improves both ASC and SOP compared to independent and positive dependence parameter in correlated fading, providing approximately 23% gain in ASC and 46% reduction in SOP at low transmit power. These performance advantages diminish at high SNR, where dependence parameter effects become less dominant.</description>
       <category>安全速率</category>
       <category>保密中断</category>
-    </item>
-    <item>
-      <title>Deep Reinforcement Learning for Semantic Secure Energy Efficiency Optimization in IRS-Assisted UAV Communications</title>
-      <link>https://doi.org/10.3390/s26185779</link>
-      <guid isPermaLink="false">doi:10.3390/s26185779</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description>The integration of semantic communication with unmanned aerial vehicles (UAVs) and intelligent reflecting surfaces (IRSs) offers a promising approach for next-generation wireless systems. However, jointly optimizing semantic reliability, physical-layer security, and energy efficiency remains challenging. This paper investigates an IRS-assisted UAV semantic secure communication system in the presence of a potential eavesdropper, with the objective of maximizing semantic secure energy efficiency (SSEE). We first introduce a semantic similarity-based secure energy efficiency metric to capture the trade-off among transmission reliability, physical-layer security, and UAV energy consumption. The semantic symbol number, UAV trajectory, transmit power, and IRS phase shifts are jointly considered under mobility, secrecy, and energy constraints. To efficiently solve the resulting mixed discrete-continuous optimization problem, we develop a hierarchical optimization framework: the outer layer exhaustively searches over a finite set of candidate semantic symbol numbers, while the inner layer solves the continuous resource allocation problem using a heuristic-guided soft actor-critic (HG-SAC) algorithm. Simulation results show that the proposed framework achieves noticeable SSEE gains over several benchmark schemes.</description>
-      <category>RIS/IRS</category>
-      <category>轨迹优化</category>
-      <category>深度强化学习</category>
-      <category>语义通信</category>
-      <category>资源分配</category>
-    </item>
-    <item>
-      <title>Multi-Beam Cooperative Time-Varying Directional Modulation for Secure Satellite Downlink Transmission to UAV Swarms</title>
-      <link>https://doi.org/10.3390/drones10090690</link>
-      <guid isPermaLink="false">doi:10.3390/drones10090690</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Satellite downlinks reliably connect remote unmanned aerial vehicle (UAV) swarms, but broad coverage exposes information-bearing signals to unauthorized receivers. This paper proposes a multi-beam cooperative time-varying directional modulation (TVDM) framework for secure satellite downlinks. Two asymmetrically partitioned subarrays form cooperative beams whose pointing states and beam-dependent symbol mappings are randomly updated at the symbol rate, thereby introducing controlled randomness for physical-layer security. In each interval, the source symbol is mapped to two transmit symbols whose superposition remains in the correct phase-shift-keying decision region at legitimate UAVs, while the equivalent constellation varies at unauthorized locations. A relaxed transparent-transmission constraint based on constructive decision-region margins enables conventional detection without instantaneous TVDM-state estimation. Mutual information (MI) defines the pointwise multi-UAV secrecy capacity (SC), main-lobe insecure area, and sidelobe leakage. A mixed discrete–continuous problem jointly optimizes the trajectory radius, relative pointing phase, mapping parameters, and subarray partition to reduce insecure coverage and sidelobe leakage. A block alternating algorithm combines Monte Carlo MI evaluation, projected Armijo updates, and finite partition search to coordinate continuous and discrete variables. Simulations using representative low-Earth-orbit satellite parameters show that the proposed design reduces the central insecure-interval length by 82.7% relative to conventional beamforming.</description>
-      <category>安全速率</category>
-      <category>轨迹优化</category>
-      <category>波束成形</category>
-      <category>空天地网络</category>
-      <category>无人机集群</category>
-    </item>
-    <item>
-      <title>Secrecy outage and capacity analysis for UAV-assisted IRS-aided G2G system</title>
-      <link>https://doi.org/10.1038/s41598-026-69991-5</link>
-      <guid isPermaLink="false">doi:10.1038/s41598-026-69991-5</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Abstract The integration of intelligent reflecting surfaces (IRS) with unmanned aerial vehicle (UAV) is rapidly emerging as a groundbreaking approach to enhancing the performance of 5G and beyond (5G+) wireless networks. This paper considers UAV-assisted-IRS-aided ground-to-ground (G2G) communication (UA-IRS-G2G) for improving the reliability of ground users (GUs) in infrastructure-less scenarios. To develop the mathematical framework for UA-IRS-G2G system, a height-dependent Nakagami- m fading channel is assumed for the IRS-to-GU links, while a Rayleigh fading channel is adopted for the G2G links, accounting for the multipath effect between the GUs. For the same, the cumulative distribution function (CDF) of the end-to-end signal-to-noise ratio (SNR) for signals transmitted via UA-IRS is derived. Furthermore, the closed-form expressions of secrecy outage probability (SOP) and secrecy capacity are also derived for the considered scenario. Additionally, diversity order is employed to enhance the reliability of the received signal at the receiver node in the proposed scenario. At the end numerical simulations are conducted to validate the accuracy of these theoretical derivations. The performance of the proposed work is compared with the existing state-of-the-art method reported in 11 . The results demonstrate that the proposed approach achieves better performance than the existing method in 11 .</description>
-      <category>RIS/IRS</category>
-      <category>安全速率</category>
-      <category>保密中断</category>
-    </item>
-    <item>
-      <title>Physical layer security of ground-to-UAV FSO system considering F-distribution turbulence channel and the presence of eavesdroppers</title>
-      <link>https://doi.org/10.1007/s11801-026-5056-6</link>
-      <guid isPermaLink="false">doi:10.1007/s11801-026-5056-6</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description>This paper considers the physical layer security (PLS) performance analysis of an unmanned aerial vehicle (UAV)-assisted free-space optical (FSO) communication system over Fisher-Snedecor (F) distributed turbulence fading channel. We consider the combined effects of atmospheric turbulence, pointing error (PE), atmospheric attenuation, and angle-of-arrival (AOA) fluctuations on the channel. The communication between two legitimate peers in the presence of an external eavesdropper is studied from the perspective of communication theory security. Specifically, under two different eavesdropping scenarios where an eavesdropper is located close to the legitimate transmitter or receiver, we derive the exact closed-form expressions of the secrecy outage probability (SOP) and strictly positive secrecy capacity (SPSC), respectively. These analytical results are validated through Monte Carlo simulations. Furthermore, we also analyze the impact of various link parameters for both the main channel and the eavesdropping channel on the system performance.</description>
-      <category>安全速率</category>
-      <category>保密中断</category>
-    </item>
-    <item>
-      <title>UAV-Enabled Covert Communication Against Cooperative Detection Under Nakagami-m Channel</title>
-      <link>https://doi.org/10.1109/pimrc69400.2026.11711983</link>
-      <guid isPermaLink="false">doi:10.1109/pimrc69400.2026.11711983</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description>This work investigates the efficient optimization of UAV trajectory, user assignment and power splitting for unmanned aerial vehicle (UAV)-enabled covert communication facing cooperative wardens over Nakagami- m channel. We begin by analyzing the cooperative detection behavior among multiple wardens and derive a closed-form expression for the covertness metric under the considered channel model, thereby facilitating a transformation of the original problem. The optimal successive-hover-and-fly (SHF) structure is then employed to convert the original infinite-dimensional problem into a finite-dimensional formulation. To solve the reformulated problem, we develop an efficient algorithm based on a novel convex approximation technique. Finally, numerical simulations confirm the performance advantages of proposed design.</description>
-      <category>隐蔽通信</category>
-      <category>轨迹优化</category>
     </item>
   </channel>
 </rss>
