@@ -1,7 +1,69 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T11:45:27+08:00",
+  "updatedAt": "2026-12-23T11:12:44+08:00",
   "papers": [
+    {
+      "title": "Secrecy Rate Maximization for VLC-aided UAV-NOMA Network with Dynamic User Pairing",
+      "authors": [
+        "Ruiqi Li",
+        "Kang Song",
+        "Pu Miao",
+        "Peng Chen",
+        "Bingcheng Zhu"
+      ],
+      "abstract": "Secure multi-user transmission in visible light communication (VLC)-aided unmanned aerial vehicle (UAV) network requires coordinating user pairing, flight, and resource allocation in the presence of a mobile eavesdropper. This letter considers an artificial-noise assisted single VLC-UAV downlink with two-user non-orthogonal multiple access within each pair and orthogonal time allocation across different pairs. We formulate a joint optimization problem that maximizes the expected mission-average sum secrecy rates over dynamic user pairing, UAV motion, group time and transmitting powers allocation. The proposed demand-aware matching selects user pairs based on current channels and the remaining service demands, while the soft actor-critic module is designed to control UAV acceleration, pair durations, and transmitting powers. In addition, the user-specific Lagrangian multipliers are also employed for adapting to the observed service deficits. Simulation results demonstrate that the proposed scheme can achieve fast convergence, and it also outperforms the conventional schemes with a pronounced secrecy performance improvement of 66.47% even under imperfect successive interference cancellation.",
+      "doi": "10.1109/lpt.2026.3766818",
+      "venue": "IEEE Photonics Technology Letters",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-22",
+      "url": "https://doi.org/10.1109/lpt.2026.3766818",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11860512",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "NOMA",
+        "干扰/人工噪声",
+        "安全速率",
+        "无人机集群",
+        "深度强化学习",
+        "资源分配"
+      ],
+      "score": 28,
+      "firstSeen": "2026-12-23",
+      "summaryZh": "研究问题：如何最大化VLC辅助无人机NOMA网络中的动态用户配对下的保密率。 方法：提出了一种基于人工噪声辅助的单VLC-UAV下行链路，采用每对用户内的非正交多址接入和不同对之间的正交时间分配，并设计了一个联合优化问题。 主要结论：所提方案能够实现快速收敛，在非完美连续干扰消除下，保密性能比传统方案提高了66.47%。",
+      "id": "doi:10.1109/lpt.2026.3766818"
+    },
+    {
+      "title": "DRL-Based Secrecy Rate Optimization of Drone-Aided Multi-User MISO Systems",
+      "authors": [
+        "Kezhong Wang",
+        "Xin Zhang",
+        "Jingjing Wang",
+        "Lin Bai"
+      ],
+      "abstract": "In low-altitude economy networks (LAENets), drone-aided multi-user communication systems are vulnerable to collusive eavesdropping by internal users. However, existing instantaneous channel state information (CSI) based transmission designs face challenges in adapting drone positions to fast-changing channel conditions. To tackle this issue, this paper investigates the two-timescale secure transmission design based on linear regularized zero-forcing (RZF) precoding, where the statistical CSI is utilized to optimize the drone trajectory and regularization factor, and the instantaneous CSI is utilized for RZF precoding. Specifically, random matrix theory (RMT) is employed to derive closed-form expressions, i.e., deterministic equivalents, for the ergodic secrecy sum rate (ESSR) under RZF and zero-forcing (ZF) precoding. Furthermore, to tackle the non-convex two-timescale trajectory optimization problem, a deterministic-equivalent-based twin delayed deep deterministic policy gradient (DE-TD3) method is proposed. The closed-form ESSR expression, which avoids the computational burden of Monte Carlo simulations for ESSR evaluation, is incorporated into the reward function to facilitate trajectory learning. Simulation results demonstrate that the derived closed-form expressions closely match Monte Carlo simulations, and RZF precoding achieves superior ESSR performance compared with maximum ratio transmission and ZF precoding. Moreover, compared with baseline algorithms such as standard TD3 and proximal policy optimization, the proposed algorithm achieves higher ESSR, thereby demonstrating its effectiveness.",
+      "doi": "10.1109/tnse.2026.3766866",
+      "venue": "IEEE Transactions on Network Science and Engineering",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-22",
+      "url": "https://doi.org/10.1109/tnse.2026.3766866",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11862062",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "安全速率",
+        "轨迹优化",
+        "深度强化学习"
+      ],
+      "score": 26.5,
+      "firstSeen": "2026-12-23",
+      "summaryZh": "研究问题：在低空经济网络中，无人机辅助的多用户MISO系统如何优化保密速率以抵抗内部用户的合谋窃听。 方法：基于线性正则化零迫近（RZF）预编码的两尺度安全传输设计，利用统计信道状态信息（CSI）优化无人机轨迹和正则化因子，并利用瞬时CSI进行RZF预编码。 主要结论：提出的DE-TD3方法能够有效解决非凸两尺度轨迹优化问题，RZF预编码在保密速率性能上优于最大比传输和零迫近预编码。",
+      "id": "doi:10.1109/tnse.2026.3766866"
+    },
     {
       "title": "Movable-Antenna Array Enhanced UAV Covert Communications: Joint UAV Trajectory, Antenna Position, and Beamforming Design",
       "authors": [
@@ -358,7 +420,7 @@
         "边缘计算",
         "资源分配"
       ],
-      "score": 11,
+      "score": 9,
       "firstSeen": "2026-12-16",
       "summaryZh": "研究问题：如何提高电力传输物联网中AGI-MEC架构的安全性和效率。 方法：提出一种安全的AGI-MEC架构，结合自适应传输波束成形和人工噪声注入来抑制窃听，并采用MACS-PPO算法进行多智能体约束软近端策略优化。 主要结论：通过优化任务卸载决策、无人机轨迹设计和时空计算资源分配，实现了系统能耗和任务处理吞吐量的平衡，提高了系统的安全性和效率。",
       "id": "doi:10.1109/tvt.2026.3764151",
@@ -2566,6 +2628,38 @@
       "firstSeen": "2026-10-04",
       "id": "doi:10.48550/arxiv.2610.04885",
       "summaryZh": "研究问题：针对无人机辅助的可重构智能表面（RIS）辅助的集成感知与通信（ISAC）系统，如何通过模型预测控制（MPC）进行波束成形和轨迹优化，以实现通信安全和感知可靠性。 方法：构建了基于MPC的在线联合优化框架，通过交替优化将问题分解为三个子问题，并利用连续凸近似和差异凸规划进行高效求解。 主要结论：所提出的MPC算法在保密率方面显著优于静态基线，展现出优异的在线校正能力和对环境扰动的鲁棒性。"
+    },
+    {
+      "title": "Research on Intelligent Reflecting Surface Aided Millimeter-Wave Directional Modulation Secure Communication for UAV Networks",
+      "authors": [
+        "Jing Li",
+        "Bo Zhang",
+        "Lingji Zuo",
+        "Baoju Zhang",
+        "Zhengyu Wan"
+      ],
+      "abstract": "To address physical layer security risks of unmanned aerial vehicle (UAV) millimeter-wave communications, this paper proposes an intelligent reflecting surface (IRS)-assisted directional modulation (DM) secure transmission scheme. We construct a system model consisting of a UAV base station, an IRS, two legitimate ground users, and a passive eavesdropper. Transmit beamforming weights and IRS discrete phase shifts are jointly optimized to maximize the sum secrecy rate. An artificial bee colony (ABC) algorithm is exploited to solve the non-convex optimization subject to DM phase alignment, transmit constant modulus, discrete IRS phase quantization, and eavesdropping suppression constraints. Simulations verify coherent phase focusing toward legitimate users and random phase distortion in eavesdropping directions. Authorized users obtain reliable communication, while eavesdropping demodulation performance is severely degraded, which enhances physical layer security performance for millimeter-wave air-ground transmission.",
+      "doi": "10.1109/ccci70434.2026.11835283",
+      "venue": "2026 International Conference on Communications, Computing, Cybersecurity, and Informatics (CCCI)",
+      "publisher": "IEEE",
+      "type": "conference",
+      "published": "2026-10-01",
+      "url": "https://doi.org/10.1109/ccci70434.2026.11835283",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11835283",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "RIS/IRS",
+        "安全速率",
+        "波束成形",
+        "毫米波/THz",
+        "无人机集群"
+      ],
+      "score": 25,
+      "firstSeen": "2026-12-23",
+      "summaryZh": "研究问题：如何提高无人机毫米波通信的物理层安全性。 方法：提出一种基于智能反射面辅助的方向调制安全传输方案，并使用人工蜂群算法进行优化。 主要结论：通过优化传输波束成形权重和智能反射面的离散相位移，实现了合法用户的高可靠通信和窃听者通信性能的严重下降，从而增强了毫米波空地传输的物理层安全性。",
+      "id": "doi:10.1109/ccci70434.2026.11835283"
     },
     {
       "title": "Securing UAV-Assisted Vehicular AF Relay Networks: A Covert Communication-Based Endogenous Warden Perspective",

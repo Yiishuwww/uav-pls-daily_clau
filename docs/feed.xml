@@ -5,8 +5,31 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:45:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:12:44 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
+    <item>
+      <title>Secrecy Rate Maximization for VLC-aided UAV-NOMA Network with Dynamic User Pairing</title>
+      <link>https://doi.org/10.1109/lpt.2026.3766818</link>
+      <guid isPermaLink="false">doi:10.1109/lpt.2026.3766818</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Secure multi-user transmission in visible light communication (VLC)-aided unmanned aerial vehicle (UAV) network requires coordinating user pairing, flight, and resource allocation in the presence of a mobile eavesdropper. This letter considers an artificial-noise assisted single VLC-UAV downlink with two-user non-orthogonal multiple access within each pair and orthogonal time allocation across different pairs. We formulate a joint optimization problem that maximizes the expected mission-average sum secrecy rates over dynamic user pairing, UAV motion, group time and transmitting powers allocation. The proposed demand-aware matching selects user pairs based on current channels and the remaining service demands, while the soft actor-critic module is designed to control UAV acceleration, pair durations, and transmitting powers. In addition, the user-specific Lagrangian multipliers are also employed for adapting to the observed service deficits. Simulation results demonstrate that the proposed scheme can achieve fast convergence, and it also outperforms the conventional schemes with a pronounced secrecy performance improvement of 66.47% even under imperfect successive interference cancellation.</description>
+      <category>NOMA</category>
+      <category>干扰/人工噪声</category>
+      <category>安全速率</category>
+      <category>无人机集群</category>
+      <category>深度强化学习</category>
+      <category>资源分配</category>
+    </item>
+    <item>
+      <title>DRL-Based Secrecy Rate Optimization of Drone-Aided Multi-User MISO Systems</title>
+      <link>https://doi.org/10.1109/tnse.2026.3766866</link>
+      <guid isPermaLink="false">doi:10.1109/tnse.2026.3766866</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>In low-altitude economy networks (LAENets), drone-aided multi-user communication systems are vulnerable to collusive eavesdropping by internal users. However, existing instantaneous channel state information (CSI) based transmission designs face challenges in adapting drone positions to fast-changing channel conditions. To tackle this issue, this paper investigates the two-timescale secure transmission design based on linear regularized zero-forcing (RZF) precoding, where the statistical CSI is utilized to optimize the drone trajectory and regularization factor, and the instantaneous CSI is utilized for RZF precoding. Specifically, random matrix theory (RMT) is employed to derive closed-form expressions, i.e., deterministic equivalents, for the ergodic secrecy sum rate (ESSR) under RZF and zero-forcing (ZF) precoding. Furthermore, to tackle the non-convex two-timescale trajectory optimization problem, a deterministic-equivalent-based twin delayed deep deterministic policy gradient (DE-TD3) method is proposed. The closed-form ESSR expression, which avoids the computational burden of Monte Carlo simulations for ESSR evaluation, is incorporated into the reward function to facilitate trajectory learning. Simulation results demonstrate that the derived closed-form expressions closely match Monte Carlo simulations, and RZF precoding achieves superior ESSR performance compared with maximum ratio transmission and ZF precoding. Moreover, compared with baseline algorithms such as standard TD3 and proximal policy optimization, the proposed algorithm achieves higher ESSR, thereby demonstrating its effectiveness.</description>
+      <category>安全速率</category>
+      <category>轨迹优化</category>
+      <category>深度强化学习</category>
+    </item>
     <item>
       <title>Movable-Antenna Array Enhanced UAV Covert Communications: Joint UAV Trajectory, Antenna Position, and Beamforming Design</title>
       <link>https://doi.org/10.1109/tcomm.2026.3766425</link>
@@ -851,6 +874,18 @@
       <category>波束成形</category>
     </item>
     <item>
+      <title>Research on Intelligent Reflecting Surface Aided Millimeter-Wave Directional Modulation Secure Communication for UAV Networks</title>
+      <link>https://doi.org/10.1109/ccci70434.2026.11835283</link>
+      <guid isPermaLink="false">doi:10.1109/ccci70434.2026.11835283</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <description>To address physical layer security risks of unmanned aerial vehicle (UAV) millimeter-wave communications, this paper proposes an intelligent reflecting surface (IRS)-assisted directional modulation (DM) secure transmission scheme. We construct a system model consisting of a UAV base station, an IRS, two legitimate ground users, and a passive eavesdropper. Transmit beamforming weights and IRS discrete phase shifts are jointly optimized to maximize the sum secrecy rate. An artificial bee colony (ABC) algorithm is exploited to solve the non-convex optimization subject to DM phase alignment, transmit constant modulus, discrete IRS phase quantization, and eavesdropping suppression constraints. Simulations verify coherent phase focusing toward legitimate users and random phase distortion in eavesdropping directions. Authorized users obtain reliable communication, while eavesdropping demodulation performance is severely degraded, which enhances physical layer security performance for millimeter-wave air-ground transmission.</description>
+      <category>RIS/IRS</category>
+      <category>安全速率</category>
+      <category>波束成形</category>
+      <category>毫米波/THz</category>
+      <category>无人机集群</category>
+    </item>
+    <item>
       <title>Securing UAV-Assisted Vehicular AF Relay Networks: A Covert Communication-Based Endogenous Warden Perspective</title>
       <link>https://doi.org/10.1109/hpcc71871.2026.00068</link>
       <guid isPermaLink="false">doi:10.1109/hpcc71871.2026.00068</guid>
@@ -1023,38 +1058,6 @@
       <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
       <description>Physical Communication · 2026-09-02 · NOMA</description>
       <category>NOMA</category>
-    </item>
-    <item>
-      <title>Enhancing UAV Trajectory and Communications Through Vision-Inertial Tracking</title>
-      <link>https://doi.org/10.48550/arxiv.2609.03099</link>
-      <guid isPermaLink="false">doi:10.48550/arxiv.2609.03099</guid>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
-      <description>In this paper, we propose an energy-efficient and reliable communication system for non-terrestrial networks deployed in dynamic GPS-denied wireless environments, enabled by a Vision--Inertial Tracking-Assisted UAV Communication (VIT-UAVCom) system. To the best of our knowledge, this is the first work to exploit onboard UAV cameras and IMU sensors for UAV-assisted communications. We consider a complete VIT-UAVCom system that incorporates the key design parameters while explicitly accounting for system noise and residual tracking inaccuracies. Building on this framework, we formulate an optimization problem for jointly designing the UAV trajectory and communication performance to improve propulsion energy efficiency, reduce outage probability, and enhance physical-layer security. We then develop a dedicated solution framework to efficiently compute near-optimal trajectory and communication control actions in dynamic scenarios. Furthermore, to enable real-time implementation, we propose and evaluate three optimizers, namely linear search (LS), binary search (BS), and genetic search. Our numerical results demonstrate that our proposed VIT-UAVCom framework significantly outperforms the K-means benchmark in terms of energy consumption while maintaining robust secrecy performance and reliable user coverage. Specifically, our proposed framework improves the energy efficiency by 144% compared to the benchmark. Interestingly, our results also show that, compared with the LS, the BS reduces the computational time by approximately 50%.</description>
-      <category>轨迹优化</category>
-      <category>空天地网络</category>
-    </item>
-    <item>
-      <title>Machine Learning-Enabled Optimization for Next-Generation Wireless Networks: A Survey of Intelligent Resource Management in RIS-Assisted Systems</title>
-      <link>https://doi.org/10.3390/fi18100522</link>
-      <guid isPermaLink="false">doi:10.3390/fi18100522</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description>In recent years, reconfigurable intelligent surfaces (RISs) have been proposed as a promising disruptive technology for future wireless communication systems. RISs enable unprecedented dynamic and programmable control of the electromagnetic waves by integrating software-defined metasurfaces into wireless environments. When smartly configured with the phase shifts of incident signals, RIS systems have the potential to improve spectral efficiency, energy efficiency, coverage, security, and other wireless metrics without the need for additional transmit power or active radio frequency chains. However, optimizing RIS-assisted wireless networks is highly nontrivial, due to the high-dimensional search space, cascaded channel model, coupled design of active and passive beamforming, etc. Machine learning (ML), and in particular deep reinforcement learning (DRL), has shown great promise in addressing these challenges by providing intelligent, adaptive, and real-time resource allocation and control. In this survey, we present a comprehensive overview of the state-of-the-art Machine Learning (ML) empowered RISs, from the fundamentals to the various ML paradigms, including supervised learning, unsupervised learning and the DRL framework. We then discuss in details ML-based solutions for channel estimation, beamforming design, power allocation, and resource management in RIS-aided multiple access systems. We further survey recent advances in ML for mobile edge computing, federated learning, unmanned aerial vehicles (UAVs), and physical layer security with RISs. Finally, we discuss several open challenges and future directions to spur future research on ML-empowered RISs, including scalability, hardware impairments, and integration with future 6G wireless networks. Critically, we provide a substantive technical treatment of Explainable AI (XAI) for RIS scenarios, detailing how SHAP value attribution, Grad-CAM saliency mapping over RIS element indices, and Transformer attention maps can be applied to interpret black-box DRL policies and CNN-based models used for continuous phase-shift and beamforming optimisation, enabling operators to understand, trust, and debug ML-driven RIS control decisions.</description>
-      <category>RIS/IRS</category>
-      <category>波束成形</category>
-      <category>深度强化学习</category>
-      <category>机器学习</category>
-      <category>联邦学习</category>
-      <category>边缘计算</category>
-      <category>资源分配</category>
-    </item>
-    <item>
-      <title>FGM copula-based analysis of physical layer security in UAV wiretap channels with correlated Rician coefficients</title>
-      <link>https://doi.org/10.1038/s41598-026-68636-x</link>
-      <guid isPermaLink="false">doi:10.1038/s41598-026-68636-x</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Abstract Securing unmanned aerial vehicle (UAV) communications against eavesdropping is critical due to the vulnerability of dominant air-to-ground line-of-sight links. This work examines physical-layer security under a practical yet often neglected condition: statistical correlation between the fading channels of the legitimate receiver and the eavesdropper. We propose an analytical framework employing the Farlie–Gumbel–Morgenstern (FGM) copula to model this correlation within a Rician fading environment, which accurately captures UAV channel characteristics. Mathematical expressions for the joint distribution, the average secrecy capacity (ASC), the secrecy outage probability (SOP) are derived. The numerical analysis demonstrates that negative dependence parameter substantially improves both ASC and SOP compared to independent and positive dependence parameter in correlated fading, providing approximately 23% gain in ASC and 46% reduction in SOP at low transmit power. These performance advantages diminish at high SNR, where dependence parameter effects become less dominant.</description>
-      <category>安全速率</category>
-      <category>保密中断</category>
     </item>
   </channel>
 </rss>
