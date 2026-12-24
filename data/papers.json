@@ -1,7 +1,74 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T11:12:44+08:00",
+  "updatedAt": "2026-12-24T11:06:15+08:00",
   "papers": [
+    {
+      "title": "Robust Physical Layer Security for UAV Relays with Nonlinear Power Amplifiers via Variational Secrecy Autoencoders",
+      "authors": [
+        "Yanzhen Duan"
+      ],
+      "abstract": "Unmanned aerial vehicle relays provide line-of-sight links that favor eavesdroppers and legitimate users alike, while their payload-limited power amplifiers operate near saturation. Existing secure designs assume linear amplifiers, rely on predistortion that degrades under compression, or train autoencoders whose secrecy loss has no guaranteed relation to the true secrecy rate. This paper proposes a nonlinearity-aware variational secrecy autoencoder that jointly learns the encoder, decoder, artificial noise, and relay beamformer through the exact amplifier response. A hybrid Bussgang surrogate gradient keeps training informative under deep compression. Combining a contrastive lower bound on legitimate information with a log-ratio upper bound on leakage yields an objective proven to lower-bound the achievable secrecy rate under a stated condition. Artificial noise is generated on the Stiefel manifold with a learned power split, and a six-layer deep-unfolded beamformer with a Wasserstein robustness penalty handles eavesdropper channels known only from historical samples. Simulations show secrecy gains over the strongest baselines of 8 percent at nominal back-off, 24 percent under severe compression, and 21 percent under heavy channel uncertainty, with an inference latency of 1.47 milliseconds on an embedded accelerator. The certified objective also avoids the secrecy overestimation observed with conventional difference-of-estimates losses.",
+      "doi": "10.1109/access.2026.3767054",
+      "venue": "IEEE Access",
+      "publisher": "IEEE",
+      "type": "journal-article",
+      "published": "2026-12-23",
+      "url": "https://doi.org/10.1109/access.2026.3767054",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11864171",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "干扰/人工噪声",
+        "安全速率",
+        "无人机中继"
+      ],
+      "score": 34,
+      "firstSeen": "2026-12-24",
+      "summaryZh": "研究问题：如何为具有非线性功率放大器的无人机中继提供鲁棒的物理层安全？ 方法：提出了一种非线性感知变分保密自动编码器，通过精确放大器响应联合学习编码器、解码器、人工噪声和中继波束成形器。 主要结论：在名义退避、严重压缩和重信道不确定性下，与最强大的基线相比，实现了8%、24%和21%的保密增益，在嵌入式加速器上的推理延迟为1.47毫秒。",
+      "id": "doi:10.1109/access.2026.3767054"
+    },
+    {
+      "title": "From Metamaterials to Intelligent Wireless Environments: A 25-Year Review of IRS/RIS Evolution, Intelligence, and Deployment Readiness",
+      "authors": [
+        "Mahammad Ansar Shaik",
+        "Nimmagadda Chandra Paul",
+        "Ammar Summaq",
+        "Mohammed Khasim",
+        "Shaista Zabeen Shaik",
+        "Anirban Ghosh",
+        "Vetriveeran Rajamani",
+        "Poongundran Selvaprabhu",
+        "Karthikeyan Elumalai",
+        "Sunil Chinnadurai"
+      ],
+      "abstract": "Intelligent reflecting surfaces (IRSs), also known as reconfigurable intelligent surfaces (RISs), have evolved from electromagnetic structures into programmable components for beyond-fifth-generation (B5G) and sixth-generation (6G) wireless networks. This review traces their 25-year development, from metamaterials and reflectarrays to programmable metasurfaces, artificial intelligence (AI)-enabled surfaces, and terahertz (THz) IRS. It introduces an Evolution–Intelligence–Readiness (EIR) framework that connects technological development, algorithmic capabilities, and deployment evidence. The review examines hardware architectures, reflection models, cascaded channel modeling, and passive, active, simultaneously transmitting and reflecting (STAR), and hybrid surfaces. It classifies IRS-related AI and machine learning (ML) methods into six families, spanning classical learning, deep learning, reinforcement learning, federated learning, generative AI, and digital-twin approaches. Applications across fifth-generation (5G) and 6G networks, massive multiple-input multiple-output (MIMO), millimeter-wave and terahertz communications, integrated sensing and communication (ISAC), unmanned aerial vehicles (UAVs), the Internet of Things (IoT), vehicular networks, edge computing, physical-layer security, and wireless power transfer are also examined. A five-level evidence hierarchy is used to assess deployment maturity alongside standardization and benchmarking considerations. The review identifies persistent gaps in hardware validation, reproducibility, interoperability, and field deployment, and presents a prioritized research roadmap. Overall, the reviewed literature indicates that algorithmic maturity is advancing faster than demonstrated deployment readiness.",
+      "doi": "10.3390/electronics0004733785",
+      "venue": "Electronics",
+      "publisher": "Multidisciplinary Digital Publishing Institute",
+      "type": "journal-article",
+      "published": "2026-12-22",
+      "url": "https://doi.org/10.3390/electronics0004733785",
+      "pdfUrl": "",
+      "sources": [
+        "openalex"
+      ],
+      "tags": [
+        "RIS/IRS",
+        "通感一体化",
+        "毫米波/THz",
+        "深度强化学习",
+        "机器学习",
+        "联邦学习",
+        "边缘计算",
+        "携能/能量收集",
+        "MIMO"
+      ],
+      "score": 9,
+      "firstSeen": "2026-12-24",
+      "summaryZh": "研究问题：智能反射表面（IRS）及其在B5G和6G无线网络中的应用发展。 方法：回顾了IRS从电磁结构到可编程组件的25年发展历程，并引入了EIR框架。 主要结论：IRS技术已从基础研究发展到实际应用，并在5G和6G网络中展现出巨大潜力。",
+      "id": "doi:10.3390/electronics0004733785"
+    },
     {
       "title": "Secrecy Rate Maximization for VLC-aided UAV-NOMA Network with Dynamic User Pairing",
       "authors": [
@@ -91,7 +158,8 @@
       "score": 34,
       "firstSeen": "2026-12-22",
       "summaryZh": "研究问题：如何增强无人机隐蔽通信，使其免受敌方实体威胁。 方法：利用可移动天线阵列，联合设计无人机轨迹、天线位置和波束成形。 主要结论：提出了一种基于交替优化的算法，通过引入松弛变量和采用连续凸近似技术，解决了无人机轨迹和波束成形的设计问题。",
-      "id": "doi:10.1109/tcomm.2026.3766425"
+      "id": "doi:10.1109/tcomm.2026.3766425",
+      "citationCount": 0
     },
     {
       "title": "Enhancing Secrecy in Short-Packet URLLC: A UAV-ARIS and RSMA-Based Hierarchical Learning Approach",
@@ -126,7 +194,8 @@
       "score": 28,
       "firstSeen": "2026-12-22",
       "summaryZh": "研究问题：如何增强超可靠低延迟通信（URLLC）中短数据包传输的保密性。 方法：基于速率分割多址接入（RSMA）和无人机-ARIS（主动可重构智能表面）的分层学习方案。 主要结论：提出了一种基于DSAC-T算法的分层学习交替优化（HLAO）算法，以最大化可实现的保密速率。",
-      "id": "doi:10.1109/tcomm.2026.3766079"
+      "id": "doi:10.1109/tcomm.2026.3766079",
+      "citationCount": 0
     },
     {
       "title": "Maximizing Covert Energy Efficiency for UAV-Aided MEC System: A Multi-Agent Reinforcement Learning Approach",
@@ -158,7 +227,8 @@
       "score": 28,
       "firstSeen": "2026-12-22",
       "summaryZh": "研究问题：在UAV-MEC系统中，如何最大化隐蔽能量效率？ 方法：提出基于MAPPO的隐蔽能量效率最大化算法MAPPO-CE，通过联合优化用户调度、UAV轨迹、任务卸载比和UAV计算资源。 主要结论：MAPPO-CE算法能够有效提高隐蔽能量效率，并通过可行性感知动作映射机制和Dinkelbach奖励函数改进约束满足度和训练稳定性。",
-      "id": "doi:10.1109/jiot.2026.3766585"
+      "id": "doi:10.1109/jiot.2026.3766585",
+      "citationCount": 0
     },
     {
       "title": "Secure Collaborative Beamforming for UAV Swarms: An Online Quantum-Assisted Phase-Locking Framework",
@@ -186,7 +256,9 @@
       "score": 16,
       "firstSeen": "2026-12-22",
       "summaryZh": "研究问题：如何为无人机编队实现安全的协作波束成形。 方法：结合在线自适应量子相位锁定和安全的Rician衰落信道模型。 主要结论：提出的框架在降低位置误差和保密中断概率方面表现出色，同时具有较低的延迟。",
-      "id": "doi:10.1109/ojcoms.2026.3765669"
+      "id": "doi:10.1109/ojcoms.2026.3765669",
+      "citationCount": 0,
+      "oaPdfUrl": "https://doi.org/10.1109/ojcoms.2026.3765669"
     },
     {
       "title": "From Denoising to Decision Making: A Survey on Diffusion Model-Enabled Deep Reinforcement Learning for Wireless Networks",
@@ -223,7 +295,10 @@
       "score": 7.5,
       "firstSeen": "2026-12-22",
       "summaryZh": "研究问题：如何利用扩散模型增强深度强化学习在无线网络中的应用。 方法：对扩散模型和深度强化学习算法进行综述，并探讨其在无线网络中的应用。 主要结论：扩散模型可以显著提高深度强化学习在无线网络决策中的决策质量。",
-      "id": "doi:10.1109/jiot.2026.3766417"
+      "id": "doi:10.1109/jiot.2026.3766417",
+      "citationCount": 0,
+      "tldr": "This paper presents a comprehensive survey of DM-enabled DRL algorithms and their applications for various issues in wireless networks, and provides the theoretical background of DM and presents different DM-enabled DRL algorithms.",
+      "oaPdfUrl": "https://arxiv.org/pdf/2605.25531"
     },
     {
       "title": "Physical Layer Security for UAV Communications Aided by Dual Active RIS and Artificial Noise",
@@ -386,7 +461,7 @@
         "干扰/人工噪声",
         "资源分配"
       ],
-      "score": 18,
+      "score": 16,
       "firstSeen": "2026-12-17",
       "summaryZh": "研究问题：如何提高自主物联网无人机系统多域融合链路保护能力。 方法：提出基于因果人工智能和反事实优化的信号能量频率三域协同保护框架，设计迭代级联混沌扩频序列和动态频谱重建策略，构建因果推理模型，采用反事实优化实现智能跨域参数调整，结合自适应功率控制和双阈值FFT小波包联合干扰定位。 主要结论：该系统实现了联合多域优化，提高了物理层保密性，有效提升了无人机通信系统的可靠性和安全性。",
       "id": "doi:10.1109/jiot.2026.3764417",
@@ -4186,7 +4261,8 @@
       "score": 23,
       "firstSeen": "2026-12-22",
       "summaryZh": "研究问题：如何为低地球轨道（LEO）卫星网络中的无人机群实现隐蔽的免授权接入调度。 方法：提出了一种隐蔽最小成本流（Covert-MCF）框架，通过动态更新监视侧的增量能量接收，在时间扩展的最小成本流框架中进行高效的传输时间优化。 主要结论：Covert-MCF框架能够联合优化隐蔽性、接入可靠性和任务延迟，实现更高的成功接入率和更低的延迟，同时满足规定的检测约束。",
-      "id": "doi:10.23919/icfeeiecps00104.2026.00065"
+      "id": "doi:10.23919/icfeeiecps00104.2026.00065",
+      "citationCount": 0
     },
     {
       "title": "Joint Trajectory and Power Optimization for Dual-UAV Covert Communication",

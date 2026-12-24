@@ -5,8 +5,34 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:12:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:06:15 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
+    <item>
+      <title>Robust Physical Layer Security for UAV Relays with Nonlinear Power Amplifiers via Variational Secrecy Autoencoders</title>
+      <link>https://doi.org/10.1109/access.2026.3767054</link>
+      <guid isPermaLink="false">doi:10.1109/access.2026.3767054</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Unmanned aerial vehicle relays provide line-of-sight links that favor eavesdroppers and legitimate users alike, while their payload-limited power amplifiers operate near saturation. Existing secure designs assume linear amplifiers, rely on predistortion that degrades under compression, or train autoencoders whose secrecy loss has no guaranteed relation to the true secrecy rate. This paper proposes a nonlinearity-aware variational secrecy autoencoder that jointly learns the encoder, decoder, artificial noise, and relay beamformer through the exact amplifier response. A hybrid Bussgang surrogate gradient keeps training informative under deep compression. Combining a contrastive lower bound on legitimate information with a log-ratio upper bound on leakage yields an objective proven to lower-bound the achievable secrecy rate under a stated condition. Artificial noise is generated on the Stiefel manifold with a learned power split, and a six-layer deep-unfolded beamformer with a Wasserstein robustness penalty handles eavesdropper channels known only from historical samples. Simulations show secrecy gains over the strongest baselines of 8 percent at nominal back-off, 24 percent under severe compression, and 21 percent under heavy channel uncertainty, with an inference latency of 1.47 milliseconds on an embedded accelerator. The certified objective also avoids the secrecy overestimation observed with conventional difference-of-estimates losses.</description>
+      <category>干扰/人工噪声</category>
+      <category>安全速率</category>
+      <category>无人机中继</category>
+    </item>
+    <item>
+      <title>From Metamaterials to Intelligent Wireless Environments: A 25-Year Review of IRS/RIS Evolution, Intelligence, and Deployment Readiness</title>
+      <link>https://doi.org/10.3390/electronics0004733785</link>
+      <guid isPermaLink="false">doi:10.3390/electronics0004733785</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Intelligent reflecting surfaces (IRSs), also known as reconfigurable intelligent surfaces (RISs), have evolved from electromagnetic structures into programmable components for beyond-fifth-generation (B5G) and sixth-generation (6G) wireless networks. This review traces their 25-year development, from metamaterials and reflectarrays to programmable metasurfaces, artificial intelligence (AI)-enabled surfaces, and terahertz (THz) IRS. It introduces an Evolution–Intelligence–Readiness (EIR) framework that connects technological development, algorithmic capabilities, and deployment evidence. The review examines hardware architectures, reflection models, cascaded channel modeling, and passive, active, simultaneously transmitting and reflecting (STAR), and hybrid surfaces. It classifies IRS-related AI and machine learning (ML) methods into six families, spanning classical learning, deep learning, reinforcement learning, federated learning, generative AI, and digital-twin approaches. Applications across fifth-generation (5G) and 6G networks, massive multiple-input multiple-output (MIMO), millimeter-wave and terahertz communications, integrated sensing and communication (ISAC), unmanned aerial vehicles (UAVs), the Internet of Things (IoT), vehicular networks, edge computing, physical-layer security, and wireless power transfer are also examined. A five-level evidence hierarchy is used to assess deployment maturity alongside standardization and benchmarking considerations. The review identifies persistent gaps in hardware validation, reproducibility, interoperability, and field deployment, and presents a prioritized research roadmap. Overall, the reviewed literature indicates that algorithmic maturity is advancing faster than demonstrated deployment readiness.</description>
+      <category>RIS/IRS</category>
+      <category>通感一体化</category>
+      <category>毫米波/THz</category>
+      <category>深度强化学习</category>
+      <category>机器学习</category>
+      <category>联邦学习</category>
+      <category>边缘计算</category>
+      <category>携能/能量收集</category>
+      <category>MIMO</category>
+    </item>
     <item>
       <title>Secrecy Rate Maximization for VLC-aided UAV-NOMA Network with Dynamic User Pairing</title>
       <link>https://doi.org/10.1109/lpt.2026.3766818</link>
@@ -1039,25 +1065,6 @@
       <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
       <description>Physical Communication · 2026-09-11 · RIS/IRS</description>
       <category>RIS/IRS</category>
-    </item>
-    <item>
-      <title>UAV-Enabled Covert Mobile Edge Computing Network Assisted by Multiple Friendly Jammers</title>
-      <link>https://doi.org/10.1109/tmc.2026.3731997</link>
-      <guid isPermaLink="false">doi:10.1109/tmc.2026.3731997</guid>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-      <description>The explosive growth of Industrial Internet of Things (IIoT) has been driving adoption of mobile edge computing (MEC) technique, which mitigates the tension between computation-intensive tasks and the limited capabilities of IIoT terminal devices (TDs). To meet the growing computational demands in IIoT applications, unmanned aerial vehicle (UAV)-enabled MEC has emerged as a promising framework. However, stemming from the inherent openness of air-to-ground (A2G) links, the covertness of data offloading behavior in UAV-enabled MEC is exposed to considerable risks. To address this issue, we investigate a UAV-enabled covert MEC network against the detection from an illegal warden under the assistance of multiple jammers. To enhance the computation efficiency, we formulate a joint design problem of UAV trajectory, communication resource and computation resource to maximize the computation data amount while adhering the mobility, energy consumption, resource limitation and especially the covertness constraints. Then, to address the problem with complicated covertness metric under assistance of multiple jammers, we utilize the hypothesis testing theory to derive closed-form expressions of the covertness metric, which is for the first time to analysis the covertness performance with multiple friendly jammer. Subsequently, the monotonicity of the derived metric is analyzed and further utilized to simplify the original covertness constraint into an equivalent but analyzable form. Afterward, a novel convex approximation approach is developed to construct tight convex problem, enabling an efficient algorithm to attain a high-quality solution. Finally, simulations validate the effectiveness of proposed design.</description>
-      <category>隐蔽通信</category>
-      <category>干扰/人工噪声</category>
-      <category>轨迹优化</category>
-      <category>边缘计算</category>
-    </item>
-    <item>
-      <title>Reliability and physical-layer security of fluid antenna-assisted UAV cooperative NOMA networks</title>
-      <link>https://doi.org/10.1016/j.phycom.2026.103338</link>
-      <guid isPermaLink="false">doi:10.1016/j.phycom.2026.103338</guid>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Physical Communication · 2026-09-02 · NOMA</description>
-      <category>NOMA</category>
     </item>
   </channel>
 </rss>
