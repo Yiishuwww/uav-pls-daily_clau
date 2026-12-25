@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T11:06:15+08:00",
+  "updatedAt": "2026-12-25T10:59:45+08:00",
   "papers": [
     {
       "title": "Robust Physical Layer Security for UAV Relays with Nonlinear Power Amplifiers via Variational Secrecy Autoencoders",
@@ -49,7 +49,7 @@
       "type": "journal-article",
       "published": "2026-12-22",
       "url": "https://doi.org/10.3390/electronics0004733785",
-      "pdfUrl": "",
+      "pdfUrl": "https://www.mdpi.com/2079-9292/16/1/17/pdf",
       "sources": [
         "openalex"
       ],
@@ -327,7 +327,7 @@
         "安全速率",
         "波束成形"
       ],
-      "score": 34,
+      "score": 32,
       "firstSeen": "2026-12-18",
       "summaryZh": "研究问题：如何提高双活动可重构智能表面（ACRIS）辅助无人机（UAV）安全通信系统的物理层安全性。 方法：采用双-ACRIS架构，通过级联反射链路补偿路径衰减，并联合形成单次和双次反射路径；基站引入人工噪声（AN）抑制窃听信道；基于完美窃听信道状态信息和完美AN消除在合法用户处，建立联合优化BS发射波束成形、AN波束成形、ACRIS单元的相移矩阵和UAV悬停位置的保密率最大化问题；提出基于交替优化（AO）的联合算法，将问题分解为五个子问题，通过结合Charnes-Cooper变换、半定松弛、高斯随机化和连续凸近似求解。 主要结论：所提算法能够有效提高保密率，并通过仿真验证了算法的有效性。",
       "id": "doi:10.1109/ojcoms.2026.3764495",
@@ -363,7 +363,7 @@
         "深度强化学习",
         "边缘计算"
       ],
-      "score": 28,
+      "score": 26,
       "firstSeen": "2026-12-18",
       "summaryZh": "研究问题：如何在UAV辅助通信中平衡隐蔽性和时间效率？ 方法：提出基于多智能体双延迟深度确定性策略梯度（MATD3）的强化学习框架，联合优化轨迹规划和用户调度。 主要结论：该框架能够有效减少任务完成延迟，同时满足隐蔽性约束，提高UAV辅助通信的隐蔽性和时间效率。",
       "id": "doi:10.1109/tmc.2026.3765050",
@@ -398,7 +398,7 @@
         "空天地网络",
         "无人机中继"
       ],
-      "score": 23.5,
+      "score": 21.5,
       "firstSeen": "2026-12-18",
       "summaryZh": "研究问题：混合FSO/RF卫星-空中-地面网络在检测到光传输时，射频跳段会激活额外的窃听者，如何分析这种耦合的保密威胁。 方法：分析了一个两跳系统，其中最强的N个空中中继接收卫星信号，其余中继在转发时传输人工噪声。空中守卫监控第一跳并警告地面窃听者，目的地不完美地取消人工噪声。 主要结论：推导了第一跳中断概率和守卫的检测概率，在独立解码和基于期望信道最大比合并下，表征了目的地的窃听者信号-干扰加噪声比（SINR），并获得了警报条件下的射频保密中断和联合光可靠性/射频保密中断概率。在高信噪比（SNR）下，分析了光选择和射频衰落的作用，并展示了当干扰功率随着转发功率增长时，剩余的人工噪声如何产生中断地板。参数比较说明了中继数量、窃听者合作、指向误差和干扰功率的影响。",
       "id": "doi:10.3390/electronics15245953",
@@ -431,7 +431,7 @@
         "波束成形",
         "无人机集群"
       ],
-      "score": 16,
+      "score": 14,
       "firstSeen": "2026-12-18",
       "summaryZh": "研究问题：如何通过无人机群实现安全的广播传输。 方法：构建无人机虚拟天线阵列（UVAA）并进行协同波束成形（CB），同时引入动态范围比（DRR）控制无人机负载。 主要结论：提出了一种基于切割集方法（CSM）的框架，并设计了ADPM-PGD-SCA算法迭代更新变量，以优化无人机位置和加权系数，最大化广播保密率。",
       "id": "doi:10.1109/tbc.2026.3761563",
@@ -2705,6 +2705,36 @@
       "summaryZh": "研究问题：针对无人机辅助的可重构智能表面（RIS）辅助的集成感知与通信（ISAC）系统，如何通过模型预测控制（MPC）进行波束成形和轨迹优化，以实现通信安全和感知可靠性。 方法：构建了基于MPC的在线联合优化框架，通过交替优化将问题分解为三个子问题，并利用连续凸近似和差异凸规划进行高效求解。 主要结论：所提出的MPC算法在保密率方面显著优于静态基线，展现出优异的在线校正能力和对环境扰动的鲁棒性。"
     },
     {
+      "title": "Energy-Efficient UAV Covert Communications via Metaheuristic Optimization",
+      "authors": [
+        "Nguyen Minh Quan",
+        "Tran Thanh Thu",
+        "Nguyen The Ngoc Khue",
+        "Ninh Thi Thanh Tam",
+        "Trinh Van Chien"
+      ],
+      "abstract": "Wireless communication systems increasingly require not only confidentiality but also transmission undetectability, motivating covert communications. This paper studies an unmanned aerial vehicle (UAV) enabled covert communication system where a UAV serves a legitimate receiver in the presence of multiple active and colluding wardens with imperfect location information. We maximize covert energy efficiency (CEE) by jointly optimizing the UAV’s 3D trajectory and transmit power while accounting for energy. To address the resulting non-convex problem with robust covertness constraints, we develop Genetic Algorithm (GA) and Particle Swarm Optimization (PSO)-based metaheuristic algorithms and compare them with a Block Coordinate Descent with Successive Convex Approximation (BCD-SCA) benchmark. Numerical results show that the proposed methods improve CEE while satisfying covertness constraints.",
+      "doi": "10.1109/atc72023.2026.11835308",
+      "venue": "2026 International Conference on Advanced Technologies for Communications (ATC)",
+      "publisher": "IEEE",
+      "type": "conference",
+      "published": "2026-10-01",
+      "url": "https://doi.org/10.1109/atc72023.2026.11835308",
+      "pdfUrl": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11835308",
+      "sources": [
+        "ieee"
+      ],
+      "tags": [
+        "隐蔽通信",
+        "轨迹优化",
+        "无人机集群"
+      ],
+      "score": 31,
+      "firstSeen": "2026-12-25",
+      "summaryZh": "研究问题：如何通过元启发式优化实现节能的无人机隐蔽通信？ 方法：采用遗传算法（GA）和粒子群优化（PSO）元启发式算法，优化无人机的3D轨迹和传输功率，同时考虑能量消耗。 主要结论：所提方法提高了隐蔽能量效率（CEE），同时满足了隐蔽性约束。",
+      "id": "doi:10.1109/atc72023.2026.11835308"
+    },
+    {
       "title": "Research on Intelligent Reflecting Surface Aided Millimeter-Wave Directional Modulation Secure Communication for UAV Networks",
       "authors": [
         "Jing Li",
@@ -4234,6 +4264,29 @@
       "firstSeen": "2026-08-05",
       "id": "title:1snc1de",
       "summaryZh": "研究问题：如何提高RIS辅助无人机网络中的物理层安全性，特别是在存在信道状态信息不完美的情况下。 方法：提出了一种鲁棒的波束成形优化框架，通过联合优化无人机和RIS的波束成形向量，以最大化合法通信链路的最大秘密速率。 主要结论：该框架通过考虑信道不确定性，有效地提高了无人机网络在存在恶意窃听时的物理层安全性。"
+    },
+    {
+      "title": "Hierarchical Security Framework for Drone Control in Parcel Delivery",
+      "authors": [
+        "Ivan Ivanov",
+        "Filip Tsvetanov"
+      ],
+      "abstract": "Secure delivery of packages by drones requires reliable management of cryptographic keys, despite limited on-board resources, multiple users, and the risk of interception or manipulation. This paper proposes a hierarchical model of a Key Distribution Center that manages the generation, distribution, storage, control, and destruction of cryptographic keys. The model uses public-key mechanisms for secure transmission of session keys and lightweight symmetric encryption for communication between the drone and the recipient. A session key lifecycle is defined, including verification, encrypted storage, validity control, and secure deletion. The operational workflow for the secure delivery of packages is also described. The proposed approach improves confidentiality, scalability, and access control.",
+      "doi": "10.3390/engproc2026154013",
+      "venue": "Engineering Proceedings",
+      "publisher": "MDPI AG",
+      "type": "journal-article",
+      "published": "2026-08-01",
+      "url": "https://doi.org/10.3390/engproc2026154013",
+      "pdfUrl": "",
+      "sources": [
+        "doaj"
+      ],
+      "tags": [],
+      "score": 10.5,
+      "firstSeen": "2026-12-25",
+      "summaryZh": "研究问题：无人机快递中如何安全可靠地管理加密密钥。 方法：提出一个分层密钥分发中心模型，使用公钥机制和轻量级对称加密。 主要结论：该模型提高了保密性、可扩展性和访问控制。",
+      "id": "doi:10.3390/engproc2026154013"
     },
     {
       "title": "Covert Grant-Free Access Scheduling for UAV Swarms in LEO Networks via Minimum-Cost Flow",

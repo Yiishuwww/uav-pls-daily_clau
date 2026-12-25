@@ -5,7 +5,7 @@
     <link>https://Yiishuwww.github.io/uav-pls-daily_clau</link>
     <description>Physical Layer Security for UAV Communications · 每日自动汇总最新论文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 03:06:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:59:45 GMT</lastBuildDate>
     <generator>uav-pls-daily</generator>
     <item>
       <title>Robust Physical Layer Security for UAV Relays with Nonlinear Power Amplifiers via Variational Secrecy Autoencoders</title>
@@ -900,6 +900,16 @@
       <category>波束成形</category>
     </item>
     <item>
+      <title>Energy-Efficient UAV Covert Communications via Metaheuristic Optimization</title>
+      <link>https://doi.org/10.1109/atc72023.2026.11835308</link>
+      <guid isPermaLink="false">doi:10.1109/atc72023.2026.11835308</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Wireless communication systems increasingly require not only confidentiality but also transmission undetectability, motivating covert communications. This paper studies an unmanned aerial vehicle (UAV) enabled covert communication system where a UAV serves a legitimate receiver in the presence of multiple active and colluding wardens with imperfect location information. We maximize covert energy efficiency (CEE) by jointly optimizing the UAV’s 3D trajectory and transmit power while accounting for energy. To address the resulting non-convex problem with robust covertness constraints, we develop Genetic Algorithm (GA) and Particle Swarm Optimization (PSO)-based metaheuristic algorithms and compare them with a Block Coordinate Descent with Successive Convex Approximation (BCD-SCA) benchmark. Numerical results show that the proposed methods improve CEE while satisfying covertness constraints.</description>
+      <category>隐蔽通信</category>
+      <category>轨迹优化</category>
+      <category>无人机集群</category>
+    </item>
+    <item>
       <title>Research on Intelligent Reflecting Surface Aided Millimeter-Wave Directional Modulation Secure Communication for UAV Networks</title>
       <link>https://doi.org/10.1109/ccci70434.2026.11835283</link>
       <guid isPermaLink="false">doi:10.1109/ccci70434.2026.11835283</guid>
@@ -1057,14 +1067,6 @@
       <description>Physical Communication · 2026-09-13 · 通感一体化, 隐蔽通信</description>
       <category>通感一体化</category>
       <category>隐蔽通信</category>
-    </item>
-    <item>
-      <title>Physical layer security for fixed-gain UAV-mounted RIS assisted D2D communications</title>
-      <link>https://doi.org/10.1016/j.phycom.2026.103373</link>
-      <guid isPermaLink="false">doi:10.1016/j.phycom.2026.103373</guid>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Physical Communication · 2026-09-11 · RIS/IRS</description>
-      <category>RIS/IRS</category>
     </item>
   </channel>
 </rss>
